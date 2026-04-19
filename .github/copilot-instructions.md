@@ -20,12 +20,12 @@ Este es un **Bootcamp Zero to Hero de PyTorch** estructurado para llevar a estud
 
 ### Etapas de Aprendizaje
 
-| Etapa | Semanas | Horas | Temas Principales |
-|:-----:|:-------:|:-----:|-------------------|
-| **Fundamentos Python/NumPy** | 1-6 | 42h | Python moderno, NumPy, visualización |
-| **PyTorch Básico** | 7-12 | 42h | Tensores, autograd, modelos básicos |
-| **Redes Neuronales** | 13-18 | 42h | CNNs, RNNs, arquitecturas modernas |
-| **Avanzado y Deploy** | 19-24 | 42h | Transfer learning, optimización, producción |
+|            Etapa             | Semanas | Horas | Temas Principales                           |
+| :--------------------------: | :-----: | :---: | ------------------------------------------- |
+| **Fundamentos Python/NumPy** |   1-6   |  42h  | Python moderno, NumPy, visualización        |
+|      **PyTorch Básico**      |  7-12   |  42h  | Tensores, autograd, modelos básicos         |
+|     **Redes Neuronales**     |  13-18  |  42h  | CNNs, RNNs, arquitecturas modernas          |
+|    **Avanzado y Deploy**     |  19-24  |  42h  | Transfer learning, optimización, producción |
 
 ### Estructura Semanal Estándar
 
@@ -83,18 +83,21 @@ bootcamp/week-XX/
 ### Tipos de Contenido
 
 #### 📖 Teoría
+
 - Notebooks interactivos con explicaciones
 - Ejemplos ejecutables paso a paso
 - Visualizaciones de conceptos
 - Referencias a papers y documentación
 
 #### 💻 Prácticas
+
 - Ejercicios guiados con notebooks
 - Código comentado para completar
 - Tests automatizados cuando sea posible
 - NO usar TODOs, usar secciones comentadas para descomentar
 
 #### 🏗️ Proyectos
+
 - Un proyecto integrador por semana
 - **ÚNICO ENTREGABLE** obligatorio
 - Aplicación práctica de conceptos de la semana
@@ -119,13 +122,13 @@ from torch.utils.data import Dataset, DataLoader
 # Nombres descriptivos en inglés
 class ConvolutionalNetwork(nn.Module):
     """Red convolucional para clasificación de imágenes."""
-    
+
     def __init__(self, num_classes: int = 10):
         super().__init__()
         self.conv1 = nn.Conv2d(3, 32, kernel_size=3)
         self.conv2 = nn.Conv2d(32, 64, kernel_size=3)
         self.fc = nn.Linear(64 * 6 * 6, num_classes)
-    
+
     def forward(self, x: torch.Tensor) -> torch.Tensor:
         # Comentarios en español explicando el flujo
         x = F.relu(self.conv1(x))  # Primera capa convolucional
@@ -147,18 +150,18 @@ def train_epoch(
     """Entrena el modelo por una época."""
     model.train()
     total_loss = 0.0
-    
+
     for batch_idx, (data, target) in enumerate(dataloader):
         data, target = data.to(device), target.to(device)
-        
+
         optimizer.zero_grad()
         output = model(data)
         loss = criterion(output, target)
         loss.backward()
         optimizer.step()
-        
+
         total_loss += loss.item()
-    
+
     return total_loss / len(dataloader)
 ```
 
@@ -178,7 +181,7 @@ class Net(nn.Module):
     def __init__(self):
         super().__init__()
         self.c1 = nn.Conv2d(3, 32, 3)
-    
+
     def forward(self, x):
         x = self.c1(x)
         return x
@@ -198,7 +201,7 @@ x = 5  # asigna 5 a x
 
 # %% [markdown]
 # ## Título de la Sección
-# 
+#
 # Explicación del concepto que se va a aprender.
 # Incluir contexto, motivación y aplicaciones.
 
@@ -213,7 +216,7 @@ print(f"Device: {tensor.device}")
 
 # %% [markdown]
 # **Resultado esperado**: Deberías ver un tensor de 3x4 con valores aleatorios.
-# 
+#
 # 💡 **Tip**: Los tensores son la estructura fundamental en PyTorch.
 ```
 
@@ -334,6 +337,7 @@ class TrainingConfig:
 ## 🎯 Objetivos de Aprendizaje
 
 Al finalizar esta lección podrás:
+
 - Objetivo claro y medible 1
 - Objetivo claro y medible 2
 - Objetivo claro y medible 3
@@ -351,10 +355,13 @@ Motivación y aplicaciones prácticas.
 ### Implementación
 
 \`\`\`python
+
 # Código ejecutable con explicaciones
+
 import torch
 
 # Ejemplo simple pero ilustrativo
+
 tensor = torch.tensor([1, 2, 3])
 print(tensor)
 \`\`\`
@@ -433,14 +440,14 @@ Ejecuta las celdas de test para verificar tu implementación.
 
 # %% [markdown]
 # # Práctica XX: Título
-# 
+#
 # **Objetivo**: Describir claramente qué se va a aprender.
-# 
+#
 # **Tiempo estimado**: 45 minutos
 
 # %% [markdown]
 # ## Paso 1: Imports y Configuración
-# 
+#
 # Importa las librerías necesarias.
 
 # %% [code]
@@ -459,9 +466,9 @@ print(f"Using device: {device}")
 
 # %% [markdown]
 # ## Paso 2: Ejercicio Principal
-# 
+#
 # Explicación del ejercicio con contexto.
-# 
+#
 # **Tarea**: Implementa la siguiente función descomentando y completando.
 
 # %% [code]
@@ -472,10 +479,10 @@ print(f"Using device: {device}")
 # def mi_funcion(x: torch.Tensor) -> torch.Tensor:
 #     """
 #     Descripción de qué debe hacer la función.
-#     
+#
 #     Args:
 #         x: Tensor de entrada de shape (batch, features)
-#     
+#
 #     Returns:
 #         Tensor procesado de shape (batch, output_features)
 #     """
@@ -484,7 +491,7 @@ print(f"Using device: {device}")
 
 # %% [markdown]
 # ## Paso 3: Verificación
-# 
+#
 # Ejecuta esta celda para verificar tu implementación.
 
 # %% [code]
@@ -502,7 +509,7 @@ print(f"Using device: {device}")
 
 **README.md del proyecto:**
 
-```markdown
+````markdown
 # 🚀 Proyecto Semana XX: Título del Proyecto
 
 > **🎯 ÚNICO ENTREGABLE**: Este proyecto es el único entregable obligatorio para aprobar la semana.
@@ -510,7 +517,7 @@ print(f"Using device: {device}")
 ## 🎯 Objetivos
 
 - Objetivo específico 1
-- Objetivo específico 2  
+- Objetivo específico 2
 - Objetivo específico 3
 
 ## 📋 Descripción
@@ -521,17 +528,17 @@ Descripción detallada del proyecto, contexto y aplicación real.
 
 \`\`\`
 3-proyecto/
-├── README.md              # Este archivo
-├── requirements.txt       # Dependencias
-├── data/                  # Datos (incluir .gitkeep)
-│   └── README.md         # Cómo obtener los datos
-├── starter/               # Código inicial
-│   ├── notebook.ipynb    # Notebook principal
-│   ├── models.py         # Definiciones de modelos
-│   ├── data_loader.py    # Carga de datos
-│   └── utils.py          # Utilidades
-└── solution/              # Solución completa (gitignored)
-    └── notebook.ipynb
+├── README.md # Este archivo
+├── requirements.txt # Dependencias
+├── data/ # Datos (incluir .gitkeep)
+│ └── README.md # Cómo obtener los datos
+├── starter/ # Código inicial
+│ ├── notebook.ipynb # Notebook principal
+│ ├── models.py # Definiciones de modelos
+│ ├── data_loader.py # Carga de datos
+│ └── utils.py # Utilidades
+└── solution/ # Solución completa (gitignored)
+└── notebook.ipynb
 \`\`\`
 
 ## ✅ Requisitos Funcionales
@@ -552,12 +559,12 @@ Descripción detallada del proyecto, contexto y aplicación real.
 
 ## 📊 Criterios de Evaluación
 
-| Criterio | Peso | Descripción |
-|----------|------|-------------|
-| **Funcionalidad** | 40% | El código ejecuta correctamente |
-| **Código Limpio** | 20% | Organización, comentarios, PEP 8 |
-| **Resultados** | 20% | Métricas y visualizaciones |
-| **Documentación** | 20% | README y comentarios explicativos |
+| Criterio          | Peso | Descripción                       |
+| ----------------- | ---- | --------------------------------- |
+| **Funcionalidad** | 40%  | El código ejecuta correctamente   |
+| **Código Limpio** | 20%  | Organización, comentarios, PEP 8  |
+| **Resultados**    | 20%  | Métricas y visualizaciones        |
+| **Documentación** | 20%  | README y comentarios explicativos |
 
 ## 🚀 Instrucciones de Desarrollo
 
@@ -570,6 +577,7 @@ Descripción detallada del proyecto, contexto y aplicación real.
 ### 2. Implementación (4 horas)
 
 Orden recomendado:
+
 1. Cargar y explorar datos (45 min)
 2. Implementar modelo (60 min)
 3. Loop de entrenamiento (60 min)
@@ -591,6 +599,7 @@ Orden recomendado:
 ## 🎓 Conceptos Aplicados
 
 Esta semana integras:
+
 - Concepto 1 de la teoría
 - Concepto 2 de las prácticas
 - Concepto 3 nuevo en el proyecto
@@ -619,13 +628,15 @@ apellido-nombre-week-XX/
 ├── requirements.txt      # Versiones exactas
 └── README.md            # Con conclusiones y resultados
 ```
+````
 
 **Fecha límite**: [Especificar]
 
 ---
 
 _Proyecto Week XX | Bootcamp PyTorch Zero to Hero_
-```
+
+````
 
 ---
 
@@ -667,8 +678,8 @@ Cada semana se evalúa mediante **3 tipos de evidencia**:
 ## Diagramas Incluidos
 
 ### 01. Nombre del Concepto
-**Archivo**: `01-architecture-diagram.svg`  
-**Usado en**: [1-teoria/01-concepto.md](../1-teoria/01-concepto.md)  
+**Archivo**: `01-architecture-diagram.svg`
+**Usado en**: [1-teoria/01-concepto.md](../1-teoria/01-concepto.md)
 **Descripción**: Arquitectura de la red neuronal usada esta semana
 
 **Conceptos visualizados**:
@@ -679,8 +690,8 @@ Cada semana se evalúa mediante **3 tipos de evidencia**:
 ---
 
 ### 02. Flujo de Datos
-**Archivo**: `02-data-flow.svg`  
-**Usado en**: Proyecto, sección "Pipeline"  
+**Archivo**: `02-data-flow.svg`
+**Usado en**: Proyecto, sección "Pipeline"
 **Descripción**: Flujo de datos en el pipeline de entrenamiento
 
 **Conceptos visualizados**:
@@ -707,7 +718,7 @@ Cada semana se evalúa mediante **3 tipos de evidencia**:
 - **ViewBox**: 800x400 a 800x600 (según complejidad)
 - **Formato**: SVG optimizado
 - **Responsive**: Escalable sin pérdida
-```
+````
 
 ### Notebooks de Teoría
 
@@ -722,7 +733,7 @@ Cada semana se evalúa mediante **3 tipos de evidencia**:
 
 **Estructura:**
 
-```markdown
+````markdown
 # 📋 Cheat Sheet - Semana XX: [Tema]
 
 > Referencia rápida de sintaxis y comandos clave de la semana.
@@ -741,8 +752,10 @@ import torch
 tensor = torch.tensor([1, 2, 3])
 print(tensor.shape)  # torch.Size([3])
 ```
+````
 
 **Casos de uso:**
+
 - Uso 1: Descripción breve
 - Uso 2: Descripción breve
 
@@ -758,11 +771,11 @@ output = model(input_tensor)
 
 ## 🔧 Funciones y Métodos Clave
 
-| Función | Sintaxis | Retorna | Uso |
-|---------|----------|---------|-----|
-| `torch.tensor()` | `torch.tensor(data)` | Tensor | Crear tensor desde datos |
-| `tensor.shape` | `tensor.shape` | torch.Size | Obtener dimensiones |
-| `tensor.to()` | `tensor.to(device)` | Tensor | Mover a dispositivo |
+| Función          | Sintaxis             | Retorna    | Uso                      |
+| ---------------- | -------------------- | ---------- | ------------------------ |
+| `torch.tensor()` | `torch.tensor(data)` | Tensor     | Crear tensor desde datos |
+| `tensor.shape`   | `tensor.shape`       | torch.Size | Obtener dimensiones      |
+| `tensor.to()`    | `tensor.to(device)`  | Tensor     | Mover a dispositivo      |
 
 ---
 
@@ -822,6 +835,7 @@ output = model(input_data)
 ---
 
 _Cheat Sheet Week XX | Bootcamp PyTorch_
+
 ```
 
 **Características del Cheat Sheet:**
@@ -846,7 +860,7 @@ _Cheat Sheet Week XX | Bootcamp PyTorch_
 
 ## 🔄 Workflow de Desarrollo
 
-> 📌 **Para workflow completo y detallado**: Ver [WORKFLOW.md](../WORKFLOW.md) y [_docs/workflow-creacion-semanal.md](../_docs/workflow-creacion-semanal.md)  
+> 📌 **Para workflow completo y detallado**: Ver [WORKFLOW.md](../WORKFLOW.md) y [docs/workflow-creacion-semanal.md](../docs/workflow-creacion-semanal.md)
 > Incluye orden de creación, templates completos, checklists y ejemplos basados en [bc-javascript-es2023](https://github.com/ergrato-dev/bc-javascript-es2023).
 
 ### Resumen del Orden de Creación
@@ -906,12 +920,14 @@ _Cheat Sheet Week XX | Bootcamp PyTorch_
 Cada semana incluye:
 
 ```
+
 week-XX/
-├── Dockerfile              # Imagen personalizada para la semana
-├── docker-compose.yml      # Configuración de servicios
-├── requirements.txt        # Dependencias Python específicas
-└── .dockerignore          # Archivos a ignorar
-```
+├── Dockerfile # Imagen personalizada para la semana
+├── docker-compose.yml # Configuración de servicios
+├── requirements.txt # Dependencias Python específicas
+└── .dockerignore # Archivos a ignorar
+
+````
 
 ### Dockerfile Base
 
@@ -952,7 +968,7 @@ EXPOSE 8888
 
 # Comando por defecto
 CMD ["jupyter", "lab", "--ip=0.0.0.0", "--port=8888", "--no-browser", "--allow-root"]
-```
+````
 
 **Para semanas 7-24 (PyTorch):**
 
@@ -1003,7 +1019,7 @@ CMD ["jupyter", "lab", "--ip=0.0.0.0", "--port=8888", "--no-browser", "--allow-r
 **Configuración estándar:**
 
 ```yaml
-version: '3.8'
+version: "3.8"
 
 services:
   jupyter:
@@ -1012,7 +1028,7 @@ services:
       dockerfile: Dockerfile
     container_name: bootcamp-week-XX
     ports:
-      - "8888:8888"  # Jupyter Lab
+      - "8888:8888" # Jupyter Lab
     volumes:
       - ./1-teoria:/bootcamp/1-teoria
       - ./2-practicas:/bootcamp/2-practicas
@@ -1278,21 +1294,25 @@ RUN pip install tensorflow keras  # Si solo usas PyTorch
 ## 🎓 Progresión de Dificultad
 
 ### Semanas 1-6: Fundamentos
+
 - **Enfoque**: Python, NumPy, pandas, visualización
 - **Proyectos**: Análisis de datos, visualizaciones
 - **Sin PyTorch aún**: Preparar bases sólidas
 
 ### Semanas 7-12: PyTorch Básico
+
 - **Enfoque**: Tensores, autograd, nn.Module básico
 - **Proyectos**: Regresión, clasificación simple
 - **Datasets**: MNIST, Fashion-MNIST
 
 ### Semanas 13-18: Redes Neuronales
+
 - **Enfoque**: CNNs, RNNs, arquitecturas modernas
 - **Proyectos**: Clasificación de imágenes, secuencias
 - **Datasets**: CIFAR-10, datasets de texto
 
 ### Semanas 19-24: Avanzado
+
 - **Enfoque**: Transfer learning, GANs, optimización, deploy
 - **Proyectos**: Aplicaciones reales completas
 - **Datasets**: Datasets personalizados, Kaggle
@@ -1346,6 +1366,7 @@ RUN pip install tensorflow keras  # Si solo usas PyTorch
 ### Papers Fundamentales
 
 Incluir en carpetas de recursos semanales:
+
 - Paper original de la técnica
 - Surveys y revisiones
 - Implementaciones de referencia
@@ -1366,8 +1387,8 @@ Incluir en carpetas de recursos semanales:
 ```markdown
 ## 🔗 Navegación
 
-| ⬅️ Anterior | 🏠 Semana | ➡️ Siguiente |
-|:-----------|:----------:|-------------:|
+| ⬅️ Anterior            |      🏠 Semana      |           ➡️ Siguiente |
+| :--------------------- | :-----------------: | ---------------------: |
 | [Week 11](../week-11/) | [README](README.md) | [Week 13](../week-13/) |
 ```
 
@@ -1376,7 +1397,7 @@ Incluir en carpetas de recursos semanales:
 ```python
 # %% [markdown]
 # ## 📚 Recursos
-# 
+#
 # - [⬅️ Lección anterior](./01_concepto_previo.ipynb)
 # - [➡️ Siguiente lección](./03_concepto_siguiente.ipynb)
 # - [🏠 Índice de la semana](../README.md)
@@ -1424,6 +1445,7 @@ Incluir en carpetas de recursos semanales:
 ### Etapa 1: Fundamentos (Weeks 1-6)
 
 **Al finalizar podrás:**
+
 - Programar en Python moderno (3.11+)
 - Manipular arrays con NumPy eficientemente
 - Visualizar datos con matplotlib/seaborn
@@ -1433,6 +1455,7 @@ Incluir en carpetas de recursos semanales:
 ### Etapa 2: PyTorch Básico (Weeks 7-12)
 
 **Al finalizar podrás:**
+
 - Crear y manipular tensores en PyTorch
 - Implementar modelos con nn.Module
 - Usar autograd para diferenciación automática
@@ -1442,6 +1465,7 @@ Incluir en carpetas de recursos semanales:
 ### Etapa 3: Redes Neuronales (Weeks 13-18)
 
 **Al finalizar podrás:**
+
 - Diseñar e implementar CNNs
 - Crear RNNs para datos secuenciales
 - Usar arquitecturas pre-entrenadas
@@ -1451,6 +1475,7 @@ Incluir en carpetas de recursos semanales:
 ### Etapa 4: Avanzado (Weeks 19-24)
 
 **Al finalizar podrás:**
+
 - Aplicar transfer learning efectivamente
 - Optimizar hiperparámetros sistemáticamente
 - Implementar modelos para producción

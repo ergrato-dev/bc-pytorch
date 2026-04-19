@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="_assets/bootcamp-header.svg" alt="Bootcamp PyTorch Zero to Hero" width="800">
+  <img src="assets/bootcamp-header.svg" alt="Bootcamp PyTorch Zero to Hero" width="800">
 </p>
 
 <p align="center">
@@ -309,7 +309,7 @@ This project is under the MIT License - see the [LICENSE](LICENSE) file for deta
 - [🤝 Contributing Guide](CONTRIBUTING.md)
 - [📜 Code of Conduct](CODE_OF_CONDUCT.md)
 - [🔒 Security Policy](SECURITY.md)
-- [🐳 Docker Guide](_docs/docker-guide.md)
+- [🐳 Docker Guide](docs/docker-guide.md)
 
 ---
 
@@ -320,7 +320,7 @@ This project is under the MIT License - see the [LICENSE](LICENSE) file for deta
 
 <p align="center">
   <a href="bootcamp/week-01">Start Week 1</a> •
-  <a href="_docs">View Documentation</a> •
+  <a href="docs">View Documentation</a> •
   <a href="../../issues">Report Issue</a> •
   <a href="CONTRIBUTING.md">Contribute</a>
 </p>

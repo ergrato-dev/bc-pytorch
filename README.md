@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="_assets/bootcamp-header.svg" alt="Bootcamp PyTorch Zero to Hero" width="800">
+  <img src="assets/bootcamp-header.svg" alt="Bootcamp PyTorch Zero to Hero" width="800">
 </p>
 
 <p align="center">
@@ -308,14 +308,14 @@ Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE](LICENSE) par
 ### Para Estudiantes
 
 - [🚀 Inicio Rápido](bootcamp/week-01/README.md)
-- [🐳 Guía de Docker](_docs/docker-guide.md)
+- [🐳 Guía de Docker](docs/docker-guide.md)
 
 ### Para Contribuidores
 
 - [🔄 Workflow de Creación de Contenido](WORKFLOW.md) - **Orden y metodología para crear semanas**
 - [🤖 Instrucciones de Copilot](.github/copilot-instructions.md)
-- [📖 Estructura del Bootcamp](_docs/estructura-bootcamp.md)
-- [🐳 Docker Images Optimizadas](_docs/docker-images-optimized.md)
+- [📖 Estructura del Bootcamp](docs/estructura-bootcamp.md)
+- [🐳 Docker Images Optimizadas](docs/docker-images-optimized.md)
 - [🤝 Guía de Contribución](CONTRIBUTING.md)
 
 ### Políticas del Proyecto
@@ -332,7 +332,7 @@ Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE](LICENSE) par
 
 <p align="center">
   <a href="bootcamp/week-01">Comenzar Semana 1</a> •
-  <a href="_docs">Ver Documentación</a> •
+  <a href="docs">Ver Documentación</a> •
   <a href="../../issues">Reportar Issue</a> •
   <a href="CONTRIBUTING.md">Contribuir</a>
 </p>

@@ -93,7 +93,7 @@ mkdir -p data/{raw,processed} starter solution checkpoints results
 
 Para guía detallada con templates y ejemplos:
 
-👉 **[_docs/workflow-creacion-semanal.md](_docs/workflow-creacion-semanal.md)**
+👉 **[docs/workflow-creacion-semanal.md](docs/workflow-creacion-semanal.md)**
 
 Incluye:
 - ✅ Templates completos de cada archivo
@@ -123,8 +123,8 @@ Antes de publicar una semana:
 
 ## 🔗 Ver También
 
-- [Estructura del Bootcamp](_docs/estructura-bootcamp.md)
-- [Imágenes Docker Optimizadas](_docs/docker-images-optimized.md)
+- [Estructura del Bootcamp](docs/estructura-bootcamp.md)
+- [Imágenes Docker Optimizadas](docs/docker-images-optimized.md)
 - [Instrucciones para Copilot](.github/copilot-instructions.md)
 
 ---
