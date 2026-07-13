@@ -228,15 +228,17 @@ Los contribuidores de seguridad serán listados en:
 Mantenemos actualizadas las dependencias del proyecto:
 
 ```bash
-# Auditar dependencias
-pip-audit
+# Auditar dependencias (herramienta preferida, nativa de uv)
+uv audit
 
-# En Dockerfile, siempre especifica versiones
-RUN pip install torch==2.0.0 torchvision==0.15.0
+# En pyproject.toml, siempre especifica versiones exactas
+# dependencies = ["torch==2.13.0", "torchvision==0.28.0"]
 
-# Actualizar requirements.txt regularmente
-pip list --outdated
+# Ver versiones desactualizadas
+uv tree --outdated
 ```
+
+Ver [docs/dependency-security-policy.md](docs/dependency-security-policy.md) para la regla de versiones exactas (`==`), el historial de auditorías y el procedimiento de actualización.
 
 **Frecuencia de Revisión**: Mensual o cuando se descubra una vulnerabilidad crítica
 

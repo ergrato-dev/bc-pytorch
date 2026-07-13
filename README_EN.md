@@ -286,6 +286,19 @@ Contributions are welcome! This is an open-source educational project.
 
 ---
 
+## ⚠️ Disclaimer
+
+This repository is an **educational** resource created for learning purposes. By using it, you accept the following terms:
+
+- **Educational purposes only**: The content, code examples, and projects are designed exclusively for teaching and learning. They do not constitute professional, legal, or security advice.
+- **No warranties**: The material is provided **"as is"**, without warranties of any kind, express or implied, including fitness for a particular purpose or absence of errors.
+- **Production code**: Code examples and models are illustrative. Before using them in production environments, you must perform your own security, performance, and context-specific reviews.
+- **Software versions**: Library and tool versions mentioned (see [docs/stack-versions.md](docs/stack-versions.md)) may become outdated. Always consult the latest official documentation.
+- **Limitation of liability**: The authors and contributors are not responsible for data loss, direct or indirect damages, service interruptions, or any other harm resulting from the use of this material.
+- **Student responsibility**: Each student is responsible for their own implementations, development environments, and technical decisions.
+
+---
+
 ## 📄 License
 
 This project is under the MIT License - see the [LICENSE](LICENSE) file for details.
@@ -305,11 +318,26 @@ This project is under the MIT License - see the [LICENSE](LICENSE) file for deta
 
 ## 📚 Additional Documentation
 
+### For Students
+
+- [🚀 Quick Start](bootcamp/week-01-introduccion_python/README.md)
+- [🐳 Docker Setup](docs/setup/con-docker.md)
+- [🐍 Setup without Docker](docs/setup/sin-docker.md)
+
+### For Contributors
+
+- [🔄 Content Creation Workflow](WORKFLOW.md) - **Order and methodology for creating weeks**
 - [🤖 Copilot Instructions](.github/copilot-instructions.md)
+- [📖 Bootcamp Structure](docs/estructura-bootcamp.md)
+- [🐳 Optimized Docker Images](docs/docker-images-optimized.md)
+- [📦 Stack Versions](docs/stack-versions.md)
+- [🔒 Dependency Security Policy](docs/dependency-security-policy.md)
 - [🤝 Contributing Guide](CONTRIBUTING.md)
+
+### Project Policies
+
 - [📜 Code of Conduct](CODE_OF_CONDUCT.md)
 - [🔒 Security Policy](SECURITY.md)
-- [🐳 Docker Guide](docs/docker-guide.md)
 
 ---
 

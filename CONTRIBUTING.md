@@ -347,7 +347,7 @@ criterion = nn.CrossEntropyLoss()
 
 ```dockerfile
 # ✅ Buenas prácticas
-FROM pytorch/pytorch:2.0.0-cuda11.7-cudnn8-runtime
+FROM pytorch/pytorch:2.13.0-cuda13.0-cudnn9-runtime
 
 # Metadata
 LABEL maintainer="Bootcamp PyTorch"
@@ -359,10 +359,13 @@ RUN apt-get update && apt-get install -y \
     curl \
     && rm -rf /var/lib/apt/lists/*
 
-# Copiar requirements primero (layer caching)
-COPY requirements.txt .
-RUN pip install --no-cache-dir -r requirements.txt
+# Instalar uv y copiar pyproject.toml/uv.lock primero (layer caching)
+RUN pip install --no-cache-dir uv
+COPY pyproject.toml uv.lock ./
+RUN uv sync --frozen --no-dev
 ```
+
+> Ver [docs/stack-versions.md](docs/stack-versions.md) para las versiones vigentes y [docs/dependency-security-policy.md](docs/dependency-security-policy.md) para la regla de versiones exactas (`==`) y auditoría CVE con `uv audit`.
 
 ---
 

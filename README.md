@@ -286,6 +286,19 @@ print(f"GPU: {torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'N
 
 ---
 
+## ⚠️ Exención de Responsabilidad
+
+Este repositorio es un recurso **educativo** creado con fines de aprendizaje. Al utilizarlo, aceptas los siguientes términos:
+
+- **Solo fines educativos**: El contenido, los ejemplos de código y los proyectos están diseñados exclusivamente para la enseñanza y el aprendizaje. No constituyen asesoramiento profesional, legal ni de seguridad.
+- **Sin garantías**: El material se proporciona **"tal cual"**, sin garantías de ningún tipo, expresas o implícitas, incluyendo idoneidad para un propósito particular o ausencia de errores.
+- **Código en producción**: Los ejemplos de código y modelos son ilustrativos. Antes de usarlos en entornos productivos, debes realizar revisiones de seguridad, rendimiento y adaptación a tu contexto específico.
+- **Versiones de software**: Las versiones de librerías y herramientas mencionadas (ver [docs/stack-versions.md](docs/stack-versions.md)) pueden quedar desactualizadas. Siempre consulta la documentación oficial más reciente.
+- **Limitación de responsabilidad**: Los autores y contribuidores no se responsabilizan por pérdidas de datos, daños directos o indirectos, interrupciones de servicio ni cualquier otro perjuicio derivado del uso de este material.
+- **Responsabilidad del estudiante**: Cada estudiante es responsable de sus propias implementaciones, entornos de desarrollo y decisiones técnicas.
+
+---
+
 ## 📄 Licencia
 
 Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE](LICENSE) para más detalles.
@@ -307,8 +320,9 @@ Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE](LICENSE) par
 
 ### Para Estudiantes
 
-- [🚀 Inicio Rápido](bootcamp/week-01/README.md)
-- [🐳 Guía de Docker](docs/docker-guide.md)
+- [🚀 Inicio Rápido](bootcamp/week-01-introduccion_python/README.md)
+- [🐳 Configuración con Docker](docs/setup/con-docker.md)
+- [🐍 Configuración sin Docker](docs/setup/sin-docker.md)
 
 ### Para Contribuidores
 
@@ -316,6 +330,8 @@ Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE](LICENSE) par
 - [🤖 Instrucciones de Copilot](.github/copilot-instructions.md)
 - [📖 Estructura del Bootcamp](docs/estructura-bootcamp.md)
 - [🐳 Docker Images Optimizadas](docs/docker-images-optimized.md)
+- [📦 Versiones del Stack](docs/stack-versions.md)
+- [🔒 Política de Seguridad de Dependencias](docs/dependency-security-policy.md)
 - [🤝 Guía de Contribución](CONTRIBUTING.md)
 
 ### Políticas del Proyecto

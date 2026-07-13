@@ -105,7 +105,7 @@ docker-compose up
 - [ ] El Dockerfile construye sin errores
 - [ ] He optimizado las capas de Docker
 - [ ] He probado que el contenedor inicia correctamente
-- [ ] requirements.txt está actualizado
+- [ ] pyproject.toml/uv.lock está actualizado (`uv lock`)
 
 ### Documentación
 

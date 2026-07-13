@@ -10,9 +10,11 @@ Este es un **Bootcamp Zero to Hero de PyTorch** estructurado para llevar a estud
 - **Tiempo semanal**: 7 horas
 - **Nivel**: Zero to Hero (principiantes absolutos → competentes)
 - **Enfoque**: Aprendizaje práctico basado en proyectos
-- **Lenguaje**: Python 3.11+ con PyTorch 2.0+
-- **Tecnología**: Docker para entornos reproducibles
+- **Lenguaje**: Python 3.13 con PyTorch 2.13+
+- **Tecnología**: Docker para entornos reproducibles, `uv` como gestor de paquetes (nunca `pip` directamente)
 - **Idioma**: Código en inglés, comentarios y documentación en español
+
+> 📌 Versiones exactas pineadas y auditoría CVE: ver [docs/stack-versions.md](../docs/stack-versions.md) y [docs/dependency-security-policy.md](../docs/dependency-security-policy.md).
 
 ---
 
@@ -30,12 +32,13 @@ Este es un **Bootcamp Zero to Hero de PyTorch** estructurado para llevar a estud
 ### Estructura Semanal Estándar
 
 ```
-bootcamp/week-XX/
+bootcamp/week-XX-tema_snake_case/
 ├── README.md                 # Descripción y objetivos
 ├── rubrica-evaluacion.md     # Criterios de evaluación
 ├── Dockerfile                # Imagen Docker para la semana
 ├── docker-compose.yml        # Servicios y configuración
-├── requirements.txt          # Dependencias Python
+├── pyproject.toml            # Dependencias Python (gestionadas con uv)
+├── uv.lock                   # Lockfile reproducible
 ├── 0-assets/                 # Imágenes y diagramas (SVG)
 │   ├── 01-diagram.svg
 │   └── README.md
@@ -267,7 +270,8 @@ model_architectures.py
 proyecto_clasificacion_imagenes.ipynb
 
 # Archivos de configuración
-requirements.txt
+pyproject.toml
+uv.lock
 config.yaml
 .gitignore
 ```
@@ -529,7 +533,7 @@ Descripción detallada del proyecto, contexto y aplicación real.
 \`\`\`
 3-proyecto/
 ├── README.md # Este archivo
-├── requirements.txt # Dependencias
+├── pyproject.toml # Dependencias (uv), uv.lock generado con `uv lock`
 ├── data/ # Datos (incluir .gitkeep)
 │ └── README.md # Cómo obtener los datos
 ├── starter/ # Código inicial
@@ -625,7 +629,7 @@ Esta semana integras:
 apellido-nombre-week-XX/
 ├── notebook.ipynb         # Notebook completado
 ├── models.py             # Si creaste módulos separados
-├── requirements.txt      # Versiones exactas
+├── pyproject.toml         # Versiones exactas (uv), + uv.lock
 └── README.md            # Con conclusiones y resultados
 ```
 ````
@@ -903,9 +907,9 @@ _Cheat Sheet Week XX | Bootcamp PyTorch_
 
 ---
 
-## � Entorno de Desarrollo con Docker
+## 🐳 Entorno de Desarrollo con Docker + uv
 
-### Filosofía Docker
+### Filosofía Docker + uv
 
 **TODO el bootcamp se ejecuta en contenedores Docker** para garantizar:
 
@@ -915,103 +919,146 @@ _Cheat Sheet Week XX | Bootcamp PyTorch_
 - ✅ **Gestión de GPU**: Soporte CUDA mediante NVIDIA Container Toolkit
 - ✅ **Versionado**: Cada semana tiene su imagen específica
 
+**Gestión de dependencias con `uv`, nunca `pip` directamente**:
+
+- ✅ **Reproducibilidad exacta**: `uv.lock` fija cada dependencia transitiva
+- ✅ **Auditable**: `uv audit` consulta CVEs contra OSV
+- ✅ **Rápido**: resolución e instalación mucho más veloces que pip
+- ❌ **Nunca** `requirements.txt` ni `pip install` directo — ver [docs/dependency-security-policy.md](../docs/dependency-security-policy.md)
+
 ### Estructura Docker por Semana
 
 Cada semana incluye:
 
 ```
+week-XX-tema_snake_case/
+├── Dockerfile          # Imagen personalizada para la semana
+├── docker-compose.yml  # Configuración de servicios
+├── pyproject.toml      # Dependencias Python (uv), versiones exactas ==
+├── uv.lock             # Lockfile reproducible
+└── .dockerignore       # Archivos a ignorar
+```
 
-week-XX/
-├── Dockerfile # Imagen personalizada para la semana
-├── docker-compose.yml # Configuración de servicios
-├── requirements.txt # Dependencias Python específicas
-└── .dockerignore # Archivos a ignorar
+### pyproject.toml Base
 
-````
+**Para semanas 1-6 (Fundamentos Python/NumPy)** — ver [docs/stack-versions.md](../docs/stack-versions.md) para versiones vigentes:
+
+```toml
+[project]
+name = "bc-pytorch-weekXX"
+version = "0.1.0"
+requires-python = "==3.13.*"
+dependencies = [
+    "numpy==2.5.1",
+    "pandas==3.0.3",
+    "matplotlib==3.11.0",
+    "seaborn==0.13.2",
+    "jupyterlab==4.6.1",
+    "ipywidgets==8.1.8",
+    "scikit-learn==1.9.0",
+    "pillow==12.3.0",
+    "tqdm==4.68.4",
+]
+```
+
+**Para semanas 7-24 (PyTorch)** — `torch`/`torchvision` ya vienen preinstalados en la imagen base, el `pyproject.toml` solo agrega lo adicional:
+
+```toml
+[project]
+name = "bc-pytorch-weekXX"
+version = "0.1.0"
+requires-python = "==3.13.*"
+dependencies = [
+    "jupyterlab==4.6.1",
+    "ipywidgets==8.1.8",
+    "numpy==2.5.1",
+    "pandas==3.0.3",
+    "matplotlib==3.11.0",
+    "seaborn==0.13.2",
+    "scikit-learn==1.9.0",
+    "pillow==12.3.0",
+    "tqdm==4.68.4",
+    "tensorboard==2.21.0",
+    "torchinfo==1.8.0",
+
+    # Extras según semana
+    # "opencv-python==...",  # Para visión computacional
+    # "transformers==...",   # Para NLP (semanas avanzadas)
+]
+```
 
 ### Dockerfile Base
 
 **Para semanas 1-6 (Fundamentos Python/NumPy):**
 
 ```dockerfile
-# Dockerfile para Semanas 1-6: Fundamentos Python
-FROM python:3.11-slim
+FROM python:3.13-slim
 
-# Metadata
 LABEL maintainer="Bootcamp PyTorch"
 LABEL description="Entorno para Week XX - [Tema]"
 
-# Variables de entorno
 ENV PYTHONUNBUFFERED=1 \
+    PYTHONDONTWRITEBYTECODE=1 \
+    UV_SYSTEM_PYTHON=1 \
     DEBIAN_FRONTEND=noninteractive \
     JUPYTER_ENABLE_LAB=yes
 
-# Instalar dependencias del sistema
-RUN apt-get update && apt-get install -y \
+RUN apt-get update && apt-get install -y --no-install-recommends \
     git \
     curl \
     build-essential \
     && rm -rf /var/lib/apt/lists/*
 
-# Crear directorio de trabajo
+RUN pip install --no-cache-dir uv
+
 WORKDIR /bootcamp
 
-# Copiar requirements
-COPY requirements.txt .
+COPY pyproject.toml uv.lock ./
+RUN uv sync --frozen --no-dev
 
-# Instalar dependencias Python
-RUN pip install --no-cache-dir --upgrade pip && \
-    pip install --no-cache-dir -r requirements.txt
+COPY . .
 
-# Exponer puerto de Jupyter
 EXPOSE 8888
 
-# Comando por defecto
-CMD ["jupyter", "lab", "--ip=0.0.0.0", "--port=8888", "--no-browser", "--allow-root"]
-````
+CMD ["uv", "run", "jupyter", "lab", "--ip=0.0.0.0", "--port=8888", "--no-browser", "--allow-root"]
+```
 
 **Para semanas 7-24 (PyTorch):**
 
 ```dockerfile
-# Dockerfile para Semanas 7-24: PyTorch
-FROM pytorch/pytorch:2.0.0-cuda11.7-cudnn8-runtime
+FROM pytorch/pytorch:2.13.0-cuda13.0-cudnn9-runtime
 
-# Metadata
 LABEL maintainer="Bootcamp PyTorch"
 LABEL description="Entorno para Week XX - [Tema]"
 
-# Variables de entorno
 ENV PYTHONUNBUFFERED=1 \
+    PYTHONDONTWRITEBYTECODE=1 \
+    UV_SYSTEM_PYTHON=1 \
     DEBIAN_FRONTEND=noninteractive \
     JUPYTER_ENABLE_LAB=yes \
     TORCH_HOME=/bootcamp/.cache/torch
 
-# Instalar dependencias del sistema
-RUN apt-get update && apt-get install -y \
+RUN apt-get update && apt-get install -y --no-install-recommends \
     git \
     curl \
     build-essential \
     graphviz \
     && rm -rf /var/lib/apt/lists/*
 
-# Crear directorio de trabajo
+RUN pip install --no-cache-dir uv
+
 WORKDIR /bootcamp
 
-# Copiar requirements
-COPY requirements.txt .
+COPY pyproject.toml uv.lock ./
+RUN uv sync --frozen --no-dev
 
-# Instalar dependencias Python adicionales
-RUN pip install --no-cache-dir --upgrade pip && \
-    pip install --no-cache-dir -r requirements.txt
+COPY . .
 
-# Crear directorios para datos y checkpoints
 RUN mkdir -p /bootcamp/data /bootcamp/checkpoints /bootcamp/.cache
 
-# Exponer puerto de Jupyter
 EXPOSE 8888
 
-# Comando por defecto
-CMD ["jupyter", "lab", "--ip=0.0.0.0", "--port=8888", "--no-browser", "--allow-root"]
+CMD ["uv", "run", "jupyter", "lab", "--ip=0.0.0.0", "--port=8888", "--no-browser", "--allow-root"]
 ```
 
 ### docker-compose.yml
@@ -1019,8 +1066,6 @@ CMD ["jupyter", "lab", "--ip=0.0.0.0", "--port=8888", "--no-browser", "--allow-r
 **Configuración estándar:**
 
 ```yaml
-version: "3.8"
-
 services:
   jupyter:
     build:
@@ -1039,7 +1084,7 @@ services:
     environment:
       - JUPYTER_TOKEN=bootcamp
       - PYTHONPATH=/bootcamp
-    # Descomentar para uso de GPU (requiere nvidia-docker)
+    # Descomentar para uso de GPU (requiere NVIDIA Container Toolkit)
     # deploy:
     #   resources:
     #     reservations:
@@ -1055,95 +1100,44 @@ volumes:
   cache:
 ```
 
-### requirements.txt
-
-**Semanas 1-6 (Fundamentos):**
-
-```txt
-# Python Fundamentals (Weeks 1-6)
-numpy>=1.24.0
-pandas>=2.0.0
-matplotlib>=3.7.0
-seaborn>=0.12.0
-jupyterlab>=4.0.0
-ipywidgets>=8.0.0
-scikit-learn>=1.3.0
-pillow>=10.0.0
-tqdm>=4.65.0
-```
-
-**Semanas 7-24 (PyTorch):**
-
-```txt
-# PyTorch Ecosystem (Weeks 7-24)
-# torch y torchvision ya están en la imagen base
-jupyterlab>=4.0.0
-ipywidgets>=8.0.0
-numpy>=1.24.0
-pandas>=2.0.0
-matplotlib>=3.7.0
-seaborn>=0.12.0
-scikit-learn>=1.3.0
-pillow>=10.0.0
-tqdm>=4.65.0
-tensorboard>=2.13.0
-torchsummary>=1.5.1
-torchinfo>=1.8.0
-
-# Extras según semana
-# opencv-python>=4.8.0  # Para visión computacional
-# transformers>=4.30.0   # Para NLP (semanas avanzadas)
-```
-
-### Comandos Docker Esenciales
+### Comandos Docker + uv Esenciales
 
 **Construir la imagen:**
 
 ```bash
 # Desde la carpeta de la semana
-cd bootcamp/week-XX/
+cd bootcamp/week-XX-tema/
 
 # Construir imagen
-docker-compose build
+docker compose build
 
 # O construir sin caché
-docker-compose build --no-cache
+docker compose build --no-cache
 ```
 
 **Iniciar el entorno:**
 
 ```bash
-# Iniciar Jupyter Lab
-docker-compose up
-
-# Iniciar en background
-docker-compose up -d
-
-# Ver logs
-docker-compose logs -f
+docker compose up          # Iniciar Jupyter Lab
+docker compose up -d       # En background
+docker compose logs -f     # Ver logs
 ```
 
 **Acceder al contenedor:**
 
 ```bash
-# Abrir shell en el contenedor
-docker-compose exec jupyter bash
-
-# Ejecutar comando específico
-docker-compose exec jupyter python script.py
+docker compose exec jupyter bash
+docker compose exec jupyter uv run python script.py
+docker compose exec jupyter uv audit        # Auditar CVEs
+docker compose exec jupyter uv add paquete==1.2.3   # Agregar dependencia
 ```
 
 **Detener y limpiar:**
 
 ```bash
-# Detener servicios
-docker-compose down
-
-# Detener y eliminar volúmenes
-docker-compose down -v
-
-# Limpiar imágenes no usadas
-docker system prune -a
+docker compose down          # Detener servicios
+docker compose down -v       # Detener y eliminar volúmenes
+docker system prune -a       # Limpiar imágenes no usadas
 ```
 
 ### Configuración de Notebooks
@@ -1202,13 +1196,13 @@ print("✅ Entorno configurado correctamente")
 **Requisitos previos:**
 
 ```bash
-# 1. Instalar NVIDIA Docker Toolkit
+# 1. Instalar NVIDIA Container Toolkit
 # Ubuntu/Debian:
-sudo apt-get install -y nvidia-docker2
+sudo apt-get install -y nvidia-container-toolkit
 sudo systemctl restart docker
 
 # 2. Verificar que funciona
-docker run --rm --gpus all nvidia/cuda:11.7.0-base-ubuntu20.04 nvidia-smi
+docker run --rm --gpus all nvidia/cuda:13.0.0-base-ubuntu24.04 nvidia-smi
 ```
 
 **Habilitar GPU en docker-compose:**
@@ -1228,6 +1222,9 @@ __pycache__/
 # Jupyter
 .ipynb_checkpoints/
 *.ipynb_backup
+
+# uv
+.venv/
 
 # Cache
 .cache/
@@ -1259,16 +1256,17 @@ solution/
 
 ```dockerfile
 # Usar imágenes oficiales
-FROM pytorch/pytorch:2.0.0-cuda11.7-cudnn8-runtime
+FROM pytorch/pytorch:2.13.0-cuda13.0-cudnn9-runtime
 
 # Mantener capas pequeñas
 RUN apt-get update && apt-get install -y \
     git curl \
     && rm -rf /var/lib/apt/lists/*
 
-# Copiar requirements primero (layer caching)
-COPY requirements.txt .
-RUN pip install -r requirements.txt
+# Copiar pyproject.toml/uv.lock primero (layer caching)
+RUN pip install --no-cache-dir uv
+COPY pyproject.toml uv.lock ./
+RUN uv sync --frozen --no-dev
 
 # Código al final
 COPY . .
@@ -1285,8 +1283,11 @@ RUN apt-get install curl
 # No usar :latest
 FROM pytorch/pytorch:latest  # ❌ No reproducible
 
+# No usar pip directo ni rangos abiertos (>=) — ver dependency-security-policy.md
+RUN pip install torch>=2.0  # ❌ no reproducible, no auditable
+
 # No instalar dependencias innecesarias
-RUN pip install tensorflow keras  # Si solo usas PyTorch
+# dependencies = ["tensorflow", "keras"]  # ❌ si solo usas PyTorch
 ```
 
 ---
@@ -1360,8 +1361,15 @@ RUN pip install tensorflow keras  # Si solo usas PyTorch
 
 - [PyTorch Documentation](https://pytorch.org/docs/)
 - [PyTorch Tutorials](https://pytorch.org/tutorials/)
-- [Python 3.11+ Docs](https://docs.python.org/3/)
+- [Python 3.13 Docs](https://docs.python.org/3/)
 - [NumPy Documentation](https://numpy.org/doc/)
+- [uv Documentation](https://docs.astral.sh/uv/)
+
+### Documentación del Bootcamp
+
+- [Versiones del Stack](../docs/stack-versions.md)
+- [Política de Seguridad de Dependencias](../docs/dependency-security-policy.md)
+- [Configuración con Docker](../docs/setup/con-docker.md) / [sin Docker](../docs/setup/sin-docker.md)
 
 ### Papers Fundamentales
 
@@ -1412,9 +1420,9 @@ Incluir en carpetas de recursos semanales:
 
 - [ ] README.md completo con objetivos y estructura
 - [ ] Rúbrica de evaluación definida
-- [ ] Dockerfile configurado para la semana
+- [ ] Dockerfile configurado para la semana (usa `uv sync`, no `pip install`)
 - [ ] docker-compose.yml con servicios necesarios
-- [ ] requirements.txt con dependencias específicas
+- [ ] pyproject.toml con dependencias específicas en versión exacta (`==`) + uv.lock generado
 - [ ] .dockerignore configurado
 - [ ] Material teórico (notebooks + markdown)
 - [ ] Al menos 3-4 prácticas guiadas
@@ -1508,8 +1516,8 @@ Al completar las 24 semanas, el estudiante será capaz de:
 
 ---
 
-**Última actualización**: Febrero 2026  
-**Versión**: 1.0  
+**Última actualización**: 12/07/2026  
+**Versión**: 1.1 (migración a `uv`, Python 3.13, PyTorch 2.13.0)  
 **Mantenido por**: Equipo Bootcamp PyTorch
 
 ---

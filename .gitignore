@@ -110,7 +110,6 @@ datasets/
 # ============================================
 # Docker
 # ============================================
-.dockerignore
 docker-compose.override.yml
 
 # ============================================
@@ -313,5 +312,7 @@ figures/
 *.lock
 !poetry.lock
 !Pipfile.lock
+!uv.lock
+!**/uv.lock
 .python-version
 pyrightconfig.json

@@ -63,7 +63,7 @@ Al finalizar esta semana podrás:
 
 ### Software
 
-- ✅ Docker 24+ instalado ([Guía de instalación](../../docs/docker-guide.md))
+- ✅ Docker 27+ instalado ([Guía de instalación](../../docs/setup/con-docker.md)) — o Python 3.13 + `uv` ([sin Docker](../../docs/setup/sin-docker.md))
 - ✅ VS Code (recomendado) o editor de texto
 - ✅ Git para control de versiones
 - ✅ Navegador web moderno

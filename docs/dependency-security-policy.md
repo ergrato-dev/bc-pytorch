@@ -1,0 +1,160 @@
+# 🔒 Política de Seguridad en Dependencias
+
+> **Audiencia**: Instructores, contributors y mantenedores del bootcamp.
+
+---
+
+## 🥇 Regla de Oro: SIEMPRE versiones exactas con `==`
+
+```toml
+# ✅ CORRECTO — versión exacta, reproducible y auditable
+dependencies = [
+    "numpy==2.5.1",
+    "pandas==3.0.3",
+    "torch==2.13.0",
+]
+
+# ❌ PROHIBIDO — rango abierto, deja entrar versiones vulnerables sin aviso
+dependencies = [
+    "numpy>=2.5.1",   # ← instala la más nueva, puede romper el bootcamp
+    "pandas^3.0.3",   # ← notación Poetry/npm, no válida en pyproject.toml
+    "torch",          # ← sin versión, completamente impredecible
+]
+```
+
+### ¿Por qué no `>=`?
+
+| Especificador | Problema |
+|---|---|
+| `>=X.Y.Z` | Instala la última disponible; puede traer una versión con CVE o breaking changes |
+| `^X.Y.Z` | Notación Poetry/npm. **Inválida en pyproject.toml estándar (PEP 508)** |
+| Sin versión | No reproducible. Cada `uv sync` puede dar un resultado diferente |
+| `==X.Y.*` | Permite parches que pueden incluir cambios de comportamiento |
+
+### ¿Por qué sí `==`?
+
+- **Reproducibilidad**: todos los estudiantes instalan exactamente lo mismo
+- **Auditabilidad**: se puede revisar CVEs para una versión específica
+- **Estabilidad**: el código del bootcamp siempre funciona igual
+- **Seguridad**: actualizaciones son decisiones conscientes y revisadas
+
+---
+
+## 🛠️ Herramienta de auditoría: `uv audit`
+
+Este bootcamp usa `uv audit` (uv ≥0.10.12) como herramienta principal de auditoría CVE — consulta la base de datos **OSV** directamente sobre el `uv.lock`, es nativo de `uv` (coherente con la preferencia del bootcamp) y 4-10x más rápido que `pip-audit`.
+
+```bash
+# Desde la carpeta de la semana (donde está pyproject.toml)
+uv audit
+```
+
+> ⚠️ `uv audit` está en **preview** (comando experimental) a la fecha de este documento. Si deja de estar disponible o falla en tu versión de `uv`, usar como respaldo:
+>
+> ```bash
+> pip install pip-audit
+> uv export --frozen --no-dev -o /tmp/requirements.txt
+> pip-audit -r /tmp/requirements.txt
+> ```
+
+---
+
+## 🚨 Auditoría CVE — Julio 2026
+
+Auditoría realizada el **12/07/2026** con `uv audit 0.11.23` contra **OSV** sobre `bootcamp/week-01-introduccion_python/uv.lock` (113 paquetes resueltos, incluyendo transitivas).
+
+### Resultado
+
+```
+$ uv audit
+Resolved 114 packages in 1ms
+Found no known vulnerabilities and no adverse project statuses in 113 packages
+```
+
+**Sin vulnerabilidades conocidas** en ninguna de las dependencias directas ni transitivas del stack de la Semana 1 (fundamentos Python/NumPy).
+
+### Paquetes auditados (dependencias directas)
+
+`numpy==2.5.1` · `pandas==3.0.3` · `matplotlib==3.11.0` · `seaborn==0.13.2` · `jupyterlab==4.6.1` · `ipywidgets==8.1.8` · `scikit-learn==1.9.0` · `pillow==12.3.0` · `tqdm==4.68.4`
+
+> Este resultado cubre solo el stack de fundamentos (semanas 1-6, sin PyTorch). Al crear el `pyproject.toml` de las semanas 7-24 (con `torch`, `torchvision`, etc.), correr `uv audit` de nuevo sobre ese lockfile y agregar una nueva entrada en esta sección con la fecha y el resultado real — **no asumir que el resultado de hoy sigue vigente para dependencias no auditadas todavía**.
+
+---
+
+## 📋 Versiones pineadas — Mapa de referencia
+
+Verificadas contra PyPI el 12/07/2026. Tabla de referencia para instructores al crear contenido nuevo.
+
+### Fundamentos (Semanas 1-6)
+
+| Paquete | Versión pineada | Notas |
+|---|---|---|
+| `numpy` | `2.5.1` | Requiere Python ≥3.12 |
+| `pandas` | `3.0.3` | Requiere Python ≥3.11 |
+| `matplotlib` | `3.11.0` | Requiere Python ≥3.11 |
+| `seaborn` | `0.13.2` | |
+| `jupyterlab` | `4.6.1` | |
+| `ipywidgets` | `8.1.8` | |
+| `scikit-learn` | `1.9.0` | Requiere Python ≥3.11 |
+| `pillow` | `12.3.0` | |
+| `tqdm` | `4.68.4` | |
+
+### PyTorch (Semanas 7-24)
+
+| Paquete | Versión pineada | Notas |
+|---|---|---|
+| `torch` | `2.13.0` | Imagen base: `pytorch/pytorch:2.13.0-cuda13.0-cudnn9-runtime` |
+| `torchvision` | `0.28.0` | Compatible con torch 2.13.0 |
+| `tensorboard` | `2.21.0` | |
+
+> ⚠️ Estas versiones deben **re-verificarse contra PyPI/Docker Hub** en el momento de crear el `pyproject.toml`/Dockerfile real de cada semana 7+ — el ecosistema PyTorch libera versiones frecuentemente y este documento puede quedar desactualizado. Ver procedimiento de actualización abajo.
+
+---
+
+## 🔄 Procedimiento para actualizar versiones
+
+Cuando se quiera actualizar una dependencia (por CVE nuevo o funcionalidad necesaria):
+
+### 1. Verificar versión y CVEs
+
+```bash
+# Versión más reciente en PyPI
+curl -s https://pypi.org/pypi/NOMBRE_PAQUETE/json | jq -r .info.version
+
+# Auditoría puntual con uv (dentro de la carpeta con pyproject.toml)
+uv add "paquete==NUEVA_VERSION" && uv audit
+```
+
+### 2. Actualizar en el `pyproject.toml` de la semana afectada
+
+```bash
+uv add "paquete==NUEVA_VERSION"
+uv lock
+```
+
+### 3. Verificar que no quedaron rangos abiertos
+
+```bash
+# Este comando debe retornar SOLO líneas con requires-python o "=="
+grep -rh '".*>=' bootcamp --include="pyproject.toml" | grep -v "^#"
+```
+
+### 4. Actualizar este documento
+
+- Agregar la entrada en la tabla de "Versiones pineadas"
+- Documentar en "Auditoría CVE" el resultado real de `uv audit` con fecha
+
+---
+
+## 🛡️ Próxima auditoría recomendada
+
+- **Frecuencia**: cada 3 meses o ante cualquier aviso de seguridad
+- **Herramienta**: `uv audit` (respaldo: `pip-audit`)
+- **Próxima fecha sugerida**: **Octubre 2026**
+- **Responsable**: Mantenedor del bootcamp
+
+---
+
+_Documento creado: 12/07/2026_
+_Última auditoría: 12/07/2026 (solo week-01 / stack de fundamentos)_
+_Próxima auditoría: 12/10/2026_

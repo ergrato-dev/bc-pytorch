@@ -8,10 +8,12 @@
 
 | Etapa | Imagen Recomendada | Tamaño | Uso RAM | GPU |
 |:------|:-------------------|:------:|:-------:|:---:|
-| **Weeks 1-6** | `python:3.11-slim` | ~120MB | ~200MB | ❌ |
-| **Weeks 7-12** | `pytorch/pytorch:2.2.0-cuda11.8-cudnn8-runtime` | ~4.5GB | ~500MB | ✅ |
-| **Weeks 13-18** | `pytorch/pytorch:2.2.0-cuda11.8-cudnn8-runtime` | ~4.5GB | ~1GB | ✅ |
-| **Weeks 19-24** | `pytorch/pytorch:2.2.0-cuda11.8-cudnn8-runtime` | ~4.5GB | ~1-2GB | ✅ |
+| **Weeks 1-6** | `python:3.13-slim` | ~130MB | ~200MB | ❌ |
+| **Weeks 7-12** | `pytorch/pytorch:2.13.0-cuda13.0-cudnn9-runtime` | ~5GB | ~500MB | ✅ |
+| **Weeks 13-18** | `pytorch/pytorch:2.13.0-cuda13.0-cudnn9-runtime` | ~5GB | ~1GB | ✅ |
+| **Weeks 19-24** | `pytorch/pytorch:2.13.0-cuda13.0-cudnn9-runtime` | ~5GB | ~1-2GB | ✅ |
+
+> Ver [stack-versions.md](stack-versions.md) para el detalle de versiones y [dependency-security-policy.md](dependency-security-policy.md) para la auditoría CVE de estas versiones.
 
 ---
 
@@ -23,7 +25,8 @@
 2. **Slim sobre Standard**: Python slim reduce ~500MB vs versión completa
 3. **Runtime sobre Devel**: Imágenes runtime son ~2GB más pequeñas que devel
 4. **Multi-stage builds**: Para producción (Weeks 23-24)
-5. **Layer caching**: requirements.txt primero, código después
+5. **Layer caching**: `pyproject.toml` + `uv.lock` primero, código después
+6. **`uv` en vez de `pip`**: resolución de dependencias más rápida y reproducible (`uv.lock`)
 
 ---
 
@@ -34,15 +37,15 @@
 #### Opción 1: **Python Slim** (⭐ RECOMENDADA)
 
 ```dockerfile
-FROM python:3.11-slim-bookworm
+FROM python:3.13-slim-bookworm
 
-# Tamaño: ~120MB base
+# Tamaño: ~130MB base
 # RAM: ~200MB en ejecución
 # GPU: No necesaria
 ```
 
 **Ventajas:**
-- ✅ Muy ligera (~120MB)
+- ✅ Muy ligera (~130MB)
 - ✅ Debian-based (compatible con la mayoría de paquetes)
 - ✅ Suficiente para NumPy, Pandas, Matplotlib
 - ✅ Rápida de descargar y construir
@@ -53,7 +56,7 @@ FROM python:3.11-slim-bookworm
 #### Opción 2: Python Standard (Fallback)
 
 ```dockerfile
-FROM python:3.11-bookworm
+FROM python:3.13-bookworm
 
 # Tamaño: ~1GB base
 # RAM: ~250MB en ejecución
@@ -68,39 +71,52 @@ FROM python:3.11-bookworm
 #### Opción 1: **PyTorch Runtime** (⭐ RECOMENDADA)
 
 ```dockerfile
-FROM pytorch/pytorch:2.2.0-cuda11.8-cudnn8-runtime
+FROM pytorch/pytorch:2.13.0-cuda13.0-cudnn9-runtime
 
-# Tamaño: ~4.5GB
+# Tamaño: ~5GB
 # RAM: ~500MB-2GB según uso
-# GPU: CUDA 11.8 optimizado
+# GPU: CUDA 13.0 optimizado
 ```
 
 **Ventajas:**
-- ✅ PyTorch 2.2.0 pre-instalado
-- ✅ CUDA 11.8 + cuDNN 8 optimizados
+- ✅ PyTorch 2.13.0 pre-instalado
+- ✅ CUDA 13.0 + cuDNN 9 optimizados
 - ✅ Runtime-only (sin herramientas de compilación)
 - ✅ Menor que devel (~2GB de ahorro)
 - ✅ Compatible con la mayoría de GPUs modernas
 
 **Desventajas:**
-- ⚠️ Tamaño considerable (4.5GB)
+- ⚠️ Tamaño considerable (~5GB)
 - ⚠️ Requiere NVIDIA Container Toolkit para GPU
 
 #### Opción 2: PyTorch CPU-only (Para laptops sin GPU)
 
 ```dockerfile
-FROM pytorch/pytorch:2.2.0-cuda11.8-cudnn8-runtime
+FROM python:3.13-slim-bookworm
 
-# Al inicio del Dockerfile, forzar instalación CPU
-RUN pip uninstall -y torch torchvision torchaudio && \
-    pip install --no-cache-dir \
-    torch==2.2.0+cpu \
-    torchvision==0.17.0+cpu \
-    torchaudio==2.2.0+cpu \
-    -f https://download.pytorch.org/whl/torch_stable.html
+RUN pip install --no-cache-dir uv
+WORKDIR /bootcamp
+COPY pyproject.toml uv.lock ./
 
-# Tamaño: ~2GB (ahorro de 2.5GB)
+# pyproject.toml debe declarar el índice CPU de PyTorch y fijar torch/torchvision
+# a ese índice (ver bloque [tool.uv] más abajo) — uv sync respeta esa config.
+RUN uv sync --frozen --no-dev
+
+# Tamaño: ~2GB (ahorro de 3GB frente a la imagen GPU)
 # RAM: ~300-800MB según uso
+```
+
+`pyproject.toml` correspondiente (declara el índice CPU y fija `torch`/`torchvision` a él — `uv` no acepta `--index` en `uv sync`, la fuente se configura en el proyecto):
+
+```toml
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu" }]
+torchvision = [{ index = "pytorch-cpu" }]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
 ```
 
 **Ventajas:**
@@ -111,29 +127,9 @@ RUN pip uninstall -y torch torchvision torchaudio && \
 **Desventajas:**
 - ⚠️ Entrenamiento 10-50x más lento que GPU
 
-#### Opción 3: Build desde Debian Slim + PyTorch
+#### Opción 3: Build desde Debian Slim + PyTorch (equivalente a Opción 2)
 
-```dockerfile
-FROM python:3.11-slim-bookworm
-
-# Instalar PyTorch CPU-only desde cero
-RUN pip install --no-cache-dir \
-    torch==2.2.0+cpu \
-    torchvision==0.17.0+cpu \
-    torchaudio==2.2.0+cpu \
-    -f https://download.pytorch.org/whl/torch_stable.html
-
-# Tamaño: ~1.8GB
-# RAM: ~300-800MB
-```
-
-**Ventajas:**
-- ✅ Más control sobre dependencias
-- ✅ Ligeramente más pequeña que imagen oficial CPU
-
-**Desventajas:**
-- ⚠️ Más lenta de construir
-- ⚠️ Potenciales problemas de compatibilidad
+La Opción 2 ya construye desde `python:3.13-slim-bookworm` — no hace falta una variante adicional. Si se necesita más control sobre el índice de paquetes, ajustar el flag `--index` de `uv sync`/`uv add` en el Dockerfile de la Opción 2.
 
 ---
 
@@ -145,7 +141,7 @@ RUN pip install --no-cache-dir \
 # ============================================
 # STAGE: Base Image
 # ============================================
-FROM python:3.11-slim-bookworm AS base
+FROM python:3.13-slim-bookworm AS base
 
 LABEL maintainer="Bootcamp PyTorch"
 LABEL description="Entorno optimizado Weeks 1-6"
@@ -153,12 +149,11 @@ LABEL description="Entorno optimizado Weeks 1-6"
 # Variables de entorno
 ENV PYTHONUNBUFFERED=1 \
     PYTHONDONTWRITEBYTECODE=1 \
-    PIP_NO_CACHE_DIR=1 \
-    PIP_DISABLE_PIP_VERSION_CHECK=1 \
+    UV_SYSTEM_PYTHON=1 \
     DEBIAN_FRONTEND=noninteractive
 
 # ============================================
-# STAGE: Builder (dependencias compiladas)
+# STAGE: Builder (dependencias resueltas por uv)
 # ============================================
 FROM base AS builder
 
@@ -167,16 +162,13 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     build-essential \
     && rm -rf /var/lib/apt/lists/*
 
-# Copiar requirements y crear venv
+RUN pip install --no-cache-dir uv
+
+# Copiar pyproject.toml/uv.lock y sincronizar en un venv aislado
 WORKDIR /build
-COPY requirements.txt .
-
-# Instalar en virtual environment para aislar
-RUN python -m venv /opt/venv
-ENV PATH="/opt/venv/bin:$PATH"
-
-RUN pip install --no-cache-dir --upgrade pip && \
-    pip install --no-cache-dir -r requirements.txt
+COPY pyproject.toml uv.lock ./
+ENV UV_PROJECT_ENVIRONMENT=/opt/venv
+RUN uv sync --frozen --no-dev
 
 # ============================================
 # STAGE: Runtime (imagen final)
@@ -210,7 +202,7 @@ CMD ["jupyter", "lab", \
 **Resultado:**
 - 📦 Tamaño final: ~400-500MB (vs ~1.2GB sin optimizar)
 - 🚀 Ahorro: ~60% del tamaño
-- ⚡ Build time: ~3-5 min primera vez, <30s con cache
+- ⚡ Build time: ~2-4 min primera vez (uv resuelve más rápido que pip), <30s con cache
 
 ---
 
@@ -220,7 +212,7 @@ CMD ["jupyter", "lab", \
 # ============================================
 # IMAGEN BASE: PyTorch Runtime
 # ============================================
-FROM pytorch/pytorch:2.2.0-cuda11.8-cudnn8-runtime
+FROM pytorch/pytorch:2.13.0-cuda13.0-cudnn9-runtime
 
 LABEL maintainer="Bootcamp PyTorch"
 LABEL description="Entorno optimizado Weeks 7-24"
@@ -228,7 +220,7 @@ LABEL description="Entorno optimizado Weeks 7-24"
 # Variables de entorno
 ENV PYTHONUNBUFFERED=1 \
     PYTHONDONTWRITEBYTECODE=1 \
-    PIP_NO_CACHE_DIR=1 \
+    UV_SYSTEM_PYTHON=1 \
     DEBIAN_FRONTEND=noninteractive \
     TORCH_HOME=/bootcamp/.cache/torch \
     JUPYTER_ENABLE_LAB=yes
@@ -239,14 +231,14 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     curl \
     && rm -rf /var/lib/apt/lists/*
 
+RUN pip install --no-cache-dir uv
+
 WORKDIR /bootcamp
 
-# Copiar requirements
-COPY requirements.txt .
-
-# Instalar dependencias Python
-RUN pip install --no-cache-dir --upgrade pip && \
-    pip install --no-cache-dir -r requirements.txt
+# Copiar pyproject.toml/uv.lock (torch/torchvision ya vienen en la imagen base;
+# el resto de dependencias del pyproject se resuelven sobre ellos)
+COPY pyproject.toml uv.lock ./
+RUN uv sync --frozen --no-dev
 
 # Crear directorios
 RUN mkdir -p data checkpoints .cache
@@ -258,7 +250,7 @@ EXPOSE 8888
 HEALTHCHECK --interval=30s --timeout=3s --start-period=5s \
     CMD curl -f http://localhost:8888/api || exit 1
 
-CMD ["jupyter", "lab", \
+CMD ["uv", "run", "jupyter", "lab", \
      "--ip=0.0.0.0", \
      "--port=8888", \
      "--no-browser", \
@@ -267,66 +259,55 @@ CMD ["jupyter", "lab", \
 ```
 
 **Resultado:**
-- 📦 Tamaño: ~5GB (vs ~7GB con imagen devel)
-- 🚀 Ahorro: ~28% vs devel
+- 📦 Tamaño: ~5.3GB (vs ~7GB con imagen devel)
+- 🚀 Ahorro: ~24% vs devel
 - ⚡ GPU-ready con CUDA
 
 ---
 
-## 🎯 Requirements.txt Optimizados
+## 🎯 pyproject.toml Optimizado
+
+Ver [stack-versions.md](stack-versions.md) para el template completo. Resumen por etapa (versiones exactas — ver [dependency-security-policy.md](dependency-security-policy.md) para por qué `==` y no `>=`):
 
 ### Weeks 1-6: Python Fundamentos
 
-```txt
-# Core científico (total ~150MB)
-numpy==1.26.4
-pandas==2.2.0
-matplotlib==3.8.2
-seaborn==0.13.2
-
-# Jupyter
-jupyterlab==4.0.13
-ipywidgets==8.1.2
-ipykernel==6.29.2
-
-# Utilidades
-tqdm==4.66.2
-pillow==10.2.0
-scikit-learn==1.4.1.post1
-
+```toml
+dependencies = [
+    "numpy==2.5.1",
+    "pandas==3.0.3",
+    "matplotlib==3.11.0",
+    "seaborn==0.13.2",
+    "jupyterlab==4.6.1",
+    "ipywidgets==8.1.8",
+    "scikit-learn==1.9.0",
+    "pillow==12.3.0",
+    "tqdm==4.68.4",
+]
 # Total instalado: ~150-200MB
 ```
 
 ### Weeks 7-24: PyTorch
 
-```txt
-# Jupyter (PyTorch ya está en imagen base)
-jupyterlab==4.0.13
-ipywidgets==8.1.2
-ipykernel==6.29.2
+```toml
+dependencies = [
+    # torch/torchvision ya están en la imagen base pytorch/pytorch:*-runtime
+    "jupyterlab==4.6.1",
+    "ipywidgets==8.1.8",
+    "numpy==2.5.1",
+    "pandas==3.0.3",
+    "matplotlib==3.11.0",
+    "seaborn==0.13.2",
+    "tensorboard==2.21.0",
+    "tqdm==4.68.4",
+    "scikit-learn==1.9.0",
 
-# Científico adicional
-numpy==1.26.4
-pandas==2.2.0
-matplotlib==3.8.2
-seaborn==0.13.2
+    # Visión (solo si es necesario)
+    # "opencv-python-headless==...",  # +100MB
 
-# ML/DL Tools
-tensorboard==2.16.2
-torchinfo==1.8.0
-tqdm==4.66.2
-scikit-learn==1.4.1.post1
-
-# Visión (solo si es necesario)
-# opencv-python-headless==4.9.0.80  # +100MB
-# albumentations==1.4.0              # +50MB
-
-# NLP (solo weeks 19-24)
-# transformers==4.38.1               # +500MB
-# tokenizers==0.15.2                 # +30MB
-
+    # NLP (solo weeks 19-24)
+    # "transformers==...",            # +500MB
+]
 # Total adicional: ~200-300MB (sin opcionales)
-# Total con opcionales: ~1GB
 ```
 
 ---
@@ -334,8 +315,6 @@ scikit-learn==1.4.1.post1
 ## 🔧 docker-compose.yml Optimizado
 
 ```yaml
-version: '3.8'
-
 services:
   jupyter:
     build:
@@ -344,29 +323,29 @@ services:
       # Cache de layers
       cache_from:
         - bootcamp-week-${WEEK_NUM:-01}:latest
-    
+
     image: bootcamp-week-${WEEK_NUM:-01}:latest
     container_name: bootcamp-week-${WEEK_NUM:-01}
-    
+
     ports:
       - "${JUPYTER_PORT:-8888}:8888"
-    
+
     volumes:
       # Bind mounts específicos (no todo el directorio)
       - ./1-teoria:/bootcamp/1-teoria:ro
       - ./2-practicas:/bootcamp/2-practicas
       - ./3-proyecto:/bootcamp/3-proyecto
       - ./data:/bootcamp/data
-      
+
       # Named volumes para cache
       - checkpoints:/bootcamp/checkpoints
       - cache:/bootcamp/.cache
-    
+
     environment:
       - JUPYTER_TOKEN=${JUPYTER_TOKEN:-bootcamp}
       - PYTHONPATH=/bootcamp
       - WEEK_NUM=${WEEK_NUM:-01}
-    
+
     # Recursos limitados (ajustar según máquina)
     deploy:
       resources:
@@ -381,10 +360,10 @@ services:
             - driver: nvidia
               count: 1
               capabilities: [gpu]
-    
+
     # Restart policy
     restart: unless-stopped
-    
+
     # Health check
     healthcheck:
       test: ["CMD", "curl", "-f", "http://localhost:8888/api"]
@@ -392,7 +371,7 @@ services:
       timeout: 3s
       retries: 3
       start_period: 10s
-    
+
     stdin_open: true
     tty: true
 
@@ -467,7 +446,7 @@ docker run --rm -it \
 ### Sin Optimización
 
 ```
-python:3.11                          1.01GB
+python:3.13                          1.05GB
 + NumPy, Pandas, Jupyter            +350MB
 + Matplotlib, Seaborn               +150MB
 + Build tools (gcc, etc)            +500MB
@@ -478,7 +457,7 @@ TOTAL Week 1-6:                      ~2GB ❌
 ### Con Optimización (Multi-stage)
 
 ```
-python:3.11-slim                     120MB
+python:3.13-slim                     130MB
 + NumPy, Pandas, Jupyter            +250MB
 + Matplotlib, Seaborn               +100MB
 + Runtime deps only                  +30MB
@@ -491,8 +470,8 @@ AHORRO:                              ~75%
 
 ```
 pytorch/pytorch:devel               ~7GB ❌
-pytorch/pytorch:runtime             ~4.5GB ✅
-python:slim + torch CPU             ~1.8GB ✅✅ (sin GPU)
+pytorch/pytorch:runtime             ~5GB ✅
+python:slim + torch CPU             ~2GB ✅✅ (sin GPU)
 ```
 
 ---
@@ -503,13 +482,15 @@ python:slim + torch CPU             ~1.8GB ✅✅ (sin GPU)
 
 ```dockerfile
 # Weeks 1-6: Python slim multi-stage
-FROM python:3.11-slim-bookworm
+FROM python:3.13-slim-bookworm
 # ↳ Tamaño: ~500MB
 
-# Weeks 7-24: PyTorch CPU-only
-FROM python:3.11-slim-bookworm
-RUN pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
-# ↳ Tamaño: ~1.8GB
+# Weeks 7-24: PyTorch CPU-only (índice CPU declarado en pyproject.toml, ver Opción 2 arriba)
+FROM python:3.13-slim-bookworm
+RUN pip install --no-cache-dir uv
+COPY pyproject.toml uv.lock ./
+RUN uv sync --frozen --no-dev
+# ↳ Tamaño: ~2GB
 ```
 
 **Ventajas:**
@@ -524,7 +505,7 @@ RUN pip install torch torchvision --index-url https://download.pytorch.org/whl/c
 
 ```dockerfile
 # Weeks 7-24: PyTorch Runtime GPU
-FROM pytorch/pytorch:2.2.0-cuda11.8-cudnn8-runtime
+FROM pytorch/pytorch:2.13.0-cuda13.0-cudnn9-runtime
 # ↳ Tamaño: ~5GB
 ```
 
@@ -541,13 +522,15 @@ FROM pytorch/pytorch:2.2.0-cuda11.8-cudnn8-runtime
 
 ```dockerfile
 # Multi-stage ultra-optimizado
-FROM pytorch/pytorch:2.2.0-cuda11.8-cudnn8-runtime AS builder
-# ... instalar deps y entrenar modelo ...
+FROM pytorch/pytorch:2.13.0-cuda13.0-cudnn9-runtime AS builder
+# ... instalar deps con uv y entrenar modelo ...
 
-FROM python:3.11-slim-bookworm AS runtime
+FROM python:3.13-slim-bookworm AS runtime
 COPY --from=builder /model /model
-RUN pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
-# ↳ Tamaño: ~800MB (solo inferencia)
+RUN pip install --no-cache-dir uv
+COPY pyproject.toml uv.lock ./
+RUN uv sync --frozen --no-dev
+# ↳ Tamaño: ~800MB (solo inferencia, índice CPU declarado en pyproject.toml)
 ```
 
 ---
@@ -559,11 +542,11 @@ RUN pip install torch torchvision --index-url https://download.pytorch.org/whl/c
 ```dockerfile
 # ❌ MAL: Cambios invalidan todo el cache
 COPY . /app
-RUN pip install -r requirements.txt
+RUN uv sync --frozen --no-dev
 
-# ✅ BIEN: requirements primero (rara vez cambia)
-COPY requirements.txt .
-RUN pip install -r requirements.txt
+# ✅ BIEN: pyproject.toml/uv.lock primero (rara vez cambian)
+COPY pyproject.toml uv.lock ./
+RUN uv sync --frozen --no-dev
 COPY . /app
 ```
 
@@ -584,11 +567,11 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 
 ### 3. **Usar .dockerignore**
 
-> ✅ **Nota**: El bootcamp ya incluye `.dockerignore` en la raíz y en cada una de las 24 semanas.
+> ✅ **Nota**: El bootcamp ya incluye `.dockerignore` en la raíz y en cada semana con contenido.
 
 **Ubicaciones:**
-- `/.dockerignore` - Configuración exhaustiva (79 líneas) para builds desde la raíz
-- `/bootcamp/week-XX/.dockerignore` - Configuración enfocada (33 líneas) por semana
+- `/.dockerignore` - Configuración exhaustiva para builds desde la raíz
+- `/bootcamp/week-XX-tema/.dockerignore` - Configuración enfocada por semana
 
 **Ejemplo de contenido (configuración de semana):**
 
@@ -598,6 +581,7 @@ __pycache__/
 *.pyc
 .git/
 .vscode/
+.venv/
 data/
 checkpoints/
 *.pth
@@ -633,9 +617,9 @@ docker build \
 
 | Escenario | Imagen Base | Tamaño | RAM |
 |:----------|:------------|:------:|:---:|
-| **Dev local (Weeks 1-6)** | `python:3.11-slim` | ~500MB | ~200MB |
-| **Dev local (Weeks 7-24, CPU)** | `python:3.11-slim` + torch CPU | ~1.8GB | ~500MB |
-| **Servidor GPU (Weeks 7-24)** | `pytorch/pytorch:2.2.0-...-runtime` | ~5GB | ~1GB |
+| **Dev local (Weeks 1-6)** | `python:3.13-slim` | ~500MB | ~200MB |
+| **Dev local (Weeks 7-24, CPU)** | `python:3.13-slim` + torch CPU | ~2GB | ~500MB |
+| **Servidor GPU (Weeks 7-24)** | `pytorch/pytorch:2.13.0-cuda13.0-cudnn9-runtime` | ~5GB | ~1GB |
 | **Producción (inference)** | Multi-stage slim | ~800MB | ~300MB |
 
 ---
@@ -644,9 +628,10 @@ docker build \
 
 - [Python Official Images](https://hub.docker.com/_/python)
 - [PyTorch Docker Images](https://hub.docker.com/r/pytorch/pytorch)
+- [uv Documentation](https://docs.astral.sh/uv/)
 - [Docker Multi-stage Builds](https://docs.docker.com/build/building/multi-stage/)
 - [Docker Best Practices](https://docs.docker.com/develop/dev-best-practices/)
 
 ---
 
-_Última actualización: Febrero 2026 | Bootcamp PyTorch Zero to Hero_
+_Última actualización: 12/07/2026 | Bootcamp PyTorch Zero to Hero_

@@ -27,13 +27,14 @@ Guía paso a paso para crear contenido semanal:
 - Tiempos estimados por fase
 - Ejemplos prácticos basados en [bc-javascript-es2023](https://github.com/ergrato-dev/bc-javascript-es2023)
 
-### docker-guide.md *(Por crear)*
-Guía completa de uso de Docker:
-- Instalación y configuración
-- Comandos básicos
-- Uso de GPU con NVIDIA Docker
-- Troubleshooting común
-- Best practices
+### [stack-versions.md](stack-versions.md)
+Versiones oficiales del stack (Python, uv, Docker, PyTorch, etc.) con templates de `pyproject.toml`/Dockerfile por etapa.
+
+### [dependency-security-policy.md](dependency-security-policy.md)
+Política de seguridad de dependencias: regla de versiones exactas (`==`), auditoría CVE con `uv audit`, procedimiento de actualización.
+
+### [setup/con-docker.md](setup/con-docker.md) y [setup/sin-docker.md](setup/sin-docker.md)
+Guías de instalación paso a paso, con y sin Docker (incluye GPU con NVIDIA Container Toolkit y troubleshooting común).
 
 ## 🎯 Propósito
 

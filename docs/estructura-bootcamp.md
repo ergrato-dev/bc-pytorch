@@ -29,26 +29,34 @@ bc-pytorch/
 │
 ├── docs/                       # Documentación adicional
 │   ├── estructura-bootcamp.md  # Este archivo
-│   └── docker-guide.md         # Guía de Docker (por crear)
+│   ├── stack-versions.md       # Versiones oficiales del stack
+│   ├── dependency-security-policy.md  # Política de seguridad y auditoría CVE
+│   ├── docker-images-optimized.md
+│   └── setup/
+│       ├── con-docker.md
+│       └── sin-docker.md
 │
 └── bootcamp/                   # Contenido del bootcamp
-    ├── week-01/                # Semana 1
-    ├── week-02/                # Semana 2
-    ├── ...                     # Semanas 3-23
-    └── week-24/                # Semana 24
+    ├── week-01-introduccion_python/   # Semana 1
+    ├── week-02-.../                   # Semana 2 (nombre = slug del H1 del README)
+    ├── ...                             # Semanas 3-23
+    └── week-24-.../                    # Semana 24
 ```
+
+> El nombre de cada carpeta es `week-XX-tema_snake_case`, donde el slug se deriva del título H1 del `README.md` de la semana (minúsculas, sin acentos, palabras unidas con `_`).
 
 ## 🗂️ Estructura de Cada Semana
 
-Cada semana (`week-XX/`) sigue esta estructura estandarizada:
+Cada semana (`week-XX-tema_snake_case/`) sigue esta estructura estandarizada:
 
 ```
-week-XX/
+week-XX-tema_snake_case/
 ├── README.md                     # Descripción, objetivos, navegación
 ├── rubrica-evaluacion.md         # Criterios de evaluación (30/40/30)
 ├── Dockerfile                    # Imagen Docker personalizada
 ├── docker-compose.yml            # Configuración de servicios
-├── requirements.txt              # Dependencias Python específicas
+├── pyproject.toml                # Dependencias Python (gestionadas con uv)
+├── uv.lock                       # Lockfile reproducible (uv sync / uv audit)
 ├── .dockerignore                 # Archivos a ignorar en build Docker
 │
 ├── 0-assets/                     # Recursos visuales
@@ -220,10 +228,12 @@ Los archivos `.dockerignore` optimizan la construcción de imágenes Docker:
 
 ## 🔗 Referencias
 
-- [Copilot Instructions](.github/copilot-instructions.md) - Guías completas de desarrollo
+- [Copilot Instructions](../.github/copilot-instructions.md) - Guías completas de desarrollo
+- [Versiones del Stack](stack-versions.md) - Versiones oficiales pinadas por etapa
+- [Política de Seguridad de Dependencias](dependency-security-policy.md) - Regla `==`, auditoría CVE con `uv audit`
 - [CONTRIBUTING.md](../CONTRIBUTING.md) - Cómo contribuir respetando la estructura
 - [.gitignore](../.gitignore) - Qué archivos se excluyen del repositorio
 
 ---
 
-*Última actualización: Febrero 2026*
+*Última actualización: 12/07/2026*
