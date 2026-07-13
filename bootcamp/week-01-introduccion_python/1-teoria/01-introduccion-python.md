@@ -237,20 +237,19 @@ Para garantizar reproducibilidad, usamos **Docker** con una imagen pre-configura
 
 ```bash
 # Iniciar el entorno
-cd bootcamp/week-01/
-docker-compose up
+cd bootcamp/week-01-introduccion_python/
+docker compose up
 ```
 
 ### ¿Qué Incluye Nuestra Imagen?
 
 ```dockerfile
-# Python 3.11 oficial
-FROM python:3.11-slim
+# Python 3.13 oficial
+FROM python:3.13-slim
 
 # Herramientas esenciales
 - Jupyter Lab
-- IPython
-- pip (gestor de paquetes)
+- uv (gestor de paquetes, ver docs/dependency-security-policy.md)
 ```
 
 ### Verificar Instalación
@@ -263,8 +262,8 @@ print(f"Python path: {sys.executable}")
 
 **Salida esperada**:
 ```
-Python version: 3.11.x ...
-Python path: /usr/local/bin/python
+Python version: 3.13.x ...
+Python path: /bootcamp/.venv/bin/python
 ```
 
 ---

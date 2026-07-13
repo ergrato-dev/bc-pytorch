@@ -1,0 +1,36 @@
+# ============================================================
+# Week 02 — Estructuras de Datos y Control de Flujo
+# Bootcamp PyTorch Zero to Hero
+# ============================================================
+# Gestor de paquetes: uv (https://docs.astral.sh/uv/)
+#
+# Uso:
+#   uv sync                    # instalar dependencias
+#   uv run jupyter lab         # levantar Jupyter Lab
+#   uv audit                   # auditar CVEs contra OSV
+#
+# Ver docs/dependency-security-policy.md para la regla de versiones
+# exactas (==) y el historial de auditorías.
+# ============================================================
+
+[project]
+name = "bc-pytorch-week-02"
+version = "0.1.0"
+description = "Bootcamp PyTorch — Week 02: Estructuras de Datos y Control de Flujo"
+requires-python = "==3.13.*"
+
+dependencies = [
+    "numpy==2.5.1",
+    "pandas==3.0.3",
+    "matplotlib==3.11.0",
+    "seaborn==0.13.2",
+    "jupyterlab==4.6.1",
+    "ipywidgets==8.1.8",
+    "scikit-learn==1.9.0",
+    "pillow==12.3.0",
+    "tqdm==4.68.4",
+]
+
+[tool.ruff]
+target-version = "py313"
+line-length = 100

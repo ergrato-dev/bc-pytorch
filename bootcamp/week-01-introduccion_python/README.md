@@ -30,9 +30,10 @@ Al finalizar esta semana podrás:
 
 ### Prácticas Guiadas (2-practicas/)
 
-- [Práctica 1: Variables y Operadores](2-practicas/practica-01-variables-operadores/)
-- [Práctica 2: Condicionales y Bucles](2-practicas/practica-02-condicionales-bucles/)
-- [Práctica 3: Funciones](2-practicas/practica-03-funciones/)
+- [Práctica 1: Variables y Tipos de Datos](2-practicas/practica-01-variables-tipos/)
+- [Práctica 2: Operadores](2-practicas/practica-02-operadores/)
+- [Práctica 3: Control de Flujo](2-practicas/practica-03-control-flujo/)
+- [Práctica 4: Funciones](2-practicas/practica-04-funciones/)
 
 ### Proyecto Semanal (3-proyecto/) 🚀
 
@@ -48,7 +49,7 @@ Al finalizar esta semana podrás:
 | Actividad | Tiempo | Descripción |
 |-----------|--------|-------------|
 | 📖 **Teoría** | 2h | Lectura de material y notebooks interactivos |
-| 💻 **Prácticas** | 2h | 3 ejercicios guiados progresivos |
+| 💻 **Prácticas** | 2h | 4 ejercicios guiados progresivos |
 | 🚀 **Proyecto** | 3h | Calculadora interactiva con funciones avanzadas |
 
 ---
@@ -76,13 +77,13 @@ Al finalizar esta semana podrás:
 
 ```bash
 # Navegar a la carpeta de la semana
-cd bootcamp/week-01/
+cd bootcamp/week-01-introduccion_python/
 
 # Construir la imagen Docker
-docker-compose build
+docker compose build
 
 # Iniciar Jupyter Lab
-docker-compose up
+docker compose up
 ```
 
 ### 2. Acceder a Jupyter Lab
@@ -107,15 +108,16 @@ Abre tu navegador en: `http://localhost:8888`
 ## 🗂️ Estructura de Archivos
 
 ```
-week-01/
+week-01-introduccion_python/
 ├── README.md                    # Este archivo
 ├── rubrica-evaluacion.md        # Criterios de evaluación
-├── Dockerfile                   # Imagen Docker Python 3.11
+├── Dockerfile                   # Imagen Docker Python 3.13
 ├── docker-compose.yml           # Configuración de servicios
-├── requirements.txt             # Dependencias Python
+├── pyproject.toml               # Dependencias Python (uv)
+├── uv.lock                      # Lockfile reproducible
 ├── 0-assets/                    # Diagramas y recursos visuales
-│   ├── 01-python-ecosystem.png
-│   ├── 02-data-types.png
+│   ├── 01-python-ecosystem.svg
+│   ├── 02-data-types.svg
 │   └── README.md
 ├── 1-teoria/                    # Material teórico
 │   ├── 01-introduccion-python.md
@@ -127,25 +129,21 @@ week-01/
 │   │   └── 01_python_fundamentals.ipynb
 │   └── README.md
 ├── 2-practicas/                 # Ejercicios guiados
-│   ├── practica-01-variables-operadores/
-│   ├── practica-02-condicionales-bucles/
-│   └── practica-03-funciones/
+│   ├── practica-01-variables-tipos/
+│   ├── practica-02-operadores/
+│   ├── practica-03-control-flujo/
+│   └── practica-04-funciones/
 ├── 3-proyecto/                  # Proyecto integrador
 │   ├── README.md
-│   ├── starter/
-│   │   └── calculadora.py
-│   └── solution/
-│       └── calculadora.py
+│   └── starter/
+│       └── calculadora.ipynb
 ├── 4-recursos/                  # Recursos adicionales
-│   ├── papers/
-│   ├── videos/
+│   ├── ebooks-free/
+│   ├── videografia/
 │   └── webgrafia/
-├── 5-glosario/                  # Términos clave
-│   ├── README.md
-│   └── cheat-sheet.md
-├── data/                        # Datos (si aplica)
-├── output/                      # Salidas generadas
-└── results/                     # Resultados de prácticas
+└── 5-glosario/                  # Términos clave
+    ├── README.md
+    └── cheat-sheet.md
 ```
 
 ---
@@ -174,7 +172,7 @@ Esta semana aprenderás:
 
 | ⬅️ Anterior | 🏠 Índice | ➡️ Siguiente |
 |:-----------|:----------:|-------------:|
-| — | [Bootcamp](../../README.md) | [Week 02](../week-02/README.md) |
+| — | [Bootcamp](../../README.md) | [Week 02](../week-02-estructuras_datos_y_control_flujo/README.md) |
 
 ---
 
@@ -277,8 +275,8 @@ Ver [rubrica-evaluacion.md](rubrica-evaluacion.md) para criterios detallados.
 
 ```bash
 # Paso 1: Iniciar Docker
-cd bootcamp/week-01/
-docker-compose up
+cd bootcamp/week-01-introduccion_python/
+docker compose up
 
 # Paso 2: Abrir navegador
 open http://localhost:8888

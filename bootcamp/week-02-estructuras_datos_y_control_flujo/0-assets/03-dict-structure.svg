@@ -1,0 +1,51 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="400" fill="#1a1a2e"/>
+
+  <text x="400" y="40" font-family="system-ui, sans-serif" font-size="28" font-weight="bold" fill="#e2e8f0" text-anchor="middle">
+    Estructura de un Diccionario
+  </text>
+
+  <text x="400" y="75" font-family="Courier New, monospace" font-size="15" fill="#a0aec0" text-anchor="middle">
+    persona = {"nombre": "Ana", "edad": 25, "ciudad": "Bogotá"}
+  </text>
+
+  <!-- key-value pairs -->
+  <g font-family="Courier New, monospace" font-size="15">
+    <rect x="80" y="110" width="180" height="50" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+    <text x="170" y="140" fill="#4299e1" text-anchor="middle">"nombre"</text>
+    <text x="300" y="140" fill="#e2e8f0" text-anchor="middle">→</text>
+    <rect x="330" y="110" width="140" height="50" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+    <text x="400" y="140" fill="#48bb78" text-anchor="middle">"Ana"</text>
+
+    <rect x="80" y="175" width="180" height="50" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+    <text x="170" y="205" fill="#4299e1" text-anchor="middle">"edad"</text>
+    <text x="300" y="205" fill="#e2e8f0" text-anchor="middle">→</text>
+    <rect x="330" y="175" width="140" height="50" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+    <text x="400" y="205" fill="#48bb78" text-anchor="middle">25</text>
+
+    <rect x="80" y="240" width="180" height="50" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+    <text x="170" y="270" fill="#4299e1" text-anchor="middle">"ciudad"</text>
+    <text x="300" y="270" fill="#e2e8f0" text-anchor="middle">→</text>
+    <rect x="330" y="240" width="140" height="50" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+    <text x="400" y="270" fill="#48bb78" text-anchor="middle">"Bogotá"</text>
+  </g>
+
+  <text x="170" y="105" font-family="system-ui, sans-serif" font-size="13" fill="#a0aec0" text-anchor="middle">clave</text>
+  <text x="400" y="105" font-family="system-ui, sans-serif" font-size="13" fill="#a0aec0" text-anchor="middle">valor</text>
+
+  <!-- access examples -->
+  <rect x="500" y="110" width="250" height="180" rx="8" fill="#16213e" stroke="#a0aec0" stroke-width="2"/>
+  <text x="625" y="138" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#e2e8f0" text-anchor="middle">
+    Acceso
+  </text>
+  <text x="520" y="168" font-family="Courier New, monospace" font-size="13" fill="#a0aec0">persona["nombre"]</text>
+  <text x="520" y="188" font-family="Courier New, monospace" font-size="13" fill="#48bb78">"Ana"</text>
+  <text x="520" y="220" font-family="Courier New, monospace" font-size="13" fill="#a0aec0">persona.get("pais")</text>
+  <text x="520" y="240" font-family="Courier New, monospace" font-size="13" fill="#FFD43B">None</text>
+  <text x="520" y="272" font-family="Courier New, monospace" font-size="13" fill="#a0aec0">"nombre" in persona</text>
+  <text x="520" y="290" font-family="Courier New, monospace" font-size="13" fill="#48bb78">True</text>
+
+  <text x="400" y="360" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">
+    Acceso por clave en tiempo casi constante — O(1)
+  </text>
+</svg>

@@ -1,0 +1,53 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="400" fill="#1a1a2e"/>
+
+  <text x="400" y="40" font-family="system-ui, sans-serif" font-size="28" font-weight="bold" fill="#e2e8f0" text-anchor="middle">
+    Tuplas: Inmutabilidad
+  </text>
+
+  <!-- Left: allowed -->
+  <rect x="50" y="80" width="330" height="280" rx="8" fill="#16213e" stroke="#48bb78" stroke-width="3"/>
+  <text x="215" y="115" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#48bb78" text-anchor="middle">
+    ✅ Permitido
+  </text>
+  <text x="215" y="150" font-family="Courier New, monospace" font-size="14" fill="#e2e8f0" text-anchor="middle">
+    punto = (10, 20)
+  </text>
+  <text x="215" y="180" font-family="Courier New, monospace" font-size="14" fill="#e2e8f0" text-anchor="middle">
+    x, y = punto
+  </text>
+  <text x="215" y="210" font-family="Courier New, monospace" font-size="14" fill="#e2e8f0" text-anchor="middle">
+    nueva = (x + 1, y)
+  </text>
+  <text x="215" y="250" font-family="system-ui, sans-serif" font-size="13" fill="#a0aec0" text-anchor="middle">
+    Leer, desempaquetar,
+  </text>
+  <text x="215" y="270" font-family="system-ui, sans-serif" font-size="13" fill="#a0aec0" text-anchor="middle">
+    crear una tupla nueva
+  </text>
+
+  <!-- Right: forbidden -->
+  <rect x="420" y="80" width="330" height="280" rx="8" fill="#16213e" stroke="#ef4444" stroke-width="3"/>
+  <text x="585" y="115" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#ef4444" text-anchor="middle">
+    ❌ Prohibido
+  </text>
+  <text x="585" y="150" font-family="Courier New, monospace" font-size="14" fill="#e2e8f0" text-anchor="middle">
+    punto = (10, 20)
+  </text>
+  <text x="585" y="180" font-family="Courier New, monospace" font-size="14" fill="#ef4444" text-anchor="middle">
+    punto[0] = 99
+  </text>
+  <text x="585" y="205" font-family="Courier New, monospace" font-size="13" fill="#ef4444" text-anchor="middle">
+    TypeError
+  </text>
+  <text x="585" y="250" font-family="system-ui, sans-serif" font-size="13" fill="#a0aec0" text-anchor="middle">
+    Asignar, agregar o
+  </text>
+  <text x="585" y="270" font-family="system-ui, sans-serif" font-size="13" fill="#a0aec0" text-anchor="middle">
+    eliminar elementos
+  </text>
+
+  <text x="400" y="390" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">
+    Una vez creada, una tupla no cambia — por eso puede ser clave de un dict
+  </text>
+</svg>

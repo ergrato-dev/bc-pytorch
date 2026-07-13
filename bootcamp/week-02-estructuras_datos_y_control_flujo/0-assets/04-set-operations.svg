@@ -1,0 +1,62 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="400" fill="#1a1a2e"/>
+
+  <text x="400" y="40" font-family="system-ui, sans-serif" font-size="28" font-weight="bold" fill="#e2e8f0" text-anchor="middle">
+    Operaciones de Conjuntos
+  </text>
+
+  <text x="400" y="70" font-family="Courier New, monospace" font-size="14" fill="#a0aec0" text-anchor="middle">
+    a = {1, 2, 3, 4}      b = {3, 4, 5, 6}
+  </text>
+
+  <!-- Union -->
+  <g>
+    <circle cx="150" cy="150" r="45" fill="#4299e1" fill-opacity="0.35" stroke="#4299e1" stroke-width="2"/>
+    <circle cx="195" cy="150" r="45" fill="#4299e1" fill-opacity="0.35" stroke="#4299e1" stroke-width="2"/>
+    <text x="172" y="220" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#4299e1" text-anchor="middle">a | b (unión)</text>
+    <text x="172" y="238" font-family="Courier New, monospace" font-size="12" fill="#a0aec0" text-anchor="middle">{1,2,3,4,5,6}</text>
+  </g>
+
+  <!-- Intersection -->
+  <g>
+    <circle cx="350" cy="150" r="45" fill="none" stroke="#48bb78" stroke-width="2"/>
+    <circle cx="395" cy="150" r="45" fill="none" stroke="#48bb78" stroke-width="2"/>
+    <clipPath id="clip-inter">
+      <circle cx="350" cy="150" r="45"/>
+    </clipPath>
+    <circle cx="395" cy="150" r="45" fill="#48bb78" fill-opacity="0.5" clip-path="url(#clip-inter)"/>
+    <text x="372" y="220" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#48bb78" text-anchor="middle">a &amp; b (intersección)</text>
+    <text x="372" y="238" font-family="Courier New, monospace" font-size="12" fill="#a0aec0" text-anchor="middle">{3, 4}</text>
+  </g>
+
+  <!-- Difference -->
+  <g>
+    <circle cx="550" cy="150" r="45" fill="#FFD43B" fill-opacity="0.35" stroke="#FFD43B" stroke-width="2"/>
+    <circle cx="595" cy="150" r="45" fill="#1a1a2e" stroke="#a0aec0" stroke-width="2"/>
+    <text x="572" y="220" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#FFD43B" text-anchor="middle">a - b (diferencia)</text>
+    <text x="572" y="238" font-family="Courier New, monospace" font-size="12" fill="#a0aec0" text-anchor="middle">{1, 2}</text>
+  </g>
+
+  <!-- Symmetric difference -->
+  <g>
+    <circle cx="700" cy="150" r="45" fill="#EE4C2C" fill-opacity="0.35" stroke="#EE4C2C" stroke-width="2"/>
+    <circle cx="745" cy="150" r="45" fill="#EE4C2C" fill-opacity="0.35" stroke="#EE4C2C" stroke-width="2"/>
+    <clipPath id="clip-sym">
+      <circle cx="700" cy="150" r="45"/>
+    </clipPath>
+    <circle cx="745" cy="150" r="45" fill="#1a1a2e" clip-path="url(#clip-sym)"/>
+    <text x="722" y="220" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#EE4C2C" text-anchor="middle">a ^ b (dif. simétrica)</text>
+    <text x="722" y="238" font-family="Courier New, monospace" font-size="12" fill="#a0aec0" text-anchor="middle">{1,2,5,6}</text>
+  </g>
+
+  <rect x="50" y="280" width="700" height="90" rx="8" fill="#16213e" stroke="#a0aec0" stroke-width="2"/>
+  <text x="400" y="308" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#e2e8f0" text-anchor="middle">
+    Caso de uso: eliminar duplicados
+  </text>
+  <text x="400" y="335" font-family="Courier New, monospace" font-size="14" fill="#a0aec0" text-anchor="middle">
+    numeros = [1, 2, 2, 3, 3, 3]
+  </text>
+  <text x="400" y="358" font-family="Courier New, monospace" font-size="14" fill="#48bb78" text-anchor="middle">
+    unicos = list(set(numeros))  →  [1, 2, 3]
+  </text>
+</svg>

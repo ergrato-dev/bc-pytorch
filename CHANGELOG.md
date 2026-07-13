@@ -9,18 +9,24 @@ y este proyecto adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 
 ### En Progreso
 
-- [ ] Contenido Week 01-06: Fundamentos Python/NumPy
+- [x] Contenido Week 01: Introducción a Python (completo, con infra Docker+uv)
+- [x] Contenido Week 02: Estructuras de Datos y Control de Flujo (completo, con infra Docker+uv)
+- [ ] Contenido Week 03-06: resto de Fundamentos Python/NumPy
 - [ ] Contenido Week 07-12: PyTorch Básico
 - [ ] Contenido Week 13-18: Redes Neuronales
 - [ ] Contenido Week 19-24: Avanzado y Deploy
 
 ### Completado Recientemente
 
+- ✅ Migración de gestión de dependencias de `pip`/`requirements.txt` a `uv`/`pyproject.toml`+`uv.lock` en toda la documentación
+- ✅ `docs/dependency-security-policy.md`: regla de versiones exactas (`==`) y auditoría CVE real con `uv audit`
+- ✅ `docs/stack-versions.md` y `docs/setup/{con-docker,sin-docker}.md`
+- ✅ Exención de responsabilidad en README.md/README_EN.md (ES/EN)
+- ✅ Week 01 y Week 02: Dockerfile + docker-compose.yml + pyproject.toml + uv.lock reales, verificados con build y arranque de Jupyter Lab
 - ✅ Estructura completa de las 24 semanas
 - ✅ Sistema de archivos .gitkeep para trazabilidad
 - ✅ Plantillas base para README.md y rúbricas
 - ✅ Estructura de carpetas estandarizada (0-assets, 1-teoria, 2-practicas, 3-proyecto, 4-recursos, 5-glosario)
-- ✅ Carpetas especiales: data/, output/, results/
 - ✅ Subcarpetas en recursos: ebooks-free, videografia, webgrafia
 - ✅ Archivos base en glosario: glosario.md y cheat-sheet.md
 
