@@ -58,19 +58,10 @@ Los ejemplos de este documento usan una tienda, que no se asigna a nadie. Tu ent
 
 #### R1: Alta de Productos (15 pts)
 
-```python
-inventario = []
+Implementa `agregar_producto(inventario, nombre, precio, cantidad, categoria)`. Agrega el producto a la lista y lo retorna:
 
-def agregar_producto(inventario, nombre, precio, cantidad, categoria):
-    """Agrega un producto nuevo al inventario."""
-    producto = {
-        "nombre": nombre,
-        "precio": precio,
-        "cantidad": cantidad,
-        "categoria": categoria,
-    }
-    inventario.append(producto)
-    return producto
+```
+{'nombre': 'Laptop', 'precio': 1200.0, 'cantidad': 5, 'categoria': 'Electrónica'}
 ```
 
 **Criterios**:
@@ -81,18 +72,12 @@ def agregar_producto(inventario, nombre, precio, cantidad, categoria):
 
 #### R2: Consulta y Búsqueda (15 pts)
 
-```python
-def buscar_por_nombre(inventario, nombre):
-    """Retorna el producto que coincide con el nombre, o None."""
-    for producto in inventario:
-        if producto["nombre"].lower() == nombre.lower():
-            return producto
-    return None
+| Función | Retorna |
+|---|---|
+| `buscar_por_nombre(inventario, nombre)` | El producto encontrado, o `None` |
+| `filtrar_por_categoria(inventario, categoria)` | La lista de productos de esa categoría |
 
-def filtrar_por_categoria(inventario, categoria):
-    """Retorna lista de productos de una categoría (usa comprehension)."""
-    return [p for p in inventario if p["categoria"].lower() == categoria.lower()]
-```
+Buscar `"LAPTOP"` y `"laptop"` da el mismo resultado.
 
 **Criterios**:
 - [ ] Búsqueda por nombre funciona (insensible a mayúsculas)
@@ -101,23 +86,12 @@ def filtrar_por_categoria(inventario, categoria):
 
 #### R3: Actualización y Baja (15 pts)
 
-```python
-def actualizar_cantidad(inventario, nombre, nueva_cantidad):
-    """Actualiza la cantidad de un producto existente."""
-    producto = buscar_por_nombre(inventario, nombre)
-    if producto is not None:
-        producto["cantidad"] = nueva_cantidad
-        return True
-    return False
+| Función | Retorna |
+|---|---|
+| `actualizar_cantidad(inventario, nombre, nueva_cantidad)` | `True` si actualizó, `False` si el producto no existe |
+| `eliminar_producto(inventario, nombre)` | `True` si eliminó, `False` si el producto no existe |
 
-def eliminar_producto(inventario, nombre):
-    """Elimina un producto del inventario por nombre."""
-    producto = buscar_por_nombre(inventario, nombre)
-    if producto is not None:
-        inventario.remove(producto)
-        return True
-    return False
-```
+Pista: ya tienes una función que encuentra un producto por su nombre.
 
 **Criterios**:
 - [ ] Actualización de cantidad y/o precio funciona
@@ -126,18 +100,16 @@ def eliminar_producto(inventario, nombre):
 
 #### R4: Reporte con Comprehensions (15 pts)
 
-```python
-def valor_total_inventario(inventario):
-    """Suma precio * cantidad de todos los productos."""
-    return sum(p["precio"] * p["cantidad"] for p in inventario)
+| Función | Retorna |
+|---|---|
+| `valor_total_inventario(inventario)` | La suma de precio × cantidad de todos los productos |
+| `totales_por_categoria(inventario)` | Un diccionario de categoría a valor total |
 
-def totales_por_categoria(inventario):
-    """Diccionario categoria -> valor total en esa categoría."""
-    categorias = {p["categoria"] for p in inventario}   # set comprehension
-    return {
-        cat: sum(p["precio"] * p["cantidad"] for p in inventario if p["categoria"] == cat)
-        for cat in categorias
-    }
+Con una laptop (1200.0 × 5), un mouse (25.0 × 50) y un cuaderno (3.5 × 200):
+
+```
+Valor total: 7950.0
+{'Electrónica': 7250.0, 'Papelería': 700.0}
 ```
 
 **Criterios**:
@@ -147,9 +119,9 @@ def totales_por_categoria(inventario):
 
 #### R5: Menú Interactivo con Bucle Principal (10 pts)
 
-```python
-def mostrar_menu():
-    print("""
+El programa muestra este menú, ejecuta la opción y vuelve a mostrarlo hasta que el usuario sale:
+
+```
 ================================
    GESTIÓN DE INVENTARIO
 ================================
@@ -160,17 +132,7 @@ def mostrar_menu():
 5. Ver reporte
 6. Salir
 ================================
-""")
-
-def main():
-    inventario = []
-    while True:
-        mostrar_menu()
-        opcion = input("Elige una opción (1-6): ")
-        if opcion == "6":
-            print("¡Hasta luego!")
-            break
-        # ... procesar cada opción
+Elige una opción (1-6):
 ```
 
 **Criterios**:
@@ -182,19 +144,11 @@ def main():
 
 #### O1: Categorías con Sets (10 pts)
 
-```python
-def categorias_unicas(inventario):
-    """Retorna el set de categorías presentes en el inventario."""
-    return {p["categoria"] for p in inventario}
-```
+`categorias_unicas(inventario)` retorna el conjunto de categorías presentes, sin repetidos.
 
 #### O2: Alertas de Stock Bajo (10 pts)
 
-```python
-def productos_stock_bajo(inventario, umbral=5):
-    """Lista de productos con cantidad menor al umbral."""
-    return [p["nombre"] for p in inventario if p["cantidad"] < umbral]
-```
+`productos_stock_bajo(inventario, umbral=5)` retorna los nombres de los productos con cantidad menor al umbral.
 
 #### O3: Extras (10 pts)
 

@@ -18,6 +18,7 @@ y este proyecto adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 
 ### Completado Recientemente
 
+- ✅ 26/12/2026: enunciados y notebooks iniciales de los proyectos 01 y 02 sin código resuelto: describen funciones, resultados esperados y criterios
 - ✅ 26/12/2026: notebook de teoría de la semana 01 y proyectos de las semanas 01 y 02 adaptados al dominio que asigna el instructor
 - ✅ 26/12/2026: temario rediseñado: Python/NumPy en 4 semanas, RNN/LSTM/GRU en 1, y tres semanas nuevas de atención, Transformers y Hugging Face
 - ✅ 26/12/2026: retirados los correos `@epti.dev`; los reportes de seguridad van por GitHub Security Advisory

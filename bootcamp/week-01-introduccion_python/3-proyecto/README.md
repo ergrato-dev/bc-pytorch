@@ -64,25 +64,15 @@ En esta semana, agrega a la calculadora **al menos un cálculo propio de tu domi
 
 Implementar las 4 operaciones fundamentales:
 
-```python
-def sumar(a, b):
-    """Retorna la suma de a y b"""
-    return a + b
+| Función | Ejemplo de llamada | Resultado esperado |
+|---|---|---|
+| `sumar(a, b)` | `sumar(5, 3)` | `8` |
+| `restar(a, b)` | `restar(10, 4)` | `6` |
+| `multiplicar(a, b)` | `multiplicar(3, 7)` | `21` |
+| `dividir(a, b)` | `dividir(10, 2)` | `5.0` |
+| `dividir(a, b)` | `dividir(10, 0)` | Un mensaje de error, sin detener el programa |
 
-def restar(a, b):
-    """Retorna a - b"""
-    return a - b
-
-def multiplicar(a, b):
-    """Retorna a * b"""
-    return a * b
-
-def dividir(a, b):
-    """Retorna a / b, maneja división por cero"""
-    if b == 0:
-        return "Error: No se puede dividir por cero"
-    return a / b
-```
+Cada función **retorna** el resultado; no lo imprime.
 
 **Criterios**:
 - [ ] Función `sumar()` correcta
@@ -105,8 +95,9 @@ Mostrar opciones al usuario:
 3. Multiplicar
 4. Dividir
 5. Salir
+6. [Cálculo de tu dominio]
 ================================
-Elige una opción (1-5):
+Elige una opción (1-6):
 ```
 
 **Criterios**:
@@ -117,21 +108,7 @@ Elige una opción (1-5):
 
 #### R3: Bucle Principal (15 pts)
 
-Permite múltiples operaciones sin reiniciar:
-
-```python
-def main():
-    while True:
-        mostrar_menu()
-        opcion = input("Elige opción: ")
-        
-        if opcion == '5':
-            print("¡Hasta luego!")
-            break
-        
-        # Procesar operación
-        # ...
-```
+El programa vuelve al menú después de cada operación y solo termina cuando el usuario elige salir. Piensa qué estructura de control repite un bloque sin saber de antemano cuántas veces.
 
 **Criterios**:
 - [ ] Bucle permite múltiples operaciones
@@ -141,15 +118,14 @@ def main():
 
 #### R4: Captura de Entrada (10 pts)
 
-Solicitar números al usuario:
+Solicita dos números al usuario. Ejemplo de ejecución:
 
-```python
-try:
-    num1 = float(input("Primer número: "))
-    num2 = float(input("Segundo número: "))
-except ValueError:
-    print("Error: Ingresa un número válido")
 ```
+Primer número: hola
+Error: Ingresa un número válido
+```
+
+Pista: `input()` siempre devuelve texto. Investiga qué excepción lanza `float()` cuando el texto no es un número.
 
 **Criterios**:
 - [ ] Solicita dos números
@@ -172,41 +148,26 @@ Robusto ante errores comunes:
 
 #### O1: Operaciones Avanzadas (10 pts)
 
-```python
-def potencia(base, exponente):
-    """Calcula base^exponente"""
-    return base ** exponente
+| Función | Ejemplo | Resultado esperado |
+|---|---|---|
+| `potencia(base, exponente)` | `potencia(2, 10)` | `1024` |
+| `raiz_cuadrada(numero)` | `raiz_cuadrada(9)` | `3.0` |
+| `raiz_cuadrada(numero)` | `raiz_cuadrada(-1)` | Un mensaje de error |
+| `modulo(a, b)` | `modulo(17, 5)` | `2` |
 
-def raiz_cuadrada(numero):
-    """Calcula raíz cuadrada"""
-    if numero < 0:
-        return "Error: No se puede calcular raíz de negativo"
-    return numero ** 0.5
-
-def modulo(a, b):
-    """Retorna el residuo de a / b"""
-    return a % b
-```
+Decide qué hace `modulo` cuando `b` es cero.
 
 #### O2: Historial (10 pts)
 
-```python
-historial = []
+Guarda cada operación y muéstrala numerada cuando el usuario lo pida:
 
-def agregar_al_historial(operacion, resultado):
-    """Guarda operación en historial"""
-    historial.append(f"{operacion} = {resultado}")
-
-def mostrar_historial():
-    """Muestra todas las operaciones realizadas"""
-    if not historial:
-        print("No hay operaciones en el historial")
-        return
-    
-    print("\n--- HISTORIAL ---")
-    for i, operacion in enumerate(historial, 1):
-        print(f"{i}. {operacion}")
 ```
+--- HISTORIAL ---
+1. 10.0 + 5.0 = 15.0
+2. 8.0 / 0.0 = Error: No se puede dividir por cero
+```
+
+Si aún no hay operaciones, el programa lo indica.
 
 #### O3: Extras (10 pts)
 
@@ -358,7 +319,7 @@ Calculadora de consola que permite realizar operaciones matemáticas básicas me
    python calculadora.py
    ```
 
-2. Elegir opción del menú (1-5)
+2. Elegir opción del menú (1-6)
 
 3. Ingresar los números cuando sea solicitado
 
@@ -377,8 +338,9 @@ Calculadora de consola que permite realizar operaciones matemáticas básicas me
 3. Multiplicar
 4. Dividir
 5. Salir
+6. [Cálculo de tu dominio]
 ================================
-Elige una opción (1-5): 1
+Elige una opción (1-6): 1
 Primer número: 10
 Segundo número: 5
 Resultado: 10 + 5 = 15
@@ -421,45 +383,10 @@ Resultado: 10 + 5 = 15
 
 ### Errores Comunes
 
-#### 1. División por Cero
-
-```python
-# ❌ Sin validación
-resultado = a / b
-
-# ✅ Con validación
-if b == 0:
-    print("Error: No puedes dividir por cero")
-else:
-    resultado = a / b
-```
-
-#### 2. Input No Numérico
-
-```python
-# ❌ Sin manejo de error
-numero = float(input("Número: "))
-
-# ✅ Con try/except
-try:
-    numero = float(input("Número: "))
-except ValueError:
-    print("Error: Ingresa un número válido")
-```
-
-#### 3. Bucle Infinito
-
-```python
-# ❌ Sin condición de salida
-while True:
-    # ... nunca sale
-
-# ✅ Con opción de salir
-while True:
-    opcion = input("Opción (0 para salir): ")
-    if opcion == '0':
-        break
-```
+- **Dividir sin comprobar el divisor**: el programa se detiene con `ZeroDivisionError`.
+- **Operar con el texto de `input()`**: `"2" + "3"` da `"23"`, no `5`.
+- **Bucle sin salida**: revisa que alguna opción lo termine.
+- **Comparar la opción con un número**: `input()` devuelve `"5"`, que no es igual a `5`.
 
 ### Debugging
 
@@ -488,49 +415,6 @@ print(f"DEBUG: type(num1) = {type(num1)}")
 - [Built-in Functions](https://docs.python.org/3/library/functions.html)
 - [Input/Output](https://docs.python.org/3/tutorial/inputoutput.html)
 - [Errors and Exceptions](https://docs.python.org/3/tutorial/errors.html)
-
-### Ejemplos de Referencia
-
-```python
-# Estructura recomendada del programa
-def mostrar_menu():
-    # Código del menú
-    pass
-
-def obtener_opcion():
-    # Capturar y validar opción
-    pass
-
-def obtener_numeros():
-    # Capturar y validar números
-    pass
-
-def procesar_operacion(opcion, num1, num2):
-    # Ejecutar operación según opción
-    pass
-
-def main():
-    print("¡Bienvenido a la Calculadora!")
-    
-    while True:
-        mostrar_menu()
-        opcion = obtener_opcion()
-        
-        if opcion == '5':
-            print("¡Hasta luego!")
-            break
-        
-        num1, num2 = obtener_numeros()
-        resultado = procesar_operacion(opcion, num1, num2)
-        print(f"Resultado: {resultado}")
-        
-        continuar = input("\n¿Otra operación? (s/n): ")
-        if continuar.lower() != 's':
-            break
-
-if __name__ == "__main__":
-    main()
-```
 
 ---
 
