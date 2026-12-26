@@ -1,0 +1,26 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Si el modelo no aprende">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Si el modelo no aprende</text>
+  <rect x="120" y="72" width="190" height="42" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="215" y="98" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">1. Pérdida inicial</text>
+  <line x1="313" y1="93" x2="357" y2="93" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <text x="370" y="98" font-family="system-ui, sans-serif" font-size="16" fill="#e2e8f0" text-anchor="start">¿cerca de ln(C)?</text>
+  <rect x="120" y="128" width="190" height="42" rx="6" fill="#16213e" stroke="#EE4C2C" stroke-width="2"/>
+  <text x="215" y="154" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">2. Un lote</text>
+  <line x1="313" y1="149" x2="357" y2="149" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <text x="370" y="154" font-family="system-ui, sans-serif" font-size="16" fill="#e2e8f0" text-anchor="start">¿lo memoriza?</text>
+  <rect x="120" y="184" width="190" height="42" rx="6" fill="#16213e" stroke="#FFD43B" stroke-width="2"/>
+  <text x="215" y="210" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">3. Gradientes</text>
+  <line x1="313" y1="205" x2="357" y2="205" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <text x="370" y="210" font-family="system-ui, sans-serif" font-size="16" fill="#e2e8f0" text-anchor="start">¿alguno es None?</text>
+  <rect x="120" y="240" width="190" height="42" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="215" y="266" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">4. Tasa</text>
+  <line x1="313" y1="261" x2="357" y2="261" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <text x="370" y="266" font-family="system-ui, sans-serif" font-size="16" fill="#e2e8f0" text-anchor="start">¿probaste 3 valores?</text>
+  <rect x="120" y="296" width="190" height="42" rx="6" fill="#16213e" stroke="#a0aec0" stroke-width="2"/>
+  <text x="215" y="322" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">5. Datos</text>
+  <line x1="313" y1="317" x2="357" y2="317" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <text x="370" y="322" font-family="system-ui, sans-serif" font-size="16" fill="#e2e8f0" text-anchor="start">¿miraste ejemplos ya transformados?</text>
+  <text x="400" y="382" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">Una cosa a la vez, de la más barata a la más costosa</text>
+</svg>

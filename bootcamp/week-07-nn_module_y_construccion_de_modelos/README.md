@@ -129,7 +129,7 @@ Referencia rápida: [glosario](5-glosario/glosario.md) · [cheat sheet](5-glosar
 
 | ⬅️ Anterior | 🏠 Índice | ➡️ Siguiente |
 |:---|:---:|---:|
-| [Week 06](../week-06-autograd_y_diferenciacion_automatica/README.md) | [Bootcamp](../README.md) | Week 08 |
+| [Week 06](../week-06-autograd_y_diferenciacion_automatica/README.md) | [Bootcamp](../README.md) | [Week 08](../week-08-loss_functions_y_optimizadores/README.md) |
 
 ---
 

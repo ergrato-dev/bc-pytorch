@@ -1,0 +1,104 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Aplanar una imagen">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Aplanar una imagen</text>
+  <rect x="50" y="100" width="24" height="24" fill="#2d3748"/>
+  <rect x="75" y="100" width="24" height="24" fill="#2d3748"/>
+  <rect x="100" y="100" width="24" height="24" fill="#e2e8f0"/>
+  <rect x="125" y="100" width="24" height="24" fill="#e2e8f0"/>
+  <rect x="150" y="100" width="24" height="24" fill="#e2e8f0"/>
+  <rect x="175" y="100" width="24" height="24" fill="#e2e8f0"/>
+  <rect x="200" y="100" width="24" height="24" fill="#2d3748"/>
+  <rect x="225" y="100" width="24" height="24" fill="#2d3748"/>
+  <rect x="50" y="125" width="24" height="24" fill="#2d3748"/>
+  <rect x="75" y="125" width="24" height="24" fill="#e2e8f0"/>
+  <rect x="100" y="125" width="24" height="24" fill="#2d3748"/>
+  <rect x="125" y="125" width="24" height="24" fill="#2d3748"/>
+  <rect x="150" y="125" width="24" height="24" fill="#2d3748"/>
+  <rect x="175" y="125" width="24" height="24" fill="#2d3748"/>
+  <rect x="200" y="125" width="24" height="24" fill="#e2e8f0"/>
+  <rect x="225" y="125" width="24" height="24" fill="#2d3748"/>
+  <rect x="50" y="150" width="24" height="24" fill="#2d3748"/>
+  <rect x="75" y="150" width="24" height="24" fill="#2d3748"/>
+  <rect x="100" y="150" width="24" height="24" fill="#2d3748"/>
+  <rect x="125" y="150" width="24" height="24" fill="#2d3748"/>
+  <rect x="150" y="150" width="24" height="24" fill="#2d3748"/>
+  <rect x="175" y="150" width="24" height="24" fill="#2d3748"/>
+  <rect x="200" y="150" width="24" height="24" fill="#e2e8f0"/>
+  <rect x="225" y="150" width="24" height="24" fill="#2d3748"/>
+  <rect x="50" y="175" width="24" height="24" fill="#2d3748"/>
+  <rect x="75" y="175" width="24" height="24" fill="#2d3748"/>
+  <rect x="100" y="175" width="24" height="24" fill="#2d3748"/>
+  <rect x="125" y="175" width="24" height="24" fill="#2d3748"/>
+  <rect x="150" y="175" width="24" height="24" fill="#2d3748"/>
+  <rect x="175" y="175" width="24" height="24" fill="#e2e8f0"/>
+  <rect x="200" y="175" width="24" height="24" fill="#2d3748"/>
+  <rect x="225" y="175" width="24" height="24" fill="#2d3748"/>
+  <rect x="50" y="200" width="24" height="24" fill="#2d3748"/>
+  <rect x="75" y="200" width="24" height="24" fill="#2d3748"/>
+  <rect x="100" y="200" width="24" height="24" fill="#2d3748"/>
+  <rect x="125" y="200" width="24" height="24" fill="#2d3748"/>
+  <rect x="150" y="200" width="24" height="24" fill="#e2e8f0"/>
+  <rect x="175" y="200" width="24" height="24" fill="#2d3748"/>
+  <rect x="200" y="200" width="24" height="24" fill="#2d3748"/>
+  <rect x="225" y="200" width="24" height="24" fill="#2d3748"/>
+  <rect x="50" y="225" width="24" height="24" fill="#2d3748"/>
+  <rect x="75" y="225" width="24" height="24" fill="#2d3748"/>
+  <rect x="100" y="225" width="24" height="24" fill="#2d3748"/>
+  <rect x="125" y="225" width="24" height="24" fill="#e2e8f0"/>
+  <rect x="150" y="225" width="24" height="24" fill="#2d3748"/>
+  <rect x="175" y="225" width="24" height="24" fill="#2d3748"/>
+  <rect x="200" y="225" width="24" height="24" fill="#2d3748"/>
+  <rect x="225" y="225" width="24" height="24" fill="#2d3748"/>
+  <rect x="50" y="250" width="24" height="24" fill="#2d3748"/>
+  <rect x="75" y="250" width="24" height="24" fill="#2d3748"/>
+  <rect x="100" y="250" width="24" height="24" fill="#2d3748"/>
+  <rect x="125" y="250" width="24" height="24" fill="#e2e8f0"/>
+  <rect x="150" y="250" width="24" height="24" fill="#2d3748"/>
+  <rect x="175" y="250" width="24" height="24" fill="#2d3748"/>
+  <rect x="200" y="250" width="24" height="24" fill="#2d3748"/>
+  <rect x="225" y="250" width="24" height="24" fill="#2d3748"/>
+  <rect x="50" y="275" width="24" height="24" fill="#2d3748"/>
+  <rect x="75" y="275" width="24" height="24" fill="#2d3748"/>
+  <rect x="100" y="275" width="24" height="24" fill="#2d3748"/>
+  <rect x="125" y="275" width="24" height="24" fill="#e2e8f0"/>
+  <rect x="150" y="275" width="24" height="24" fill="#2d3748"/>
+  <rect x="175" y="275" width="24" height="24" fill="#2d3748"/>
+  <rect x="200" y="275" width="24" height="24" fill="#2d3748"/>
+  <rect x="225" y="275" width="24" height="24" fill="#2d3748"/>
+  <text x="150" y="325" font-family="Courier New, monospace" font-size="14" fill="#e2e8f0" text-anchor="middle">(1, 8, 8)</text>
+  <line x1="262" y1="200" x2="325" y2="200" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <text x="293" y="185" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">Flatten</text>
+  <rect x="345" y="88" width="24" height="11" fill="#2d3748"/>
+  <rect x="345" y="100" width="24" height="11" fill="#2d3748"/>
+  <rect x="345" y="112" width="24" height="11" fill="#e2e8f0"/>
+  <rect x="345" y="124" width="24" height="11" fill="#e2e8f0"/>
+  <rect x="345" y="136" width="24" height="11" fill="#e2e8f0"/>
+  <rect x="345" y="148" width="24" height="11" fill="#e2e8f0"/>
+  <rect x="345" y="160" width="24" height="11" fill="#2d3748"/>
+  <rect x="345" y="172" width="24" height="11" fill="#2d3748"/>
+  <rect x="345" y="184" width="24" height="11" fill="#2d3748"/>
+  <rect x="345" y="196" width="24" height="11" fill="#e2e8f0"/>
+  <rect x="345" y="208" width="24" height="11" fill="#2d3748"/>
+  <rect x="345" y="220" width="24" height="11" fill="#2d3748"/>
+  <rect x="345" y="232" width="24" height="11" fill="#2d3748"/>
+  <rect x="345" y="244" width="24" height="11" fill="#2d3748"/>
+  <rect x="345" y="256" width="24" height="11" fill="#e2e8f0"/>
+  <rect x="345" y="268" width="24" height="11" fill="#2d3748"/>
+  <rect x="345" y="280" width="24" height="11" fill="#2d3748"/>
+  <rect x="345" y="292" width="24" height="11" fill="#2d3748"/>
+  <rect x="345" y="304" width="24" height="11" fill="#2d3748"/>
+  <rect x="345" y="316" width="24" height="11" fill="#2d3748"/>
+  <text x="357" y="345" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">20 de 64</text>
+  <line x1="385" y1="200" x2="425" y2="200" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="435" y="150" width="145" height="100" rx="6" fill="#16213e" stroke="#FFD43B" stroke-width="2"/>
+  <text x="507.5" y="183" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Linear</text>
+  <text x="507.5" y="205" font-family="Courier New, monospace" font-size="14" fill="#e2e8f0" text-anchor="middle">(64, 64)</text>
+  <text x="507.5" y="227" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">+ ReLU</text>
+  <line x1="583" y1="200" x2="617" y2="200" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="625" y="150" width="145" height="100" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="697.5" y="183" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Linear</text>
+  <text x="697.5" y="205" font-family="Courier New, monospace" font-size="14" fill="#e2e8f0" text-anchor="middle">(64, 10)</text>
+  <text x="697.5" y="227" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">10 logits</text>
+  <text x="400" y="382" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">Los vecinos de arriba y abajo quedan lejos: el MLP no sabe que lo eran</text>
+</svg>

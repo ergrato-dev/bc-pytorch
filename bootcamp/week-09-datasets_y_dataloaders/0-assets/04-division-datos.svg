@@ -1,0 +1,23 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dividir primero, calcular después">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Dividir primero, calcular después</text>
+  <rect x="40" y="85" width="480" height="60" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="280" y="121" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Entrenamiento 70%</text>
+  <rect x="526" y="85" width="112" height="60" rx="6" fill="#16213e" stroke="#FFD43B" stroke-width="2"/>
+  <text x="582" y="109" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Validación</text>
+  <text x="582" y="131" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">15%</text>
+  <rect x="644" y="85" width="116" height="60" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="702" y="109" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Prueba</text>
+  <text x="702" y="131" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">15%</text>
+  <line x1="280" y1="148" x2="280" y2="187" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="150" y="195" width="260" height="65" rx="6" fill="#16213e" stroke="#EE4C2C" stroke-width="2"/>
+  <text x="280" y="221.5" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">ajustar</text>
+  <text x="280" y="243.5" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">media, mediana, vocabulario</text>
+  <line x1="280" y1="263" x2="280" y2="297" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="40" y="305" width="720" height="45" rx="6" fill="#16213e" stroke="#a0aec0" stroke-width="2"/>
+  <text x="400" y="332.5" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">aplicar los mismos valores a las tres partes</text>
+  <line x1="582" y1="148" x2="582" y2="297" stroke="#a0aec0" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#f)"/>
+  <line x1="702" y1="148" x2="702" y2="297" stroke="#a0aec0" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#f)"/>
+  <text x="400" y="382" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">Nada de validación ni prueba llega al cálculo</text>
+</svg>

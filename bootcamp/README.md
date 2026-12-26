@@ -1,6 +1,6 @@
 # 🗓️ Semanas del bootcamp
 
-7 de 24 semanas publicadas. ✅ publicada · 🚧 pendiente. El temario de las semanas pendientes puede cambiar.
+12 de 24 semanas publicadas. ✅ publicada · 🚧 pendiente. El temario de las semanas pendientes puede cambiar.
 
 | Semana | Tema | Estado |
 |:------:|------|:------:|
@@ -11,11 +11,11 @@
 | [05](week-05-tensores_pytorch/README.md) | [Introducción a PyTorch y Tensores](week-05-tensores_pytorch/README.md) | ✅ |
 | [06](week-06-autograd_y_diferenciacion_automatica/README.md) | [Autograd y Diferenciación Automática](week-06-autograd_y_diferenciacion_automatica/README.md) | ✅ |
 | [07](week-07-nn_module_y_construccion_de_modelos/README.md) | [nn.Module y Construcción de Modelos](week-07-nn_module_y_construccion_de_modelos/README.md) | ✅ |
-| 08 | Loss Functions y Optimizadores | 🚧 |
-| 09 | Datasets y DataLoaders | 🚧 |
-| 10 | Training Loops y Evaluación | 🚧 |
-| 11 | Redes Neuronales Feedforward | 🚧 |
-| 12 | Regularización y Normalización | 🚧 |
+| [08](week-08-loss_functions_y_optimizadores/README.md) | [Loss Functions y Optimizadores](week-08-loss_functions_y_optimizadores/README.md) | ✅ |
+| [09](week-09-datasets_y_dataloaders/README.md) | [Datasets y DataLoaders](week-09-datasets_y_dataloaders/README.md) | ✅ |
+| [10](week-10-training_loops_y_evaluacion/README.md) | [Training Loops y Evaluación](week-10-training_loops_y_evaluacion/README.md) | ✅ |
+| [11](week-11-redes_neuronales_feedforward/README.md) | [Redes Neuronales Feedforward](week-11-redes_neuronales_feedforward/README.md) | ✅ |
+| [12](week-12-regularizacion_y_normalizacion/README.md) | [Regularización y Normalización](week-12-regularizacion_y_normalizacion/README.md) | ✅ |
 | 13 | Convolutional Neural Networks (CNNs) | 🚧 |
 | 14 | CNNs Avanzadas y Arquitecturas Modernas | 🚧 |
 | 15 | Transfer Learning | 🚧 |

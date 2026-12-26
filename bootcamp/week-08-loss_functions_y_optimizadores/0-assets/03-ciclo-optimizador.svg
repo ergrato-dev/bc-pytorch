@@ -1,0 +1,28 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="El ciclo con un optimizador">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">El ciclo con un optimizador</text>
+  <rect x="20" y="120" width="140" height="80" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="90" y="154" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">1. predecir</text>
+  <text x="90" y="176" font-family="Courier New, monospace" font-size="14" fill="#e2e8f0" text-anchor="middle">modelo(X)</text>
+  <line x1="160" y1="160" x2="173" y2="160" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="175" y="120" width="140" height="80" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="245" y="154" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">2. pérdida</text>
+  <text x="245" y="176" font-family="Courier New, monospace" font-size="14" fill="#e2e8f0" text-anchor="middle">criterio(p, y)</text>
+  <line x1="315" y1="160" x2="328" y2="160" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="330" y="120" width="140" height="80" rx="6" fill="#16213e" stroke="#FFD43B" stroke-width="2"/>
+  <text x="400" y="154" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">3. limpiar</text>
+  <text x="400" y="176" font-family="Courier New, monospace" font-size="14" fill="#e2e8f0" text-anchor="middle">zero_grad()</text>
+  <line x1="470" y1="160" x2="483" y2="160" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="485" y="120" width="140" height="80" rx="6" fill="#16213e" stroke="#EE4C2C" stroke-width="2"/>
+  <text x="555" y="154" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">4. gradientes</text>
+  <text x="555" y="176" font-family="Courier New, monospace" font-size="14" fill="#e2e8f0" text-anchor="middle">backward()</text>
+  <line x1="625" y1="160" x2="638" y2="160" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="640" y="120" width="140" height="80" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="710" y="154" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">5. actualizar</text>
+  <text x="710" y="176" font-family="Courier New, monospace" font-size="14" fill="#e2e8f0" text-anchor="middle">step()</text>
+  <path d="M710,205 L710,280 L90,280 L90,208" fill="none" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <text x="400" y="272" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">repetir en cada paso</text>
+  <text x="400" y="325" font-family="system-ui, sans-serif" font-size="16" fill="#FFD43B" text-anchor="middle">sin zero_grad, los gradientes se suman a los del paso anterior</text>
+  <text x="400" y="382" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">backward calcula gradientes; step cambia los pesos</text>
+</svg>

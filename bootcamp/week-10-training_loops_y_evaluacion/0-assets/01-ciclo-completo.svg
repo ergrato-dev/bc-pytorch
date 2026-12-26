@@ -1,0 +1,27 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Una época completa">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Una época completa</text>
+  <rect x="35" y="105" width="220" height="150" rx="6" fill="#16213e" stroke="#EE4C2C" stroke-width="2"/>
+  <text x="145" y="141" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">1. Entrenar</text>
+  <text x="145" y="163" font-family="Courier New, monospace" font-size="14" fill="#e2e8f0" text-anchor="middle">modelo.train()</text>
+  <text x="145" y="185" font-family="Courier New, monospace" font-size="14" fill="#e2e8f0" text-anchor="middle">backward()</text>
+  <text x="145" y="207" font-family="Courier New, monospace" font-size="14" fill="#e2e8f0" text-anchor="middle">step()</text>
+  <text x="145" y="229" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">datos: train</text>
+  <line x1="258" y1="180" x2="282" y2="180" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="290" y="105" width="220" height="150" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="400" y="141" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">2. Evaluar</text>
+  <text x="400" y="163" font-family="Courier New, monospace" font-size="14" fill="#e2e8f0" text-anchor="middle">modelo.eval()</text>
+  <text x="400" y="185" font-family="Courier New, monospace" font-size="14" fill="#e2e8f0" text-anchor="middle">no_grad()</text>
+  <text x="400" y="207" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">sin cambiar pesos</text>
+  <text x="400" y="229" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">datos: val</text>
+  <line x1="513" y1="180" x2="537" y2="180" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="545" y="105" width="220" height="150" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="655" y="163" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">3. Decidir</text>
+  <text x="655" y="185" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">guardar si mejoró</text>
+  <text x="655" y="207" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">¿seguir o parar?</text>
+  <path d="M655,258 L655,310 L145,310 L145,264" fill="none" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <text x="400" y="303" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">siguiente época</text>
+  <text x="400" y="345" font-family="system-ui, sans-serif" font-size="16" fill="#FFD43B" text-anchor="middle">La prueba queda fuera del ciclo: se mide una vez, al final</text>
+  <text x="400" y="382" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">Los pesos solo cambian en el bloque de entrenamiento</text>
+</svg>

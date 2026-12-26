@@ -1,0 +1,42 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Una época: 10 ejemplos en lotes de 4">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Una época: 10 ejemplos en lotes de 4</text>
+  <rect x="70" y="110" width="50" height="50" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="95" y="141" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#e2e8f0" text-anchor="middle">7</text>
+  <rect x="132" y="110" width="50" height="50" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="157" y="141" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#e2e8f0" text-anchor="middle">2</text>
+  <rect x="194" y="110" width="50" height="50" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="219" y="141" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#e2e8f0" text-anchor="middle">9</text>
+  <rect x="256" y="110" width="50" height="50" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="281" y="141" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#e2e8f0" text-anchor="middle">0</text>
+  <rect x="338" y="110" width="50" height="50" rx="6" fill="#16213e" stroke="#FFD43B" stroke-width="2"/>
+  <text x="363" y="141" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#e2e8f0" text-anchor="middle">5</text>
+  <rect x="400" y="110" width="50" height="50" rx="6" fill="#16213e" stroke="#FFD43B" stroke-width="2"/>
+  <text x="425" y="141" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#e2e8f0" text-anchor="middle">1</text>
+  <rect x="462" y="110" width="50" height="50" rx="6" fill="#16213e" stroke="#FFD43B" stroke-width="2"/>
+  <text x="487" y="141" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#e2e8f0" text-anchor="middle">8</text>
+  <rect x="524" y="110" width="50" height="50" rx="6" fill="#16213e" stroke="#FFD43B" stroke-width="2"/>
+  <text x="549" y="141" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#e2e8f0" text-anchor="middle">3</text>
+  <rect x="606" y="110" width="50" height="50" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="631" y="141" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#e2e8f0" text-anchor="middle">6</text>
+  <rect x="668" y="110" width="50" height="50" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="693" y="141" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#e2e8f0" text-anchor="middle">4</text>
+  <line x1="188" y1="170" x2="188" y2="205" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="113" y="215" width="150" height="85" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="188" y="240.5" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">paso 1</text>
+  <text x="188" y="262.5" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">lote de 4</text>
+  <text x="188" y="284.5" font-family="Courier New, monospace" font-size="14" fill="#e2e8f0" text-anchor="middle">step()</text>
+  <line x1="456" y1="170" x2="456" y2="205" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="381" y="215" width="150" height="85" rx="6" fill="#16213e" stroke="#FFD43B" stroke-width="2"/>
+  <text x="456" y="240.5" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">paso 2</text>
+  <text x="456" y="262.5" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">lote de 4</text>
+  <text x="456" y="284.5" font-family="Courier New, monospace" font-size="14" fill="#e2e8f0" text-anchor="middle">step()</text>
+  <line x1="662" y1="170" x2="662" y2="205" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="587" y="215" width="150" height="85" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="662" y="240.5" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">paso 3</text>
+  <text x="662" y="262.5" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">lote de 2</text>
+  <text x="662" y="284.5" font-family="Courier New, monospace" font-size="14" fill="#e2e8f0" text-anchor="middle">step()</text>
+  <text x="400" y="340" font-family="system-ui, sans-serif" font-size="16" fill="#FFD43B" text-anchor="middle">shuffle=True: otro orden en la siguiente época</text>
+  <text x="400" y="382" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">ceil(10 / 4) = 3 pasos; el último lote es más pequeño</text>
+</svg>

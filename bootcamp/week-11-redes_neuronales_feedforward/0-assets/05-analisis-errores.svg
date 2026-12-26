@@ -1,0 +1,28 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Del número a la acción">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Del número a la acción</text>
+  <rect x="30" y="165" width="150" height="80" rx="6" fill="#16213e" stroke="#EE4C2C" stroke-width="2"/>
+  <text x="105" y="188" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Errores</text>
+  <text x="105" y="210" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">ordenados por</text>
+  <text x="105" y="232" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">seguridad</text>
+  <line x1="183" y1="205" x2="282" y2="117" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="290" y="85" width="200" height="64" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="390" y="122" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Etiqueta incorrecta</text>
+  <line x1="493" y1="117" x2="537" y2="117" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="545" y="85" width="225" height="64" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="657.5" y="122" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">corregir los datos</text>
+  <line x1="183" y1="205" x2="282" y2="207" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="290" y="175" width="200" height="64" rx="6" fill="#16213e" stroke="#FFD43B" stroke-width="2"/>
+  <text x="390" y="212" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Caso raro</text>
+  <line x1="493" y1="207" x2="537" y2="207" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="545" y="175" width="225" height="64" rx="6" fill="#16213e" stroke="#FFD43B" stroke-width="2"/>
+  <text x="657.5" y="212" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">sumar ejemplos</text>
+  <line x1="183" y1="205" x2="282" y2="297" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="290" y="265" width="200" height="64" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="390" y="302" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Falta información</text>
+  <line x1="493" y1="297" x2="537" y2="297" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="545" y="265" width="225" height="64" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="657.5" y="302" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">agregar una columna</text>
+  <text x="400" y="382" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">Empieza por los errores con más seguridad</text>
+</svg>

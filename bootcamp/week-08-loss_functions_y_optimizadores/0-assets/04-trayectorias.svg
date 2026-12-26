@@ -1,0 +1,22 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tres caminos hacia el mínimo">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Tres caminos hacia el mínimo</text>
+  <ellipse cx="470" cy="210" rx="105" ry="30" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <ellipse cx="470" cy="210" rx="210" ry="60" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <ellipse cx="470" cy="210" rx="315" ry="90" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <polyline points="86.0,105.0 109.0,294.0 130.7,142.8 151.1,263.8 170.2,167.0 188.2,244.4 205.1,182.5 221.0,232.0 235.9,192.4 250.0,224.1 263.2,198.7 275.6,219.0 287.2,202.8 298.2,215.8 308.5,205.4 318.2,213.7 327.3,207.0 335.9,212.4 343.9,208.1 351.5,211.5 358.6,208.8 365.3,211.0 371.6,209.2 377.5,210.6 383.0,209.5 388.2,210.4 393.1,209.7 397.8,210.3 402.1,209.8" fill="none" stroke="#EE4C2C" stroke-width="3"/>
+  <polyline points="86.0,105.0 105.2,262.5 135.0,278.3 169.6,185.3 205.4,166.6 240.1,220.5 272.4,237.1 301.7,206.4 327.6,193.4 350.3,210.5 369.9,220.0 386.7,210.7 400.9,204.1 412.9,209.0 423.0,213.5 431.4,211.0 438.3,208.0 444.1,209.2 448.8,211.1 452.7,210.6 455.9,209.4 458.6,209.6 460.7,210.3 462.5,210.3 463.9,209.8 465.1,209.8 466.0,210.1 466.8,210.1 467.4,210.0" fill="none" stroke="#FFD43B" stroke-width="3"/>
+  <polyline points="86.0,105.0 110.0,115.5 133.9,126.0 157.8,136.3 181.5,146.6 205.0,156.7 228.3,166.5 251.3,176.0 273.9,185.2 296.1,193.9 317.8,202.0 338.8,209.5 359.2,216.2 378.9,222.1 397.7,227.1 415.5,231.3 432.4,234.4 448.1,236.7 462.7,238.1 476.0,238.7 488.1,238.5 498.8,237.6 508.2,236.1 516.2,234.1 522.9,231.7 528.2,229.0 532.2,226.0 535.0,222.9 536.7,219.7" fill="none" stroke="#48bb78" stroke-width="3"/>
+  <circle cx="470" cy="210" r="6" fill="#e2e8f0"/>
+  <text x="470" y="240" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">mínimo</text>
+  <circle cx="86" cy="105" r="6" fill="#e2e8f0"/>
+  <text x="86" y="91" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">inicio</text>
+  <rect x="640" y="75" width="130" height="34" rx="6" fill="#16213e" stroke="#EE4C2C" stroke-width="2"/>
+  <text x="705" y="97" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">SGD</text>
+  <rect x="640" y="117" width="130" height="34" rx="6" fill="#16213e" stroke="#FFD43B" stroke-width="2"/>
+  <text x="705" y="139" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Momentum</text>
+  <rect x="640" y="310" width="130" height="34" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="705" y="332" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Adam</text>
+  <text x="400" y="382" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">SGD rebota; momentum acelera; Adam adapta el paso de cada parámetro</text>
+</svg>

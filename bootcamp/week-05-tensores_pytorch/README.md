@@ -105,7 +105,7 @@ salida.squeeze(1)
 
 ### ¿Necesito una GPU?
 
-No. Las semanas 05 a 10 se hacen bien en CPU.
+No. Las semanas 05 a 12 se hacen bien en CPU.
 
 ### ¿Por qué `torch.cuda.is_available()` da `False` aunque tengo GPU?
 

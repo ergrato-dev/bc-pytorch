@@ -13,12 +13,15 @@ y este proyecto adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 - [x] Contenido Week 02: Estructuras de Datos y Control de Flujo (completo, con infra Docker+uv)
 - [x] Contenido Week 03-04: resto de Fundamentos Python/NumPy
 - [x] Contenido Week 05-07: tensores, autograd y `nn.Module`
-- [ ] Contenido Week 08-10: resto de PyTorch Básico
-- [ ] Contenido Week 11-16: Redes Neuronales y Visión
+- [x] Contenido Week 08-10: resto de PyTorch Básico
+- [x] Contenido Week 11-12: redes feedforward, regularización y normalización
+- [ ] Contenido Week 13-16: resto de Redes Neuronales y Visión
 - [ ] Contenido Week 17-24: Secuencias, Transformers y Producción
 
 ### Completado Recientemente
 
+- ✅ 26/12/2026: semanas 08 a 12 completas: teoría, prácticas verificadas, proyecto por dominio, diagramas y entorno Docker
+- ✅ 26/12/2026: las semanas 11 y 12 también usan PyTorch para CPU; la imagen con CUDA empieza en la 13
 - ✅ 26/12/2026: semanas 03 a 07 completas: teoría, prácticas verificadas, proyecto por dominio, diagramas y entorno Docker
 - ✅ 26/12/2026: semanas 05 a 10 usan PyTorch para CPU sobre `python:3.13.18-slim`
 - ✅ 26/12/2026: retirados los enlaces a GitHub Discussions, que no está habilitado; las preguntas van por issues

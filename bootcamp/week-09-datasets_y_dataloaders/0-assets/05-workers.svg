@@ -1,0 +1,37 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Preparar lotes en paralelo">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Preparar lotes en paralelo</text>
+  <text x="40" y="92" font-family="Courier New, monospace" font-size="16" font-weight="bold" fill="#EE4C2C" text-anchor="start">num_workers=0</text>
+  <rect x="40" y="105" width="130" height="48" rx="6" fill="#16213e" stroke="#EE4C2C" stroke-width="2"/>
+  <text x="105" y="134" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">cargar</text>
+  <rect x="172" y="105" width="95" height="48" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="219.5" y="134" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">entrenar</text>
+  <rect x="280" y="105" width="130" height="48" rx="6" fill="#16213e" stroke="#EE4C2C" stroke-width="2"/>
+  <text x="345" y="134" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">cargar</text>
+  <rect x="412" y="105" width="95" height="48" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="459.5" y="134" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">entrenar</text>
+  <rect x="520" y="105" width="130" height="48" rx="6" fill="#16213e" stroke="#EE4C2C" stroke-width="2"/>
+  <text x="585" y="134" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">cargar</text>
+  <rect x="652" y="105" width="95" height="48" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="699.5" y="134" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">entrenar</text>
+  <text x="40" y="195" font-family="Courier New, monospace" font-size="16" font-weight="bold" fill="#4299e1" text-anchor="start">num_workers=2</text>
+  <rect x="40" y="208" width="130" height="44" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="105" y="235" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">cargar</text>
+  <rect x="174" y="208" width="130" height="44" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="239" y="235" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">cargar</text>
+  <rect x="40" y="256" width="130" height="44" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="105" y="283" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">cargar</text>
+  <rect x="174" y="256" width="130" height="44" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="239" y="283" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">cargar</text>
+  <rect x="172" y="306" width="95" height="44" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="219.5" y="333" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">entrenar</text>
+  <rect x="271" y="306" width="95" height="44" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="318.5" y="333" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">entrenar</text>
+  <rect x="370" y="306" width="95" height="44" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="417.5" y="333" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">entrenar</text>
+  <rect x="469" y="306" width="95" height="44" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="516.5" y="333" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">entrenar</text>
+  <text x="590" y="333" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="start">termina antes</text>
+  <text x="400" y="382" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">Útil si cargar un ejemplo es lento; mide antes de usarlo</text>
+</svg>

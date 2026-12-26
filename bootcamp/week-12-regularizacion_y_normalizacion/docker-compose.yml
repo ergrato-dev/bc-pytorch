@@ -1,0 +1,17 @@
+services:
+  jupyter:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: bootcamp-week-12
+    ports:
+      - "127.0.0.1:8888:8888"
+    volumes:
+      - ./1-teoria:/bootcamp/1-teoria
+      - ./2-practicas:/bootcamp/2-practicas
+      - ./3-proyecto:/bootcamp/3-proyecto
+    environment:
+      - JUPYTER_TOKEN=bootcamp
+      - PYTHONPATH=/bootcamp
+    stdin_open: true
+    tty: true

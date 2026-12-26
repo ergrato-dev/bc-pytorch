@@ -1,0 +1,20 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="La tasa durante el entrenamiento">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">La tasa durante el entrenamiento</text>
+  <rect x="30" y="75" width="355" height="270" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="207" y="103" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#4299e1" text-anchor="middle">StepLR</text>
+  <line x1="70" y1="295" x2="350" y2="295" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="70" y1="295" x2="70" y2="130" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <text x="210" y="317" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">época</text>
+  <text x="70" y="122" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">tasa</text>
+  <polyline points="70.0,145.0 74.7,145.0 79.3,145.0 84.0,145.0 88.7,145.0 93.3,145.0 98.0,145.0 102.7,145.0 107.3,145.0 112.0,145.0 116.7,145.0 121.3,145.0 126.0,145.0 130.7,145.0 135.3,145.0 140.0,145.0 144.7,220.0 149.3,220.0 154.0,220.0 158.7,220.0 163.3,220.0 168.0,220.0 172.7,220.0 177.3,220.0 182.0,220.0 186.7,220.0 191.3,220.0 196.0,220.0 200.7,220.0 205.3,220.0 210.0,220.0 214.7,257.5 219.3,257.5 224.0,257.5 228.7,257.5 233.3,257.5 238.0,257.5 242.7,257.5 247.3,257.5 252.0,257.5 256.7,257.5 261.3,257.5 266.0,257.5 270.7,257.5 275.3,257.5 280.0,257.5 284.7,276.3 289.3,276.3 294.0,276.3 298.7,276.3 303.3,276.3 308.0,276.3 312.7,276.3 317.3,276.3 322.0,276.3 326.7,276.3 331.3,276.3 336.0,276.3 340.7,276.3 345.3,276.3 350.0,276.3" fill="none" stroke="#4299e1" stroke-width="3"/>
+  <rect x="415" y="75" width="355" height="270" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="592" y="103" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#48bb78" text-anchor="middle">Calentamiento + coseno</text>
+  <line x1="455" y1="295" x2="735" y2="295" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="455" y1="295" x2="455" y2="130" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <text x="595" y="317" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">época</text>
+  <text x="455" y="122" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">tasa</text>
+  <polyline points="455.0,280.0 459.7,265.0 464.3,250.0 469.0,235.0 473.7,220.0 478.3,205.0 483.0,190.0 487.7,175.0 492.3,160.0 497.0,145.0 501.7,145.1 506.3,145.6 511.0,146.3 515.7,147.3 520.3,148.5 525.0,150.1 529.7,151.9 534.3,153.9 539.0,156.2 543.7,158.8 548.3,161.6 553.0,164.6 557.7,167.8 562.3,171.2 567.0,174.8 571.7,178.6 576.3,182.5 581.0,186.6 585.7,190.8 590.3,195.1 595.0,199.5 599.7,204.0 604.3,208.5 609.0,213.1 613.7,217.7 618.3,222.3 623.0,226.9 627.7,231.5 632.3,236.0 637.0,240.5 641.7,244.9 646.3,249.2 651.0,253.4 655.7,257.5 660.3,261.4 665.0,265.2 669.7,268.8 674.3,272.2 679.0,275.4 683.7,278.4 688.3,281.2 693.0,283.8 697.7,286.1 702.3,288.1 707.0,289.9 711.7,291.5 716.3,292.7 721.0,293.7 725.7,294.4 730.3,294.9 735.0,295.0" fill="none" stroke="#48bb78" stroke-width="3"/>
+  <text x="400" y="382" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">Avanzar rápido al principio y con pasos pequeños al final</text>
+</svg>

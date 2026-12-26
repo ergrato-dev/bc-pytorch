@@ -39,8 +39,8 @@ Imagen base: `python:3.13.18-slim`
 
 Imagen base:
 
-- **Semanas 5-10**: `python:3.13.18-slim`, con `torch` para CPU desde `https://download.pytorch.org/whl/cpu`. Estas semanas no necesitan GPU, y `uv sync` crea su propio entorno: la imagen de PyTorch descargaría CUDA sin usarlo.
-- **Semanas 11-24**: `pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime`. Al escribir la semana 11, comprobar que el entorno de `uv` use la GPU.
+- **Semanas 5-12**: `python:3.13.18-slim`, con `torch` para CPU desde `https://download.pytorch.org/whl/cpu`. Estas semanas no necesitan GPU, y `uv sync` crea su propio entorno: la imagen de PyTorch descargaría CUDA sin usarlo.
+- **Semanas 13-24**: `pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime`. Al escribir la semana 13, comprobar que el entorno de `uv` use la GPU.
 
 > Re-verificar estas versiones al construir el `pyproject.toml`/Dockerfile real de cada semana 5+: `curl -s https://pypi.org/pypi/torch/json | jq -r .info.version` y `docker search` / Docker Hub para el tag de imagen vigente.
 
@@ -72,7 +72,7 @@ line-length = 100
 exclude-newer = "7 days"
 ```
 
-En las semanas 5-10 se agrega `"torch==2.15.0"` a `dependencies` y su índice:
+En las semanas 5-12 se agrega `"torch==2.15.0"` a `dependencies` y su índice:
 
 ```toml
 [[tool.uv.index]]
@@ -108,7 +108,7 @@ EXPOSE 8888
 CMD ["uv", "run", "jupyter", "lab", "--ip=0.0.0.0", "--port=8888", "--no-browser", "--allow-root"]
 ```
 
-## 🐳 Dockerfile Base (PyTorch con GPU, semanas 11-24)
+## 🐳 Dockerfile Base (PyTorch con GPU, semanas 13-24)
 
 ```dockerfile
 FROM pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime

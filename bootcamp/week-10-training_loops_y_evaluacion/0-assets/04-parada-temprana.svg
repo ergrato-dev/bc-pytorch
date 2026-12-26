@@ -1,0 +1,22 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Parada temprana">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Parada temprana</text>
+  <line x1="70" y1="320" x2="750" y2="320" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="70" y1="320" x2="70" y2="90" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <text x="410" y="342" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">época</text>
+  <text x="70" y="82" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">pérdida</text>
+  <polyline points="70.0,101.5 81.0,112.8 92.0,123.6 103.0,133.8 114.0,143.5 125.0,152.6 136.0,161.3 147.0,169.6 158.0,177.4 169.0,184.8 180.0,191.8 191.0,198.5 202.0,204.8 213.0,210.8 224.0,216.4 235.0,221.8 246.0,226.9 257.0,231.8 268.0,236.3 279.0,240.7 290.0,244.8 301.0,248.7 312.0,252.4 323.0,255.9 334.0,259.2 345.0,262.4 356.0,265.4 367.0,268.2 378.0,270.9 389.0,273.5 400.0,275.9 411.0,278.2 422.0,280.3 433.0,282.4 444.0,284.4 455.0,286.2 466.0,288.0 477.0,289.6 488.0,291.2 499.0,292.7 510.0,294.1 521.0,295.5 532.0,296.7 543.0,297.9 554.0,299.1 565.0,300.2 576.0,301.2 587.0,302.2 598.0,303.1 609.0,304.0 620.0,304.8 631.0,305.6 642.0,306.4 653.0,307.1 664.0,307.7 675.0,308.4 686.0,309.0 697.0,309.5 708.0,310.1 719.0,310.6 730.0,311.1" fill="none" stroke="#EE4C2C" stroke-width="3"/>
+  <polyline points="70.0,113.0 81.0,127.2 92.0,140.1 103.0,151.7 114.0,162.3 125.0,171.8 136.0,180.5 147.0,188.3 158.0,195.3 169.0,201.7 180.0,207.5 191.0,212.7 202.0,217.5 213.0,221.8 224.0,225.6 235.0,229.1 246.0,232.3 257.0,235.2 268.0,237.8 279.0,240.1 290.0,242.3 301.0,244.2 312.0,245.9 323.0,247.5 334.0,248.9 345.0,248.3 356.0,247.6 367.0,246.7 378.0,245.7 389.0,244.7 400.0,243.6 411.0,242.3 422.0,241.1 433.0,239.7 444.0,238.3 455.0,236.9 466.0,235.4 477.0,233.9 488.0,232.3 499.0,230.7 510.0,229.1 521.0,227.4 532.0,225.8 543.0,224.1 554.0,222.3 565.0,220.6 576.0,218.8 587.0,217.1 598.0,215.3 609.0,213.5 620.0,211.7 631.0,209.8 642.0,208.0 653.0,206.2 664.0,204.3 675.0,202.5 686.0,200.6 697.0,198.7 708.0,196.9 719.0,195.0 730.0,193.1" fill="none" stroke="#4299e1" stroke-width="3"/>
+  <line x1="347.2" y1="100" x2="347.2" y2="320" stroke="#48bb78" stroke-width="2" stroke-dasharray="6 5"/>
+  <circle cx="347.2" cy="248.1712887909449" r="7" fill="#48bb78"/>
+  <text x="347.2" y="88" font-family="system-ui, sans-serif" font-size="14" fill="#48bb78" text-anchor="middle">mejor época: guardar pesos</text>
+  <line x1="479.2" y1="130" x2="479.2" y2="320" stroke="#FFD43B" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="489.2" y="125" font-family="system-ui, sans-serif" font-size="14" fill="#FFD43B" text-anchor="start">parar aquí</text>
+  <circle cx="391.42" cy="244.4480238056725" r="5" fill="#FFD43B"/>
+  <circle cx="434.98" cy="239.48933113916885" r="5" fill="#FFD43B"/>
+  <circle cx="479.2" cy="233.57702180706917" r="5" fill="#FFD43B"/>
+  <text x="720" y="150" font-family="system-ui, sans-serif" font-size="14" fill="#4299e1" text-anchor="middle">validación</text>
+  <text x="700" y="300" font-family="system-ui, sans-serif" font-size="14" fill="#EE4C2C" text-anchor="middle">entrenamiento</text>
+  <text x="400" y="382" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">Con paciencia 3, se detiene tres épocas después del mínimo</text>
+</svg>

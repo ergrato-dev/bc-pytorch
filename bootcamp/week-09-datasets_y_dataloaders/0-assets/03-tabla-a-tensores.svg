@@ -1,0 +1,42 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="De la tabla a los tensores">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">De la tabla a los tensores</text>
+  <rect x="30" y="85" width="140" height="62" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="100" y="121" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">precio</text>
+  <line x1="173" y1="116" x2="207" y2="116" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="215" y="85" width="160" height="62" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="295" y="121" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">rellenar</text>
+  <line x1="378" y1="116" x2="412" y2="116" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="420" y="85" width="160" height="62" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="500" y="121" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">estandarizar</text>
+  <line x1="583" y1="116" x2="617" y2="116" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="625" y="85" width="145" height="62" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="697.5" y="110" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">x</text>
+  <text x="697.5" y="132" font-family="Courier New, monospace" font-size="14" fill="#e2e8f0" text-anchor="middle">float32</text>
+  <rect x="30" y="173" width="140" height="62" rx="6" fill="#16213e" stroke="#FFD43B" stroke-width="2"/>
+  <text x="100" y="209" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">tipo</text>
+  <line x1="173" y1="204" x2="207" y2="204" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="215" y="173" width="160" height="62" rx="6" fill="#16213e" stroke="#FFD43B" stroke-width="2"/>
+  <text x="295" y="209" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">vocabulario</text>
+  <line x1="378" y1="204" x2="412" y2="204" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="420" y="173" width="160" height="62" rx="6" fill="#16213e" stroke="#FFD43B" stroke-width="2"/>
+  <text x="500" y="209" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">one-hot</text>
+  <line x1="583" y1="204" x2="617" y2="204" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="625" y="173" width="145" height="62" rx="6" fill="#16213e" stroke="#FFD43B" stroke-width="2"/>
+  <text x="697.5" y="198" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">x</text>
+  <text x="697.5" y="220" font-family="Courier New, monospace" font-size="14" fill="#e2e8f0" text-anchor="middle">float32</text>
+  <rect x="30" y="261" width="140" height="62" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="100" y="297" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">demanda</text>
+  <line x1="173" y1="292" x2="207" y2="292" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="215" y="261" width="160" height="62" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="295" y="297" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">lista de clases</text>
+  <line x1="378" y1="292" x2="412" y2="292" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="420" y="261" width="160" height="62" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="500" y="297" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">índice</text>
+  <line x1="583" y1="292" x2="617" y2="292" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="625" y="261" width="145" height="62" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="697.5" y="286" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">y</text>
+  <text x="697.5" y="308" font-family="Courier New, monospace" font-size="14" fill="#e2e8f0" text-anchor="middle">int64 (n,)</text>
+  <text x="400" y="382" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">Mediana, media y vocabulario se calculan con entrenamiento</text>
+</svg>
