@@ -1,0 +1,27 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Módulos dentro de módulos">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Módulos dentro de módulos</text>
+  <rect x="130" y="85" width="540" height="230" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="400" y="115" font-family="Courier New, monospace" font-size="18" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Red(3, [32, 16], 1)</text>
+  <text x="60" y="210" font-family="Courier New, monospace" font-size="14" fill="#e2e8f0" text-anchor="middle">(n, 3)</text>
+  <line x1="92" y1="205" x2="155" y2="205" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="160" y="150" width="145" height="115" rx="6" fill="#1a1a2e" stroke="#48bb78" stroke-width="2"/>
+  <text x="232" y="180" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Bloque</text>
+  <text x="232" y="210" font-family="Courier New, monospace" font-size="13" fill="#e2e8f0" text-anchor="middle">Linear(3, 32)</text>
+  <text x="232" y="238" font-family="Courier New, monospace" font-size="13" fill="#e2e8f0" text-anchor="middle">ReLU</text>
+  <line x1="305" y1="205" x2="327" y2="205" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="330" y="150" width="145" height="115" rx="6" fill="#1a1a2e" stroke="#48bb78" stroke-width="2"/>
+  <text x="402" y="180" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Bloque</text>
+  <text x="402" y="210" font-family="Courier New, monospace" font-size="13" fill="#e2e8f0" text-anchor="middle">Linear(32, 16)</text>
+  <text x="402" y="238" font-family="Courier New, monospace" font-size="13" fill="#e2e8f0" text-anchor="middle">ReLU</text>
+  <line x1="475" y1="205" x2="497" y2="205" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="500" y="150" width="145" height="115" rx="6" fill="#1a1a2e" stroke="#EE4C2C" stroke-width="2"/>
+  <text x="572" y="180" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Salida</text>
+  <text x="572" y="210" font-family="Courier New, monospace" font-size="13" fill="#e2e8f0" text-anchor="middle">Linear(16, 1)</text>
+  <text x="572" y="238" font-family="system-ui, sans-serif" font-size="12" fill="#a0aec0" text-anchor="middle">sin activación</text>
+  <line x1="645" y1="205" x2="712" y2="205" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <text x="748" y="210" font-family="Courier New, monospace" font-size="14" fill="#e2e8f0" text-anchor="middle">(n, 1)</text>
+  <text x="400" y="292" font-family="system-ui, sans-serif" font-size="14" fill="#FFD43B" text-anchor="middle">32 con 32 y 16 con 16: los tamaños se encadenan</text>
+  <text x="400" y="382" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">La red registra los parámetros de todos sus bloques</text>
+</svg>

@@ -11,13 +11,17 @@ y este proyecto adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 
 - [x] Contenido Week 01: Introducción a Python (completo, con infra Docker+uv)
 - [x] Contenido Week 02: Estructuras de Datos y Control de Flujo (completo, con infra Docker+uv)
-- [ ] Contenido Week 03-04: resto de Fundamentos Python/NumPy
-- [ ] Contenido Week 05-10: PyTorch Básico
+- [x] Contenido Week 03-04: resto de Fundamentos Python/NumPy
+- [x] Contenido Week 05-07: tensores, autograd y `nn.Module`
+- [ ] Contenido Week 08-10: resto de PyTorch Básico
 - [ ] Contenido Week 11-16: Redes Neuronales y Visión
 - [ ] Contenido Week 17-24: Secuencias, Transformers y Producción
 
 ### Completado Recientemente
 
+- ✅ 26/12/2026: semanas 03 a 07 completas: teoría, prácticas verificadas, proyecto por dominio, diagramas y entorno Docker
+- ✅ 26/12/2026: semanas 05 a 10 usan PyTorch para CPU sobre `python:3.13.18-slim`
+- ✅ 26/12/2026: retirados los enlaces a GitHub Discussions, que no está habilitado; las preguntas van por issues
 - ✅ 26/12/2026: enunciados y notebooks iniciales de los proyectos 01 y 02 sin código resuelto: describen funciones, resultados esperados y criterios
 - ✅ 26/12/2026: notebook de teoría de la semana 01 y proyectos de las semanas 01 y 02 adaptados al dominio que asigna el instructor
 - ✅ 26/12/2026: temario rediseñado: Python/NumPy en 4 semanas, RNN/LSTM/GRU en 1, y tres semanas nuevas de atención, Transformers y Hugging Face

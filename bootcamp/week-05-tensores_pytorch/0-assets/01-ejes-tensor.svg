@@ -1,0 +1,38 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="De un número a un lote de imágenes">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">De un número a un lote de imágenes</text>
+  <rect x="20" y="85" width="178" height="255" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="109" y="120" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#e2e8f0" text-anchor="middle">0 ejes</text>
+  <rect x="88" y="190" width="40" height="40" rx="6" fill="#1a1a2e" stroke="#4299e1" stroke-width="2"/>
+  <text x="109" y="290" font-family="Courier New, monospace" font-size="15" font-weight="bold" fill="#e2e8f0" text-anchor="middle">()</text>
+  <text x="109" y="318" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">Un precio</text>
+  <rect x="215" y="85" width="178" height="255" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="304" y="120" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#e2e8f0" text-anchor="middle">1 eje</text>
+  <rect x="243" y="190" width="38" height="38" rx="6" fill="#1a1a2e" stroke="#48bb78" stroke-width="2"/>
+  <rect x="283" y="190" width="38" height="38" rx="6" fill="#1a1a2e" stroke="#48bb78" stroke-width="2"/>
+  <rect x="323" y="190" width="38" height="38" rx="6" fill="#1a1a2e" stroke="#48bb78" stroke-width="2"/>
+  <text x="304" y="290" font-family="Courier New, monospace" font-size="15" font-weight="bold" fill="#e2e8f0" text-anchor="middle">(3,)</text>
+  <text x="304" y="318" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">Un producto</text>
+  <rect x="410" y="85" width="178" height="255" rx="6" fill="#16213e" stroke="#FFD43B" stroke-width="2"/>
+  <text x="499" y="120" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#e2e8f0" text-anchor="middle">2 ejes</text>
+  <rect x="444" y="155" width="34" height="34" rx="6" fill="#1a1a2e" stroke="#FFD43B" stroke-width="2"/>
+  <rect x="480" y="155" width="34" height="34" rx="6" fill="#1a1a2e" stroke="#FFD43B" stroke-width="2"/>
+  <rect x="516" y="155" width="34" height="34" rx="6" fill="#1a1a2e" stroke="#FFD43B" stroke-width="2"/>
+  <rect x="444" y="191" width="34" height="34" rx="6" fill="#1a1a2e" stroke="#FFD43B" stroke-width="2"/>
+  <rect x="480" y="191" width="34" height="34" rx="6" fill="#1a1a2e" stroke="#FFD43B" stroke-width="2"/>
+  <rect x="516" y="191" width="34" height="34" rx="6" fill="#1a1a2e" stroke="#FFD43B" stroke-width="2"/>
+  <rect x="444" y="227" width="34" height="34" rx="6" fill="#1a1a2e" stroke="#FFD43B" stroke-width="2"/>
+  <rect x="480" y="227" width="34" height="34" rx="6" fill="#1a1a2e" stroke="#FFD43B" stroke-width="2"/>
+  <rect x="516" y="227" width="34" height="34" rx="6" fill="#1a1a2e" stroke="#FFD43B" stroke-width="2"/>
+  <text x="499" y="290" font-family="Courier New, monospace" font-size="15" font-weight="bold" fill="#e2e8f0" text-anchor="middle">(64, 3)</text>
+  <text x="499" y="318" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">Una tabla</text>
+  <rect x="605" y="85" width="178" height="255" rx="6" fill="#16213e" stroke="#EE4C2C" stroke-width="2"/>
+  <text x="694" y="120" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#e2e8f0" text-anchor="middle">4 ejes</text>
+  <rect x="677" y="150" width="75" height="75" rx="6" fill="#1a1a2e" stroke="#EE4C2C" stroke-width="2"/>
+  <rect x="661" y="166" width="75" height="75" rx="6" fill="#1a1a2e" stroke="#EE4C2C" stroke-width="2"/>
+  <rect x="645" y="182" width="75" height="75" rx="6" fill="#1a1a2e" stroke="#EE4C2C" stroke-width="2"/>
+  <text x="694" y="290" font-family="Courier New, monospace" font-size="13" font-weight="bold" fill="#e2e8f0" text-anchor="middle">(64, 3, 224, 224)</text>
+  <text x="694" y="318" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">Lote de imágenes</text>
+  <text x="400" y="382" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">Primer eje: el lote. Las imágenes van como (lote, canales, alto, ancho)</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Importar o ejecutar el mismo archivo">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Importar o ejecutar el mismo archivo</text>
+  <rect x="290" y="80" width="220" height="70" rx="6" fill="#16213e" stroke="#FFD43B" stroke-width="2"/>
+  <text x="400" y="122" font-family="Courier New, monospace" font-size="18" font-weight="bold" fill="#e2e8f0" text-anchor="middle">metricas.py</text>
+  <line x1="330" y1="150" x2="230" y2="195" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="470" y1="150" x2="570" y2="195" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="60" y="200" width="310" height="140" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="215" y="235" font-family="Courier New, monospace" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">import metricas</text>
+  <text x="215" y="270" font-family="Courier New, monospace" font-size="14" fill="#e2e8f0" text-anchor="middle">__name__ == "metricas"</text>
+  <text x="215" y="305" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">No entra al bloque main</text>
+  <rect x="430" y="200" width="310" height="140" rx="6" fill="#16213e" stroke="#EE4C2C" stroke-width="2"/>
+  <text x="585" y="235" font-family="Courier New, monospace" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">uv run metricas.py</text>
+  <text x="585" y="270" font-family="Courier New, monospace" font-size="14" fill="#e2e8f0" text-anchor="middle">__name__ == "__main__"</text>
+  <text x="585" y="305" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">Ejecuta el bloque main</text>
+  <text x="400" y="382" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">En ambos casos se ejecutan las definiciones del archivo</text>
+</svg>

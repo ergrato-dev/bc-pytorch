@@ -18,7 +18,7 @@
 
 ---
 
-> 🚧 **En construcción: 2 de 24 semanas publicadas.** Hoy solo están disponibles las semanas 01 y 02 (fundamentos de Python). Ver el [estado por semana](bootcamp/README.md).
+> 🚧 **En construcción: 7 de 24 semanas publicadas.** Hoy están disponibles las semanas 01 a 07: Python, NumPy y PyTorch hasta `nn.Module`. Ver el [estado por semana](bootcamp/README.md).
 
 ## 📋 Descripción
 
@@ -123,7 +123,7 @@ bootcamp/week-XX/
 | CUDA | 13.2 | Aceleración GPU (opcional) |
 | Git | 2.30+ | Control de versiones |
 
-**Imagen base Docker**: `python:3.13.18-slim` (semanas 1-4) y `pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime` (semanas 5-24)
+**Imagen base Docker**: `python:3.13.18-slim` (semanas 1-10, con PyTorch para CPU desde la 5) y `pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime` (semanas 11-24)
 
 ---
 
@@ -264,7 +264,6 @@ Este repositorio **no acepta pull requests externos**: se cierran automáticamen
 
 ## 📞 Soporte
 
-- 💬 Discussions: [GitHub Discussions](https://github.com/ergrato-dev/bc-pytorch/discussions)
 - 🐛 Issues: [GitHub Issues](https://github.com/ergrato-dev/bc-pytorch/issues)
 
 ---

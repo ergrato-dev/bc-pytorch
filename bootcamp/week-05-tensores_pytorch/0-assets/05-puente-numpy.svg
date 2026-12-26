@@ -1,0 +1,22 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="De NumPy a PyTorch">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">De NumPy a PyTorch</text>
+  <rect x="40" y="150" width="200" height="110" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="140" y="185" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">array de NumPy</text>
+  <text x="140" y="215" font-family="Courier New, monospace" font-size="18" fill="#e2e8f0" text-anchor="middle">[99, 2, 3]</text>
+  <text x="140" y="243" font-family="Courier New, monospace" font-size="14" fill="#a0aec0" text-anchor="middle">float64</text>
+  <line x1="240" y1="180" x2="415" y2="130" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <text x="320" y="125" font-family="Courier New, monospace" font-size="14" fill="#48bb78" text-anchor="middle">from_numpy(a)</text>
+  <line x1="240" y1="230" x2="415" y2="285" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <text x="315" y="295" font-family="Courier New, monospace" font-size="14" fill="#EE4C2C" text-anchor="middle">tensor(a)</text>
+  <rect x="420" y="85" width="340" height="95" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="590" y="115" font-family="Courier New, monospace" font-size="18" fill="#e2e8f0" text-anchor="middle">[99, 2, 3]</text>
+  <text x="590" y="142" font-family="system-ui, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">Misma memoria</text>
+  <text x="590" y="166" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">Cambiar uno cambia el otro</text>
+  <rect x="420" y="235" width="340" height="95" rx="6" fill="#16213e" stroke="#EE4C2C" stroke-width="2"/>
+  <text x="590" y="265" font-family="Courier New, monospace" font-size="18" fill="#e2e8f0" text-anchor="middle">[1, 2, 3]</text>
+  <text x="590" y="292" font-family="system-ui, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">Copia</text>
+  <text x="590" y="316" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">Independiente del original</text>
+  <text x="400" y="382" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">Después de a[0] = 99. Para un modelo: torch.tensor(a, dtype=torch.float32)</text>
+</svg>

@@ -161,7 +161,7 @@ Esta semana aprenderás:
 
 | ⬅️ Anterior | 🏠 Índice | ➡️ Siguiente |
 |:-----------|:----------:|-------------:|
-| [Week 01](../week-01-introduccion_python/README.md) | [Bootcamp](../../README.md) | Week 03 |
+| [Week 01](../week-01-introduccion_python/README.md) | [Bootcamp](../../README.md) | [Week 03](../week-03-funciones_modulos_y_clases/README.md) |
 
 ---
 

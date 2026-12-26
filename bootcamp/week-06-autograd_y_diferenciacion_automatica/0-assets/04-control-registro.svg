@@ -1,0 +1,25 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="¿Se registra el grafo?">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">¿Se registra el grafo?</text>
+  <rect x="60" y="80" width="680" height="56" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="90" y="114" font-family="system-ui, sans-serif" font-size="17" font-weight="bold" fill="#e2e8f0" text-anchor="start">Entrenar</text>
+  <text x="320" y="114" font-family="Courier New, monospace" font-size="14" fill="#e2e8f0" text-anchor="middle">predicción y pérdida</text>
+  <text x="500" y="114" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#48bb78" text-anchor="middle">Sí</text>
+  <text x="630" y="114" font-family="system-ui, sans-serif" font-size="13" fill="#a0aec0" text-anchor="middle">necesitas backward()</text>
+  <rect x="60" y="150" width="680" height="56" rx="6" fill="#16213e" stroke="#EE4C2C" stroke-width="2"/>
+  <text x="90" y="184" font-family="system-ui, sans-serif" font-size="17" font-weight="bold" fill="#e2e8f0" text-anchor="start">Actualizar</text>
+  <text x="320" y="184" font-family="Courier New, monospace" font-size="14" fill="#e2e8f0" text-anchor="middle">with torch.no_grad()</text>
+  <text x="500" y="184" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#EE4C2C" text-anchor="middle">No</text>
+  <text x="630" y="184" font-family="system-ui, sans-serif" font-size="13" fill="#a0aec0" text-anchor="middle">el paso no es del modelo</text>
+  <rect x="60" y="220" width="680" height="56" rx="6" fill="#16213e" stroke="#EE4C2C" stroke-width="2"/>
+  <text x="90" y="254" font-family="system-ui, sans-serif" font-size="17" font-weight="bold" fill="#e2e8f0" text-anchor="start">Evaluar</text>
+  <text x="320" y="254" font-family="Courier New, monospace" font-size="14" fill="#e2e8f0" text-anchor="middle">with torch.no_grad()</text>
+  <text x="500" y="254" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#EE4C2C" text-anchor="middle">No</text>
+  <text x="630" y="254" font-family="system-ui, sans-serif" font-size="13" fill="#a0aec0" text-anchor="middle">menos memoria</text>
+  <rect x="60" y="290" width="680" height="56" rx="6" fill="#16213e" stroke="#EE4C2C" stroke-width="2"/>
+  <text x="90" y="324" font-family="system-ui, sans-serif" font-size="17" font-weight="bold" fill="#e2e8f0" text-anchor="start">Graficar</text>
+  <text x="320" y="324" font-family="Courier New, monospace" font-size="14" fill="#e2e8f0" text-anchor="middle">.detach() o .item()</text>
+  <text x="500" y="324" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#EE4C2C" text-anchor="middle">No</text>
+  <text x="630" y="324" font-family="system-ui, sans-serif" font-size="13" fill="#a0aec0" text-anchor="middle">solo quieres el valor</text>
+</svg>

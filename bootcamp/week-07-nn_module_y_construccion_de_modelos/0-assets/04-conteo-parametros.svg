@@ -1,0 +1,19 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Contar parámetros: 3 -&gt; 32 -&gt; 32 -&gt; 1">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Contar parámetros: 3 -&gt; 32 -&gt; 32 -&gt; 1</text>
+  <text x="50" y="123" font-family="Courier New, monospace" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="start">Linear(3, 32)</text>
+  <text x="245" y="123" font-family="Courier New, monospace" font-size="14" fill="#a0aec0" text-anchor="start">3 * 32 + 32</text>
+  <rect x="400" y="95" width="35" height="42" fill="#4299e1"/>
+  <text x="449.56" y="123" font-family="Courier New, monospace" font-size="18" font-weight="bold" fill="#e2e8f0" text-anchor="start">128</text>
+  <text x="50" y="191" font-family="Courier New, monospace" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="start">Linear(32, 32)</text>
+  <text x="245" y="191" font-family="Courier New, monospace" font-size="14" fill="#a0aec0" text-anchor="start">32 * 32 + 32</text>
+  <rect x="400" y="163" width="285" height="42" fill="#48bb78"/>
+  <text x="700.12" y="191" font-family="Courier New, monospace" font-size="18" font-weight="bold" fill="#e2e8f0" text-anchor="start">1056</text>
+  <text x="50" y="259" font-family="Courier New, monospace" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="start">Linear(32, 1)</text>
+  <text x="245" y="259" font-family="Courier New, monospace" font-size="14" fill="#a0aec0" text-anchor="start">32 * 1 + 1</text>
+  <rect x="400" y="231" width="9" height="42" fill="#FFD43B"/>
+  <text x="423.91" y="259" font-family="Courier New, monospace" font-size="18" font-weight="bold" fill="#e2e8f0" text-anchor="start">33</text>
+  <text x="400" y="335" font-family="Courier New, monospace" font-size="22" font-weight="bold" fill="#EE4C2C" text-anchor="middle">Total: 1217</text>
+  <text x="400" y="382" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">Pesos: entrada * salida. Sesgos: uno por salida</text>
+</svg>

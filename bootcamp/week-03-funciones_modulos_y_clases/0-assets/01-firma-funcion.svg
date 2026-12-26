@@ -1,0 +1,20 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Partes de una firma">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Partes de una firma</text>
+  <text x="400" y="115" font-family="Courier New, monospace" font-size="20" fill="#FFD43B" text-anchor="middle">def precio_final(precio, descuento=0.0, *, impuesto=0.19):</text>
+  <rect x="40" y="190" width="220" height="130" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="150" y="225" font-family="Courier New, monospace" font-size="18" font-weight="bold" fill="#e2e8f0" text-anchor="middle">precio</text>
+  <text x="150" y="258" font-family="system-ui, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">Obligatorio</text>
+  <text x="150" y="284" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">Por posición o nombre</text>
+  <rect x="290" y="190" width="220" height="130" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="400" y="225" font-family="Courier New, monospace" font-size="18" font-weight="bold" fill="#e2e8f0" text-anchor="middle">descuento=0.0</text>
+  <text x="400" y="258" font-family="system-ui, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">Opcional</text>
+  <text x="400" y="284" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">Por posición o nombre</text>
+  <rect x="540" y="190" width="220" height="130" rx="6" fill="#16213e" stroke="#EE4C2C" stroke-width="2"/>
+  <text x="650" y="225" font-family="Courier New, monospace" font-size="18" font-weight="bold" fill="#e2e8f0" text-anchor="middle">impuesto=0.19</text>
+  <text x="650" y="258" font-family="system-ui, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">Opcional</text>
+  <text x="650" y="284" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">Solo por nombre</text>
+  <text x="400" y="165" font-family="system-ui, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">El * separa lo que se pasa solo por nombre</text>
+  <text x="400" y="382" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">precio_final(100, 0.1, impuesto=0.0)</text>
+</svg>

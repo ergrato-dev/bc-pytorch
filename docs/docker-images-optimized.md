@@ -9,7 +9,7 @@
 | Etapa | Imagen Recomendada | Tamaño | Uso RAM | GPU |
 |:------|:-------------------|:------:|:-------:|:---:|
 | **Weeks 1-4** | `python:3.13.18-slim` | ~130MB | ~200MB | ❌ |
-| **Weeks 5-10** | `pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime` | ~5GB | ~500MB | ✅ |
+| **Weeks 5-10** | `python:3.13.18-slim` + PyTorch para CPU | ~2.5GB (imagen final) | ~500MB | ❌ |
 | **Weeks 11-16** | `pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime` | ~5GB | ~1GB | ✅ |
 | **Weeks 17-24** | `pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime` | ~5GB | ~1-2GB | ✅ |
 

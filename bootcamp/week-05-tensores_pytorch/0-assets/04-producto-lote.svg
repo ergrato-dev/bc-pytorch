@@ -1,0 +1,23 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Una capa lineal: X @ W + b">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Una capa lineal: X @ W + b</text>
+  <rect x="50" y="120" width="90" height="180" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="95" y="215" font-family="system-ui, sans-serif" font-size="24" font-weight="bold" fill="#e2e8f0" text-anchor="middle">X</text>
+  <text x="95" y="330" font-family="Courier New, monospace" font-size="14" fill="#e2e8f0" text-anchor="middle">(64, 3)</text>
+  <text x="165" y="215" font-family="system-ui, sans-serif" font-size="26" fill="#e2e8f0" text-anchor="middle">@</text>
+  <rect x="195" y="165" width="150" height="90" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="270" y="215" font-family="system-ui, sans-serif" font-size="24" font-weight="bold" fill="#e2e8f0" text-anchor="middle">W</text>
+  <text x="270" y="330" font-family="Courier New, monospace" font-size="14" fill="#e2e8f0" text-anchor="middle">(3, 5)</text>
+  <text x="370" y="215" font-family="system-ui, sans-serif" font-size="26" fill="#e2e8f0" text-anchor="middle">+</text>
+  <rect x="395" y="195" width="150" height="34" rx="6" fill="#16213e" stroke="#FFD43B" stroke-width="2"/>
+  <text x="470" y="217" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#e2e8f0" text-anchor="middle">b</text>
+  <text x="470" y="330" font-family="Courier New, monospace" font-size="14" fill="#e2e8f0" text-anchor="middle">(5,)</text>
+  <text x="575" y="215" font-family="system-ui, sans-serif" font-size="26" fill="#e2e8f0" text-anchor="middle">=</text>
+  <rect x="605" y="120" width="150" height="180" rx="6" fill="#16213e" stroke="#EE4C2C" stroke-width="2"/>
+  <text x="680" y="215" font-family="system-ui, sans-serif" font-size="20" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Salida</text>
+  <text x="680" y="330" font-family="Courier New, monospace" font-size="14" fill="#e2e8f0" text-anchor="middle">(64, 5)</text>
+  <text x="180" y="95" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">los 3 internos coinciden</text>
+  <text x="510" y="95" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">b se suma a cada fila</text>
+  <text x="400" y="382" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">64 ejemplos entran, 64 ejemplos salen, ahora con 5 valores cada uno</text>
+</svg>

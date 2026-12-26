@@ -1,0 +1,19 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Closure: una función que recuerda">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Closure: una función que recuerda</text>
+  <rect x="50" y="130" width="220" height="120" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="160" y="165" font-family="Courier New, monospace" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">crear_escalador(3)</text>
+  <text x="160" y="200" font-family="Courier New, monospace" font-size="14" fill="#FFD43B" text-anchor="middle">factor = 3</text>
+  <text x="160" y="228" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">crea y retorna escalar</text>
+  <line x1="270" y1="190" x2="325" y2="190" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="330" y="130" width="200" height="120" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="430" y="165" font-family="Courier New, monospace" font-size="18" font-weight="bold" fill="#e2e8f0" text-anchor="middle">triple</text>
+  <text x="430" y="200" font-family="Courier New, monospace" font-size="14" fill="#e2e8f0" text-anchor="middle">x * factor</text>
+  <text x="430" y="228" font-family="system-ui, sans-serif" font-size="14" fill="#FFD43B" text-anchor="middle">recuerda factor = 3</text>
+  <line x1="530" y1="190" x2="585" y2="190" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="590" y="130" width="160" height="120" rx="6" fill="#16213e" stroke="#EE4C2C" stroke-width="2"/>
+  <text x="670" y="165" font-family="Courier New, monospace" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">triple(10)</text>
+  <text x="670" y="210" font-family="Courier New, monospace" font-size="26" fill="#e2e8f0" text-anchor="middle">30</text>
+  <text x="400" y="382" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">crear_escalador ya terminó, pero factor sigue disponible</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Composición: una secuencia de pasos">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Composición: una secuencia de pasos</text>
+  <rect x="170" y="110" width="460" height="190" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="400" y="140" font-family="Courier New, monospace" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Secuencia(Escalar(2), Sumar(1))</text>
+  <text x="70" y="220" font-family="Courier New, monospace" font-size="26" fill="#e2e8f0" text-anchor="middle">10</text>
+  <line x1="95" y1="212" x2="205" y2="212" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="210" y="175" width="150" height="80" rx="6" fill="#1a1a2e" stroke="#48bb78" stroke-width="2"/>
+  <text x="285" y="205" font-family="Courier New, monospace" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Escalar(2)</text>
+  <text x="285" y="232" font-family="Courier New, monospace" font-size="14" fill="#a0aec0" text-anchor="middle">10 * 2 = 20</text>
+  <line x1="360" y1="212" x2="435" y2="212" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="440" y="175" width="150" height="80" rx="6" fill="#1a1a2e" stroke="#48bb78" stroke-width="2"/>
+  <text x="515" y="205" font-family="Courier New, monospace" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Sumar(1)</text>
+  <text x="515" y="232" font-family="Courier New, monospace" font-size="14" fill="#a0aec0" text-anchor="middle">20 + 1 = 21</text>
+  <line x1="590" y1="212" x2="695" y2="212" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <text x="730" y="220" font-family="Courier New, monospace" font-size="26" fill="#FFD43B" text-anchor="middle">21</text>
+  <text x="400" y="382" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">La salida de un paso es la entrada del siguiente, como en nn.Sequential</text>
+</svg>

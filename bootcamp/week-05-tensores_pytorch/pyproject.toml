@@ -1,0 +1,50 @@
+# ============================================================
+# Week 05 — Introducción a PyTorch y Tensores
+# Bootcamp PyTorch Zero to Hero
+# ============================================================
+# Gestor de paquetes: uv (https://docs.astral.sh/uv/)
+#
+# Uso:
+#   uv sync                    # instalar dependencias
+#   uv run jupyter lab         # levantar Jupyter Lab
+#   uv audit                   # auditar CVEs contra OSV
+#
+# Ver docs/dependency-security-policy.md para la regla de versiones
+# exactas (==) y el historial de auditorías.
+# ============================================================
+
+[project]
+name = "bc-pytorch-week-05"
+version = "0.1.0"
+description = "Bootcamp PyTorch — Week 05: Introducción a PyTorch y Tensores"
+requires-python = "==3.13.*"
+
+dependencies = [
+    "torch==2.15.0",
+    "numpy==2.5.5",
+    "pandas==3.1.2",
+    "matplotlib==3.11.2",
+    "seaborn==0.13.2",
+    "jupyterlab==4.7.0",
+    "ipywidgets==8.1.9",
+    "scikit-learn==1.10.0",
+    "pillow==13.0.0",
+    "tqdm==4.70.2",
+]
+
+# Ninguna versión con menos de 7 días (riesgo de cadena de suministro)
+[tool.uv]
+exclude-newer = "7 days"
+
+# PyTorch solo para CPU: evita descargar varios GB de CUDA
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[tool.ruff]
+target-version = "py313"
+line-length = 100

@@ -1,16 +1,16 @@
 # 🗓️ Semanas del bootcamp
 
-2 de 24 semanas publicadas. ✅ publicada · 🚧 pendiente. El temario de las semanas pendientes puede cambiar.
+7 de 24 semanas publicadas. ✅ publicada · 🚧 pendiente. El temario de las semanas pendientes puede cambiar.
 
 | Semana | Tema | Estado |
 |:------:|------|:------:|
 | [01](week-01-introduccion_python/README.md) | [Introducción a Python 3.13](week-01-introduccion_python/README.md) | ✅ |
 | [02](week-02-estructuras_datos_y_control_flujo/README.md) | [Estructuras de Datos y Control de Flujo](week-02-estructuras_datos_y_control_flujo/README.md) | ✅ |
-| 03 | Funciones, Módulos y Clases | 🚧 |
-| 04 | NumPy, Broadcasting y Visualización | 🚧 |
-| 05 | Introducción a PyTorch y Tensores | 🚧 |
-| 06 | Autograd y Diferenciación Automática | 🚧 |
-| 07 | nn.Module y Construcción de Modelos | 🚧 |
+| [03](week-03-funciones_modulos_y_clases/README.md) | [Funciones, Módulos y Clases](week-03-funciones_modulos_y_clases/README.md) | ✅ |
+| [04](week-04-numpy_y_visualizacion/README.md) | [NumPy, Broadcasting y Visualización](week-04-numpy_y_visualizacion/README.md) | ✅ |
+| [05](week-05-tensores_pytorch/README.md) | [Introducción a PyTorch y Tensores](week-05-tensores_pytorch/README.md) | ✅ |
+| [06](week-06-autograd_y_diferenciacion_automatica/README.md) | [Autograd y Diferenciación Automática](week-06-autograd_y_diferenciacion_automatica/README.md) | ✅ |
+| [07](week-07-nn_module_y_construccion_de_modelos/README.md) | [nn.Module y Construcción de Modelos](week-07-nn_module_y_construccion_de_modelos/README.md) | ✅ |
 | 08 | Loss Functions y Optimizadores | 🚧 |
 | 09 | Datasets y DataLoaders | 🚧 |
 | 10 | Training Loops y Evaluación | 🚧 |

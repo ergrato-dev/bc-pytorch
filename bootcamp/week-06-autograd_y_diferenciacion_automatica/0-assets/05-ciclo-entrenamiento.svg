@@ -1,0 +1,29 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="El ciclo de entrenamiento">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">El ciclo de entrenamiento</text>
+  <rect x="15" y="140" width="140" height="90" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="85" y="175" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">1. Predecir</text>
+  <text x="85" y="205" font-family="Courier New, monospace" font-size="13" fill="#e2e8f0" text-anchor="middle">X @ w + b</text>
+  <line x1="155" y1="185" x2="170" y2="185" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="172" y="140" width="140" height="90" rx="6" fill="#16213e" stroke="#FFD43B" stroke-width="2"/>
+  <text x="242" y="175" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">2. Medir</text>
+  <text x="242" y="205" font-family="Courier New, monospace" font-size="13" fill="#e2e8f0" text-anchor="middle">mse(...)</text>
+  <line x1="312" y1="185" x2="327" y2="185" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="329" y="140" width="140" height="90" rx="6" fill="#16213e" stroke="#EE4C2C" stroke-width="2"/>
+  <text x="399" y="175" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">3. Derivar</text>
+  <text x="399" y="205" font-family="Courier New, monospace" font-size="13" fill="#e2e8f0" text-anchor="middle">backward()</text>
+  <line x1="469" y1="185" x2="484" y2="185" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="486" y="140" width="140" height="90" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="556" y="175" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">4. Actualizar</text>
+  <text x="556" y="205" font-family="Courier New, monospace" font-size="13" fill="#e2e8f0" text-anchor="middle">w -= tasa*grad</text>
+  <line x1="626" y1="185" x2="641" y2="185" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="643" y="140" width="140" height="90" rx="6" fill="#16213e" stroke="#a0aec0" stroke-width="2"/>
+  <text x="713" y="175" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">5. Limpiar</text>
+  <text x="713" y="205" font-family="Courier New, monospace" font-size="13" fill="#e2e8f0" text-anchor="middle">grad = None</text>
+  <line x1="713" y1="230" x2="713" y2="298" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="713" y1="300" x2="85" y2="300" stroke="#a0aec0" stroke-width="2"/>
+  <line x1="85" y1="300" x2="85" y2="234" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <text x="400" y="325" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">repetir muchos pasos</text>
+  <text x="400" y="382" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">Es el mismo ciclo para una recta y para una red de millones de parámetros</text>
+</svg>

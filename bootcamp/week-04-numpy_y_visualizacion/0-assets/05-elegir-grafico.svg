@@ -1,0 +1,39 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Elige el gráfico según la pregunta">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Elige el gráfico según la pregunta</text>
+  <rect x="25" y="90" width="175" height="250" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="113" y="120" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">¿Cómo cambia?</text>
+  <polyline points="50,230 90,190 130,210 175,150" fill="none" stroke="#4299e1" stroke-width="3"/>
+  <text x="113" y="280" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Líneas</text>
+  <text x="113" y="310" font-family="Courier New, monospace" font-size="14" fill="#a0aec0" text-anchor="middle">ax.plot</text>
+  <rect x="215" y="90" width="175" height="250" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="303" y="120" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">¿Cómo se compara?</text>
+  <rect x="245" y="195" width="28" height="40" fill="#48bb78"/>
+  <rect x="287" y="160" width="28" height="75" fill="#48bb78"/>
+  <rect x="329" y="180" width="28" height="55" fill="#48bb78"/>
+  <text x="303" y="280" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Barras</text>
+  <text x="303" y="310" font-family="Courier New, monospace" font-size="14" fill="#a0aec0" text-anchor="middle">ax.bar</text>
+  <rect x="405" y="90" width="175" height="250" rx="6" fill="#16213e" stroke="#FFD43B" stroke-width="2"/>
+  <text x="493" y="120" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">¿Cómo se distribuye?</text>
+  <rect x="430" y="215" width="25" height="20" fill="#FFD43B"/>
+  <rect x="456" y="185" width="25" height="50" fill="#FFD43B"/>
+  <rect x="482" y="150" width="25" height="85" fill="#FFD43B"/>
+  <rect x="508" y="175" width="25" height="60" fill="#FFD43B"/>
+  <rect x="534" y="210" width="25" height="25" fill="#FFD43B"/>
+  <text x="493" y="280" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Histograma</text>
+  <text x="493" y="310" font-family="Courier New, monospace" font-size="14" fill="#a0aec0" text-anchor="middle">ax.hist</text>
+  <rect x="595" y="90" width="175" height="250" rx="6" fill="#16213e" stroke="#EE4C2C" stroke-width="2"/>
+  <text x="683" y="120" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">¿Se relacionan?</text>
+  <circle cx="625" cy="225" r="5" fill="#EE4C2C"/>
+  <circle cx="645" cy="205" r="5" fill="#EE4C2C"/>
+  <circle cx="657" cy="215" r="5" fill="#EE4C2C"/>
+  <circle cx="675" cy="190" r="5" fill="#EE4C2C"/>
+  <circle cx="693" cy="195" r="5" fill="#EE4C2C"/>
+  <circle cx="707" cy="170" r="5" fill="#EE4C2C"/>
+  <circle cx="730" cy="165" r="5" fill="#EE4C2C"/>
+  <circle cx="740" cy="150" r="5" fill="#EE4C2C"/>
+  <text x="683" y="280" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Dispersión</text>
+  <text x="683" y="310" font-family="Courier New, monospace" font-size="14" fill="#a0aec0" text-anchor="middle">ax.scatter</text>
+  <text x="400" y="382" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">Ejes con unidad y un título que diga la conclusión</text>
+</svg>
