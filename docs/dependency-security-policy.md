@@ -98,7 +98,7 @@ Found no known vulnerabilities and no adverse project statuses in 113 packages
 
 `numpy==2.5.1` · `pandas==3.0.3` · `matplotlib==3.11.0` · `seaborn==0.13.2` · `jupyterlab==4.6.1` · `ipywidgets==8.1.8` · `scikit-learn==1.9.0` · `pillow==12.3.0` · `tqdm==4.68.4`
 
-> Este resultado cubre solo el stack de fundamentos (semanas 1-6, sin PyTorch). Al crear el `pyproject.toml` de las semanas 7-24 (con `torch`, `torchvision`, etc.), correr `uv audit` de nuevo sobre ese lockfile y agregar una nueva entrada en esta sección con la fecha y el resultado real — **no asumir que el resultado de hoy sigue vigente para dependencias no auditadas todavía**.
+> Este resultado cubre solo el stack de fundamentos (semanas 1-4, sin PyTorch). Al crear el `pyproject.toml` de las semanas 5-24 (con `torch`, `torchvision`, etc.), correr `uv audit` de nuevo sobre ese lockfile y agregar una nueva entrada en esta sección con la fecha y el resultado real — **no asumir que el resultado de hoy sigue vigente para dependencias no auditadas todavía**.
 
 ---
 
@@ -106,7 +106,7 @@ Found no known vulnerabilities and no adverse project statuses in 113 packages
 
 Verificadas contra PyPI el 26/12/2026. Tabla de referencia para instructores al crear contenido nuevo.
 
-### Fundamentos (Semanas 1-6)
+### Fundamentos (Semanas 1-4)
 
 | Paquete | Versión pineada | Notas |
 |---|---|---|
@@ -120,7 +120,7 @@ Verificadas contra PyPI el 26/12/2026. Tabla de referencia para instructores al 
 | `pillow` | `13.0.0` | |
 | `tqdm` | `4.70.2` | |
 
-### PyTorch (Semanas 7-24)
+### PyTorch (Semanas 5-24)
 
 | Paquete | Versión pineada | Notas |
 |---|---|---|
@@ -128,7 +128,7 @@ Verificadas contra PyPI el 26/12/2026. Tabla de referencia para instructores al 
 | `torchvision` | `0.29.2` | Compatible con torch 2.15.0 |
 | `tensorboard` | `2.22.0` | |
 
-> ⚠️ Estas versiones deben **re-verificarse contra PyPI/Docker Hub** en el momento de crear el `pyproject.toml`/Dockerfile real de cada semana 7+ — el ecosistema PyTorch libera versiones frecuentemente y este documento puede quedar desactualizado. Ver procedimiento de actualización abajo.
+> ⚠️ Estas versiones deben **re-verificarse contra PyPI/Docker Hub** en el momento de crear el `pyproject.toml`/Dockerfile real de cada semana 5+ — el ecosistema PyTorch libera versiones frecuentemente y este documento puede quedar desactualizado. Ver procedimiento de actualización abajo.
 
 ---
 

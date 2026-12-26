@@ -23,10 +23,10 @@
 
 <!-- Marca las áreas afectadas -->
 
-- [ ] week-01 hasta week-06 (Fundamentos Python/NumPy)
-- [ ] week-07 hasta week-12 (PyTorch Básico)
-- [ ] week-13 hasta week-18 (Redes Neuronales)
-- [ ] week-19 hasta week-24 (Avanzado y Deploy)
+- [ ] week-01 hasta week-04 (Fundamentos Python/NumPy)
+- [ ] week-05 hasta week-10 (PyTorch Básico)
+- [ ] week-11 hasta week-16 (Redes Neuronales y Visión)
+- [ ] week-17 hasta week-24 (Secuencias, Transformers y Producción)
 - [ ] Documentación raíz
 - [ ] Configuraciones Docker
 - [ ] Scripts y herramientas

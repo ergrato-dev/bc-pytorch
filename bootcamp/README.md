@@ -6,24 +6,24 @@
 |:------:|------|:------:|
 | [01](week-01-introduccion_python/README.md) | [Introducción a Python 3.13](week-01-introduccion_python/README.md) | ✅ |
 | [02](week-02-estructuras_datos_y_control_flujo/README.md) | [Estructuras de Datos y Control de Flujo](week-02-estructuras_datos_y_control_flujo/README.md) | ✅ |
-| 03 | Funciones y Programación Modular | 🚧 |
-| 04 | NumPy: Arrays y Operaciones | 🚧 |
-| 05 | NumPy Avanzado y Broadcasting | 🚧 |
-| 06 | Visualización con Matplotlib/Seaborn | 🚧 |
-| 07 | Introducción a PyTorch y Tensores | 🚧 |
-| 08 | Autograd y Diferenciación Automática | 🚧 |
-| 09 | nn.Module y Construcción de Modelos | 🚧 |
-| 10 | Optimizadores y Loss Functions | 🚧 |
-| 11 | DataLoaders y Datasets | 🚧 |
-| 12 | Training Loops y Evaluación | 🚧 |
-| 13 | Redes Neuronales Feedforward | 🚧 |
-| 14 | Convolutional Neural Networks (CNNs) | 🚧 |
-| 15 | CNNs Avanzadas y Arquitecturas Modernas | 🚧 |
-| 16 | Recurrent Neural Networks (RNNs) | 🚧 |
-| 17 | LSTM y GRU para Secuencias | 🚧 |
-| 18 | Regularización y Normalización | 🚧 |
-| 19 | Transfer Learning | 🚧 |
-| 20 | Fine-tuning de Modelos Pre-entrenados | 🚧 |
+| 03 | Funciones, Módulos y Clases | 🚧 |
+| 04 | NumPy, Broadcasting y Visualización | 🚧 |
+| 05 | Introducción a PyTorch y Tensores | 🚧 |
+| 06 | Autograd y Diferenciación Automática | 🚧 |
+| 07 | nn.Module y Construcción de Modelos | 🚧 |
+| 08 | Loss Functions y Optimizadores | 🚧 |
+| 09 | Datasets y DataLoaders | 🚧 |
+| 10 | Training Loops y Evaluación | 🚧 |
+| 11 | Redes Neuronales Feedforward | 🚧 |
+| 12 | Regularización y Normalización | 🚧 |
+| 13 | Convolutional Neural Networks (CNNs) | 🚧 |
+| 14 | CNNs Avanzadas y Arquitecturas Modernas | 🚧 |
+| 15 | Transfer Learning | 🚧 |
+| 16 | Fine-tuning de Modelos de Visión | 🚧 |
+| 17 | Secuencias con RNN, LSTM y GRU | 🚧 |
+| 18 | Mecanismo de Atención | 🚧 |
+| 19 | Transformers desde Cero | 🚧 |
+| 20 | Fine-tuning de Transformers con Hugging Face | 🚧 |
 | 21 | Optimización de Hiperparámetros | 🚧 |
 | 22 | Interpretabilidad y Visualización | 🚧 |
 | 23 | Despliegue con Docker | 🚧 |

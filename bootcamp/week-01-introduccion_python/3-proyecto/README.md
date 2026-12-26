@@ -48,6 +48,14 @@ Una aplicación de consola con:
 
 ---
 
+## 🧭 Tu dominio
+
+El instructor te asigna un **dominio** (por ejemplo, una clínica veterinaria o una estación de clima) que conservas durante todo el bootcamp. Dos aprendices del mismo grupo no comparten dominio.
+
+En esta semana, agrega a la calculadora **al menos un cálculo propio de tu dominio** como opción 6 del menú, con la unidad del resultado. Ejemplo con una tienda, que no se asigna a nadie: total de una compra con impuesto, en pesos.
+
+---
+
 ## ✅ Requisitos
 
 ### Obligatorios (70 puntos)
@@ -82,6 +90,7 @@ def dividir(a, b):
 - [ ] Función `multiplicar()` correcta
 - [ ] Función `dividir()` con validación de cero
 - [ ] Todas retornan valores correctos
+- [ ] Incluye el cálculo propio de tu dominio, con su unidad
 
 #### R2: Menú Interactivo (15 pts)
 
@@ -313,7 +322,6 @@ Ver [rubrica-evaluacion.md](../rubrica-evaluacion.md#3--producto-calculadora-int
 apellido-nombre-week-01/
 ├── README.md                 # Descripción y reflexión
 ├── calculadora.py            # Código principal
-├── requirements.txt          # Dependencias (si aplica)
 └── capturas/                 # Screenshots (opcional)
     ├── menu.png
     └── operacion.png

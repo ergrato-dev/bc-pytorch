@@ -13,7 +13,7 @@ Este documento define las versiones oficiales de todas las tecnologías usadas e
 | Docker | **27.0+** | Container runtime |
 | Docker Compose | **2.31+** | Plugin v2 |
 
-## 🧮 Etapa 1: Fundamentos Python/NumPy (Semanas 1-6)
+## 🧮 Etapa 1: Fundamentos Python/NumPy (Semanas 1-4)
 
 | Paquete | Versión | Propósito |
 |---------|---------|-----------|
@@ -29,7 +29,7 @@ Este documento define las versiones oficiales de todas las tecnologías usadas e
 
 Imagen base: `python:3.13.18-slim`
 
-## 🔥 Etapa 2-4: PyTorch (Semanas 7-24)
+## 🔥 Etapa 2-4: PyTorch (Semanas 5-24)
 
 | Paquete | Versión | Propósito |
 |---------|---------|-----------|
@@ -39,7 +39,7 @@ Imagen base: `python:3.13.18-slim`
 
 Imagen base: `pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime` (incluye torch/torchvision preinstalados con soporte CUDA)
 
-> Re-verificar estas versiones al construir el `pyproject.toml`/Dockerfile real de cada semana 7+: `curl -s https://pypi.org/pypi/torch/json | jq -r .info.version` y `docker search` / Docker Hub para el tag de imagen vigente.
+> Re-verificar estas versiones al construir el `pyproject.toml`/Dockerfile real de cada semana 5+: `curl -s https://pypi.org/pypi/torch/json | jq -r .info.version` y `docker search` / Docker Hub para el tag de imagen vigente.
 
 ## 📋 pyproject.toml Base (Fundamentos)
 
@@ -69,7 +69,7 @@ line-length = 100
 exclude-newer = "7 days"
 ```
 
-## 🐳 Dockerfile Base (Fundamentos, semanas 1-6)
+## 🐳 Dockerfile Base (Fundamentos, semanas 1-4)
 
 ```dockerfile
 FROM python:3.13.18-slim
@@ -93,7 +93,7 @@ EXPOSE 8888
 CMD ["uv", "run", "jupyter", "lab", "--ip=0.0.0.0", "--port=8888", "--no-browser", "--allow-root"]
 ```
 
-## 🐳 Dockerfile Base (PyTorch, semanas 7-24)
+## 🐳 Dockerfile Base (PyTorch, semanas 5-24)
 
 ```dockerfile
 FROM pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime

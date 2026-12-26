@@ -2,6 +2,8 @@
 
 ¡Gracias por tu interés en contribuir al Bootcamp PyTorch Zero to Hero! 🎉
 
+> ⛔ **Los pull requests externos se cierran automáticamente.** Las correcciones y sugerencias se reciben como [issue](https://github.com/ergrato-dev/bc-pytorch/issues). El flujo de ramas, commits y PR de esta guía es para el equipo mantenedor.
+
 Este documento proporciona las directrices para contribuir al proyecto.
 
 ## 📋 Tabla de Contenidos
@@ -67,7 +69,6 @@ La documentación es crucial para un proyecto educativo:
 1. **Notebooks y Ejercicios**
    - Nuevos notebooks de teoría con explicaciones claras
    - Ejercicios prácticos adicionales
-   - Soluciones alternativas comentadas
    - Visualizaciones de conceptos complejos
 
 2. **Proyectos**

@@ -11,13 +11,15 @@ y este proyecto adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 
 - [x] Contenido Week 01: Introducción a Python (completo, con infra Docker+uv)
 - [x] Contenido Week 02: Estructuras de Datos y Control de Flujo (completo, con infra Docker+uv)
-- [ ] Contenido Week 03-06: resto de Fundamentos Python/NumPy
-- [ ] Contenido Week 07-12: PyTorch Básico
-- [ ] Contenido Week 13-18: Redes Neuronales
-- [ ] Contenido Week 19-24: Avanzado y Deploy
+- [ ] Contenido Week 03-04: resto de Fundamentos Python/NumPy
+- [ ] Contenido Week 05-10: PyTorch Básico
+- [ ] Contenido Week 11-16: Redes Neuronales y Visión
+- [ ] Contenido Week 17-24: Secuencias, Transformers y Producción
 
 ### Completado Recientemente
 
+- ✅ 26/12/2026: notebook de teoría de la semana 01 y proyectos de las semanas 01 y 02 adaptados al dominio que asigna el instructor
+- ✅ 26/12/2026: temario rediseñado: Python/NumPy en 4 semanas, RNN/LSTM/GRU en 1, y tres semanas nuevas de atención, Transformers y Hugging Face
 - ✅ 26/12/2026: retirados los correos `@epti.dev`; los reportes de seguridad van por GitHub Security Advisory
 - ✅ 26/12/2026: dependencias de las semanas 01 y 02 actualizadas; de 77 vulnerabilidades conocidas por lockfile a 1 sin corrección publicada
 - ✅ 26/12/2026: Jupyter publicado solo en `127.0.0.1`, `uv` e imagen base con versión fija, y antigüedad mínima de 7 días para dependencias

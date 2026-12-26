@@ -32,6 +32,7 @@ Al finalizar el bootcamp, los estudiantes serán capaces de:
 - ✅ Implementar redes neuronales desde cero con PyTorch
 - ✅ Diseñar y entrenar CNNs para visión computacional
 - ✅ Crear modelos RNN/LSTM para procesamiento de secuencias
+- ✅ Implementar atención y un Transformer desde cero, y ajustar modelos con Hugging Face
 - ✅ Aplicar transfer learning usando arquitecturas pre-entrenadas
 - ✅ Optimizar hiperparámetros y mejorar el rendimiento de modelos
 - ✅ Desplegar modelos en producción usando Docker
@@ -55,10 +56,10 @@ PyTorch 2 ofrece la flexibilidad de desarrollo que necesitas y el rendimiento qu
 
 | Etapa | Semanas | Horas | Temas Principales |
 |:-----:|:-------:|:-----:|-------------------|
-| **Fundamentos Python/NumPy** | 1-6 | 42h | Python moderno, NumPy, visualización, álgebra lineal |
-| **PyTorch Básico** | 7-12 | 42h | Tensores, autograd, nn.Module, optimización |
-| **Redes Neuronales** | 13-18 | 42h | CNNs, RNNs, arquitecturas modernas, regularización |
-| **Avanzado y Deploy** | 19-24 | 42h | Transfer learning, interpretabilidad, producción |
+| **Fundamentos Python/NumPy** | 1-4 | 28h | Python moderno, clases, NumPy, visualización |
+| **PyTorch Básico** | 5-10 | 42h | Tensores, autograd, nn.Module, optimización |
+| **Redes Neuronales y Visión** | 11-16 | 42h | Regularización, CNNs, transfer learning, fine-tuning |
+| **Secuencias, Transformers y Producción** | 17-24 | 56h | RNN/LSTM/GRU, atención, Transformers, Hugging Face, interpretabilidad, despliegue |
 
 **Total: 24 semanas** | **168 horas** de formación práctica intensiva
 
@@ -122,7 +123,7 @@ bootcamp/week-XX/
 | CUDA | 13.2 | Aceleración GPU (opcional) |
 | Git | 2.30+ | Control de versiones |
 
-**Imagen base Docker**: `python:3.13.18-slim` (semanas 1-6) y `pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime` (semanas 7-24)
+**Imagen base Docker**: `python:3.13.18-slim` (semanas 1-4) y `pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime` (semanas 5-24)
 
 ---
 

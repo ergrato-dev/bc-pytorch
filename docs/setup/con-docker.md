@@ -87,8 +87,8 @@ bootcamp/week-XX-tema/
 
 | Semanas | Imagen base | GPU |
 |---------|-------------|-----|
-| 1–6 (Fundamentos) | `python:3.13.18-slim` | No |
-| 7–24 (PyTorch) | `pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime` | Opcional (recomendada) |
+| 1–4 (Fundamentos) | `python:3.13.18-slim` | No |
+| 5–24 (PyTorch) | `pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime` | Opcional (recomendada) |
 
 Ver [stack-versions.md](../stack-versions.md) para el detalle completo de versiones.
 
@@ -140,7 +140,7 @@ sudo systemctl restart docker
 docker run --rm --gpus all nvidia/cuda:13.0.0-base-ubuntu24.04 nvidia-smi
 ```
 
-**Habilitar GPU en `docker-compose.yml`** de las semanas 7+ (descomentar la sección `deploy`):
+**Habilitar GPU en `docker-compose.yml`** de las semanas 5+ (descomentar la sección `deploy`):
 
 ```yaml
 services:

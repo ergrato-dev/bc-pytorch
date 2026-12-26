@@ -32,6 +32,7 @@ Upon completion of the bootcamp, students will be able to:
 - ✅ Implement neural networks from scratch with PyTorch
 - ✅ Design and train CNNs for computer vision
 - ✅ Create RNN/LSTM models for sequence processing
+- ✅ Implement attention and a Transformer from scratch, and fine-tune models with Hugging Face
 - ✅ Apply transfer learning using pre-trained architectures
 - ✅ Optimize hyperparameters and improve model performance
 - ✅ Deploy models to production using Docker
@@ -55,10 +56,10 @@ PyTorch 2 offers the development flexibility you need and the performance that r
 
 | Stage | Weeks | Hours | Main Topics |
 |:-----:|:-----:|:-----:|-------------|
-| **Python/NumPy Fundamentals** | 1-6 | 42h | Modern Python, NumPy, visualization, linear algebra |
-| **PyTorch Basics** | 7-12 | 42h | Tensors, autograd, nn.Module, optimization |
-| **Neural Networks** | 13-18 | 42h | CNNs, RNNs, modern architectures, regularization |
-| **Advanced & Deploy** | 19-24 | 42h | Transfer learning, interpretability, production |
+| **Python/NumPy Fundamentals** | 1-4 | 28h | Modern Python, classes, NumPy, visualization |
+| **PyTorch Basics** | 5-10 | 42h | Tensors, autograd, nn.Module, optimization |
+| **Neural Networks & Vision** | 11-16 | 42h | Regularization, CNNs, transfer learning, fine-tuning |
+| **Sequences, Transformers & Production** | 17-24 | 56h | RNN/LSTM/GRU, attention, Transformers, Hugging Face, interpretability, deployment |
 
 **Total: 24 weeks** | **168 hours** of intensive practical training
 
@@ -122,7 +123,7 @@ bootcamp/week-XX/
 | CUDA | 13.2 | GPU acceleration (optional) |
 | Git | 2.30+ | Version control |
 
-**Docker base image**: `python:3.13.18-slim` (weeks 1-6) and `pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime` (weeks 7-24)
+**Docker base image**: `python:3.13.18-slim` (weeks 1-4) and `pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime` (weeks 5-24)
 
 ---
 

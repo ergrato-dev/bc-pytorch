@@ -419,9 +419,7 @@ _Assets Week XX | Bootcamp PyTorch_
 ├── practica-01-nombre-descriptivo/
 │   ├── README.md
 │   ├── data/                     # Datos de ejemplo (si aplica)
-│   ├── starter/
-│   │   └── ejercicio.ipynb
-│   └── solution/
+│   └── starter/
 │       └── ejercicio.ipynb
 ├── practica-02-nombre-descriptivo/
 │   └── ...
@@ -432,7 +430,7 @@ _Assets Week XX | Bootcamp PyTorch_
 **Orden de creación de cada práctica**:
 
 1. **Definir objetivo** (¿qué concepto se practica?)
-2. **Implementar solución completa** (solution/)
+2. **Resolverla por completo** fuera del repositorio, para comprobar que es viable
 3. **Crear versión starter** con estructura guiada
 4. **Escribir README.md** con instrucciones
 
@@ -461,9 +459,7 @@ _Assets Week XX | Bootcamp PyTorch_
 practica-XX/
 ├── README.md          # Este archivo
 ├── data/              # Datos de ejemplo
-├── starter/           # Tu punto de partida
-│   └── ejercicio.ipynb
-└── solution/          # Solución de referencia (NO abrir hasta terminar)
+└── starter/           # Tu punto de partida
     └── ejercicio.ipynb
 ```
 
@@ -702,7 +698,7 @@ print(f"✅ Device configurado: {device}")
 # Has completado la práctica. Ahora puedes:
 # 1. Experimentar con hiperparámetros
 # 2. Probar diferentes arquitecturas
-# 3. Comparar con la solución de referencia
+# 3. Explicar tu solución a otra persona
 # 
 # ---
 # 
@@ -712,7 +708,7 @@ print(f"✅ Device configurado: {device}")
 **Checklist prácticas**:
 - [ ] 3-4 prácticas progresivas
 - [ ] Cada práctica con README completo
-- [ ] Solución implementada y probada
+- [ ] Solución probada fuera del repositorio
 - [ ] Starter con estructura clara
 - [ ] Comentarios guían al estudiante
 - [ ] Sin TODOs, usar código comentado
@@ -732,19 +728,16 @@ print(f"✅ Device configurado: {device}")
 ```
 3-proyecto/
 ├── README.md                      # Instrucciones del proyecto
-├── requirements.txt               # Dependencias específicas
 ├── data/                          # Datos del proyecto
 │   ├── raw/                       # Datos originales
 │   ├── processed/                 # Datos procesados
 │   └── README.md                  # Cómo obtener/procesar datos
-├── starter/                       # Código inicial
-│   ├── proyecto.ipynb             # Notebook principal
-│   ├── models.py                  # Definiciones de modelos
-│   ├── data_loader.py             # Carga de datos
-│   ├── utils.py                   # Utilidades
-│   └── config.py                  # Configuración
-└── solution/                      # Solución de referencia
-    └── proyecto.ipynb
+└── starter/                       # Código inicial
+    ├── proyecto.ipynb             # Notebook principal
+    ├── models.py                  # Definiciones de modelos
+    ├── data_loader.py             # Carga de datos
+    ├── utils.py                   # Utilidades
+    └── config.py                  # Configuración
 ```
 
 **README.md del proyecto** (COMPLETO):
@@ -1172,7 +1165,7 @@ _Proyecto Week XX | Bootcamp PyTorch Zero to Hero_
 - [ ] README ultra-detallado (como el anterior)
 - [ ] Dataset documentado y accesible
 - [ ] Starter code funcional
-- [ ] Solución implementada y probada
+- [ ] Solución probada fuera del repositorio
 - [ ] Criterios de evaluación claros
 - [ ] Recursos de apoyo listados
 

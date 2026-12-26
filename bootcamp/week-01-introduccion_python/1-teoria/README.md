@@ -45,7 +45,7 @@
 - [**Python Fundamentals**](notebooks/01_python_fundamentals.ipynb)
   - Notebook ejecutable con todos los conceptos
   - Ejemplos interactivos
-  - Ejercicios inline con soluciones
+  - 4 ejercicios para resolver en el mismo notebook
 
 ---
 

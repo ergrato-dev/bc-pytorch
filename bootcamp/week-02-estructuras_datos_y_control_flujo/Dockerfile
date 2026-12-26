@@ -1,5 +1,5 @@
 # Dockerfile — Week 02: Estructuras de Datos y Control de Flujo
-# Etapa Fundamentos (Semanas 1-6): sin PyTorch, solo Python/NumPy/pandas
+# Etapa Fundamentos (Semanas 1-4): sin PyTorch, solo Python/NumPy/pandas
 FROM python:3.13.18-slim
 
 LABEL maintainer="Bootcamp PyTorch"

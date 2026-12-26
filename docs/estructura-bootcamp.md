@@ -80,9 +80,6 @@ week-XX-tema_snake_case/
 │   │   ├── starter/              # Código inicial
 │   │   │   ├── notebook.ipynb
 │   │   │   └── .gitkeep
-│   │   ├── solution/             # Solución (gitignored)
-│   │   │   ├── notebook.ipynb
-│   │   │   └── .gitkeep
 │   │   └── .gitkeep
 │   ├── practica-02-nombre/
 │   └── .gitkeep
@@ -96,9 +93,6 @@ week-XX-tema_snake_case/
 │   │   ├── notebook.ipynb
 │   │   ├── utils/                # Módulos de utilidades
 │   │   │   └── .gitkeep
-│   │   └── .gitkeep
-│   ├── solution/                 # Solución de referencia (gitignored)
-│   │   ├── notebook.ipynb
 │   │   └── .gitkeep
 │   ├── output/                   # Outputs generados
 │   │   └── .gitkeep
@@ -127,45 +121,45 @@ week-XX-tema_snake_case/
 
 ## 📅 Distribución de Semanas
 
-### Etapa 1: Fundamentos Python/NumPy (Semanas 1-6) - 42h
+### Etapa 1: Fundamentos Python/NumPy (Semanas 1-4) - 28h
 
 | Semana | Tema Principal | Horas |
 |--------|----------------|-------|
 | week-01 | Introducción a Python 3.13 | 7h |
 | week-02 | Estructuras de Datos y Control de Flujo | 7h |
-| week-03 | Funciones y Programación Modular | 7h |
-| week-04 | NumPy: Arrays y Operaciones | 7h |
-| week-05 | NumPy Avanzado y Broadcasting | 7h |
-| week-06 | Visualización con Matplotlib/Seaborn | 7h |
+| week-03 | Funciones, Módulos y Clases | 7h |
+| week-04 | NumPy, Broadcasting y Visualización | 7h |
 
-### Etapa 2: PyTorch Básico (Semanas 7-12) - 42h
+### Etapa 2: PyTorch Básico (Semanas 5-10) - 42h
 
 | Semana | Tema Principal | Horas |
 |--------|----------------|-------|
-| week-07 | Introducción a PyTorch y Tensores | 7h |
-| week-08 | Autograd y Diferenciación Automática | 7h |
-| week-09 | nn.Module y Construcción de Modelos | 7h |
-| week-10 | Optimizadores y Loss Functions | 7h |
-| week-11 | DataLoaders y Datasets | 7h |
-| week-12 | Training Loops y Evaluación | 7h |
+| week-05 | Introducción a PyTorch y Tensores | 7h |
+| week-06 | Autograd y Diferenciación Automática | 7h |
+| week-07 | nn.Module y Construcción de Modelos | 7h |
+| week-08 | Loss Functions y Optimizadores | 7h |
+| week-09 | Datasets y DataLoaders | 7h |
+| week-10 | Training Loops y Evaluación | 7h |
 
-### Etapa 3: Redes Neuronales (Semanas 13-18) - 42h
-
-| Semana | Tema Principal | Horas |
-|--------|----------------|-------|
-| week-13 | Redes Neuronales Feedforward | 7h |
-| week-14 | Convolutional Neural Networks (CNNs) | 7h |
-| week-15 | CNNs Avanzadas y Arquitecturas Modernas | 7h |
-| week-16 | Recurrent Neural Networks (RNNs) | 7h |
-| week-17 | LSTM y GRU para Secuencias | 7h |
-| week-18 | Regularización y Normalización | 7h |
-
-### Etapa 4: Avanzado y Deploy (Semanas 19-24) - 42h
+### Etapa 3: Redes Neuronales y Visión (Semanas 11-16) - 42h
 
 | Semana | Tema Principal | Horas |
 |--------|----------------|-------|
-| week-19 | Transfer Learning | 7h |
-| week-20 | Fine-tuning de Modelos Pre-entrenados | 7h |
+| week-11 | Redes Neuronales Feedforward | 7h |
+| week-12 | Regularización y Normalización | 7h |
+| week-13 | Convolutional Neural Networks (CNNs) | 7h |
+| week-14 | CNNs Avanzadas y Arquitecturas Modernas | 7h |
+| week-15 | Transfer Learning | 7h |
+| week-16 | Fine-tuning de Modelos de Visión | 7h |
+
+### Etapa 4: Secuencias, Transformers y Producción (Semanas 17-24) - 56h
+
+| Semana | Tema Principal | Horas |
+|--------|----------------|-------|
+| week-17 | Secuencias con RNN, LSTM y GRU | 7h |
+| week-18 | Mecanismo de Atención | 7h |
+| week-19 | Transformers desde Cero | 7h |
+| week-20 | Fine-tuning de Transformers con Hugging Face | 7h |
 | week-21 | Optimización de Hiperparámetros | 7h |
 | week-22 | Interpretabilidad y Visualización | 7h |
 | week-23 | Despliegue con Docker | 7h |
@@ -184,7 +178,7 @@ Los archivos `.gitkeep` se utilizan para:
 
 - Todas las carpetas principales de cada sección (`0-assets/`, `1-teoria/`, etc.)
 - Subcarpetas que pueden estar inicialmente vacías
-- Carpetas `starter/` y `solution/` de ejercicios y proyectos
+- Carpetas `starter/` de ejercicios y proyectos
 - Carpetas de recursos (`papers/`, `videos/`, `webgrafia/`)
 
 ## � Archivos `.dockerignore`
@@ -220,7 +214,7 @@ Los archivos `.dockerignore` optimizan la construcción de imágenes Docker:
 
 ## �📝 Notas Importantes
 
-1. **Las carpetas `solution/` están en `.gitignore`**: Para proteger las soluciones
+1. **El repositorio no contiene soluciones**: las prácticas son guiadas y la solución de cada proyecto la guarda el instructor en un repositorio privado
 2. **Los archivos `.gitkeep` pueden contener comentarios**: Opcionalmente documentar el propósito de la carpeta
 3. **Cada semana tiene su `.dockerignore`**: Optimiza builds de Docker (25 archivos en total)
 4. **Estructura flexible**: Algunas semanas pueden no usar todas las carpetas

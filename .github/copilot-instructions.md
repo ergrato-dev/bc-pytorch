@@ -24,10 +24,10 @@ Este es un **Bootcamp Zero to Hero de PyTorch** estructurado para llevar a estud
 
 |            Etapa             | Semanas | Horas | Temas Principales                           |
 | :--------------------------: | :-----: | :---: | ------------------------------------------- |
-| **Fundamentos Python/NumPy** |   1-6   |  42h  | Python moderno, NumPy, visualización        |
-|      **PyTorch Básico**      |  7-12   |  42h  | Tensores, autograd, modelos básicos         |
-|     **Redes Neuronales**     |  13-18  |  42h  | CNNs, RNNs, arquitecturas modernas          |
-|    **Avanzado y Deploy**     |  19-24  |  42h  | Transfer learning, optimización, producción |
+| **Fundamentos Python/NumPy** |   1-4   |  28h  | Python moderno, NumPy, visualización        |
+|      **PyTorch Básico**      |  5-10   |  42h  | Tensores, autograd, modelos básicos         |
+| **Redes Neuronales y Visión** |  11-16  |  42h  | CNNs, transfer learning, fine-tuning        |
+| **Secuencias, Transformers y Producción** |  17-24  |  56h  | RNNs, atención, Transformers, despliegue |
 
 ### Estructura Semanal Estándar
 
@@ -50,18 +50,14 @@ bootcamp/week-XX-tema_snake_case/
 ├── 2-practicas/              # Ejercicios guiados
 │   ├── practica-01-nombre/
 │   │   ├── README.md
-│   │   ├── starter/
-│   │   │   └── ejercicio.ipynb
-│   │   └── solution/
+│   │   └── starter/
 │   │       └── ejercicio.ipynb
 │   └── practica-02-nombre/
 ├── 3-proyecto/               # Proyecto semanal
 │   ├── README.md
-│   ├── starter/
-│   │   ├── notebook.ipynb
-│   │   └── utils/
-│   └── solution/
-│       └── notebook.ipynb
+│   └── starter/
+│       ├── notebook.ipynb
+│       └── utils/
 ├── 4-recursos/               # Recursos adicionales
 │   ├── papers/               # Papers relevantes
 │   ├── videos/               # Enlaces a videos
@@ -536,13 +532,11 @@ Descripción detallada del proyecto, contexto y aplicación real.
 ├── pyproject.toml # Dependencias (uv), uv.lock generado con `uv lock`
 ├── data/ # Datos (incluir .gitkeep)
 │ └── README.md # Cómo obtener los datos
-├── starter/ # Código inicial
-│ ├── notebook.ipynb # Notebook principal
-│ ├── models.py # Definiciones de modelos
-│ ├── data_loader.py # Carga de datos
-│ └── utils.py # Utilidades
-└── solution/ # Solución completa (gitignored)
-└── notebook.ipynb
+└── starter/ # Código inicial
+├── notebook.ipynb # Notebook principal
+├── models.py # Definiciones de modelos
+├── data_loader.py # Carga de datos
+└── utils.py # Utilidades
 \`\`\`
 
 ## ✅ Requisitos Funcionales
@@ -890,7 +884,7 @@ _Cheat Sheet Week XX | Bootcamp PyTorch_
 ### Para Prácticas
 
 1. **Diseñar** ejercicio con objetivo claro
-2. **Implementar** solución completa primero
+2. **Resolver** el ejercicio completo primero, fuera del repositorio
 3. **Crear** versión starter comentada
 4. **Agregar** tests de verificación
 5. **Escribir** README con instrucciones paso a paso
@@ -900,7 +894,7 @@ _Cheat Sheet Week XX | Bootcamp PyTorch_
 
 1. **Seleccionar** dataset interesante y apropiado
 2. **Definir** requisitos funcionales claros
-3. **Implementar** solución de referencia
+3. **Implementar** la solución de referencia en el repositorio privado del instructor
 4. **Crear** starter con structure y TODOs
 5. **Documentar** exhaustivamente en README
 6. **Probar** en Docker que es completable en 5-6 horas
@@ -941,7 +935,7 @@ week-XX-tema_snake_case/
 
 ### pyproject.toml Base
 
-**Para semanas 1-6 (Fundamentos Python/NumPy)** — ver [docs/stack-versions.md](../docs/stack-versions.md) para versiones vigentes:
+**Para semanas 1-4 (Fundamentos Python/NumPy)** — ver [docs/stack-versions.md](../docs/stack-versions.md) para versiones vigentes:
 
 ```toml
 [project]
@@ -961,7 +955,7 @@ dependencies = [
 ]
 ```
 
-**Para semanas 7-24 (PyTorch)** — `torch`/`torchvision` ya vienen preinstalados en la imagen base, el `pyproject.toml` solo agrega lo adicional:
+**Para semanas 5-24 (PyTorch)** — `torch`/`torchvision` ya vienen preinstalados en la imagen base, el `pyproject.toml` solo agrega lo adicional:
 
 ```toml
 [project]
@@ -989,7 +983,7 @@ dependencies = [
 
 ### Dockerfile Base
 
-**Para semanas 1-6 (Fundamentos Python/NumPy):**
+**Para semanas 1-4 (Fundamentos Python/NumPy):**
 
 ```dockerfile
 FROM python:3.13.18-slim
@@ -1023,7 +1017,7 @@ EXPOSE 8888
 CMD ["uv", "run", "jupyter", "lab", "--ip=0.0.0.0", "--port=8888", "--no-browser", "--allow-root"]
 ```
 
-**Para semanas 7-24 (PyTorch):**
+**Para semanas 5-24 (PyTorch):**
 
 ```dockerfile
 FROM pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime
@@ -1294,27 +1288,27 @@ RUN pip install torch>=2.0  # ❌ no reproducible, no auditable
 
 ## 🎓 Progresión de Dificultad
 
-### Semanas 1-6: Fundamentos
+### Semanas 1-4: Fundamentos
 
 - **Enfoque**: Python, NumPy, pandas, visualización
 - **Proyectos**: Análisis de datos, visualizaciones
 - **Sin PyTorch aún**: Preparar bases sólidas
 
-### Semanas 7-12: PyTorch Básico
+### Semanas 5-10: PyTorch Básico
 
 - **Enfoque**: Tensores, autograd, nn.Module básico
 - **Proyectos**: Regresión, clasificación simple
 - **Datasets**: MNIST, Fashion-MNIST
 
-### Semanas 13-18: Redes Neuronales
+### Semanas 11-16: Redes Neuronales y Visión
 
-- **Enfoque**: CNNs, RNNs, arquitecturas modernas
-- **Proyectos**: Clasificación de imágenes, secuencias
-- **Datasets**: CIFAR-10, datasets de texto
+- **Enfoque**: Regularización, CNNs, transfer learning, fine-tuning de visión
+- **Proyectos**: Clasificación de imágenes
+- **Datasets**: CIFAR-10
 
-### Semanas 19-24: Avanzado
+### Semanas 17-24: Secuencias, Transformers y Producción
 
-- **Enfoque**: Transfer learning, GANs, optimización, deploy
+- **Enfoque**: RNN/LSTM/GRU, atención, Transformers, Hugging Face, optimización, deploy
 - **Proyectos**: Aplicaciones reales completas
 - **Datasets**: Datasets personalizados, Kaggle
 
@@ -1450,7 +1444,7 @@ Incluir en carpetas de recursos semanales:
 
 ## 🚀 Objetivos de Aprendizaje por Etapa
 
-### Etapa 1: Fundamentos (Weeks 1-6)
+### Etapa 1: Fundamentos (Weeks 1-4)
 
 **Al finalizar podrás:**
 
@@ -1460,7 +1454,7 @@ Incluir en carpetas de recursos semanales:
 - Trabajar con pandas para análisis de datos
 - Entender conceptos de álgebra lineal aplicados
 
-### Etapa 2: PyTorch Básico (Weeks 7-12)
+### Etapa 2: PyTorch Básico (Weeks 5-10)
 
 **Al finalizar podrás:**
 
@@ -1470,21 +1464,22 @@ Incluir en carpetas de recursos semanales:
 - Entrenar modelos con loops personalizados
 - Implementar regresión y clasificación básicos
 
-### Etapa 3: Redes Neuronales (Weeks 13-18)
+### Etapa 3: Redes Neuronales y Visión (Weeks 11-16)
 
 **Al finalizar podrás:**
 
 - Diseñar e implementar CNNs
-- Crear RNNs para datos secuenciales
 - Usar arquitecturas pre-entrenadas
 - Implementar regularización y normalización
 - Aplicar técnicas de data augmentation
 
-### Etapa 4: Avanzado (Weeks 19-24)
+### Etapa 4: Secuencias, Transformers y Producción (Weeks 17-24)
 
 **Al finalizar podrás:**
 
-- Aplicar transfer learning efectivamente
+- Crear modelos RNN, LSTM y GRU para secuencias
+- Implementar atención y un Transformer desde cero
+- Ajustar Transformers con Hugging Face
 - Optimizar hiperparámetros sistemáticamente
 - Implementar modelos para producción
 - Visualizar e interpretar modelos

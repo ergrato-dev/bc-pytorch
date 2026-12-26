@@ -237,7 +237,7 @@ No, pero son el estilo idiomático de Python (*pythónico*) y suelen ser más le
 
 ### ¿Puedo adelantarme a la siguiente semana?
 
-Sí, pero **completa el proyecto** primero. Las estructuras de datos de esta semana son la base para NumPy (Week 04-05), que representa datos como arrays multidimensionales.
+Sí, pero **completa el proyecto** primero. Las estructuras de datos de esta semana son la base para NumPy (Week 04), que representa datos como arrays multidimensionales.
 
 ---
 

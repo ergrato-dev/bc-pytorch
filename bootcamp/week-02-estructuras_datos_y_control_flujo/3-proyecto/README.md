@@ -46,6 +46,12 @@ Una aplicación de consola con:
 
 ---
 
+## 🧭 Tu dominio
+
+Los ejemplos de este documento usan una tienda, que no se asigna a nadie. Tu entrega usa el **dominio que te asignó el instructor** en la semana 01: al menos 8 elementos y 3 categorías propios de ese dominio, y un menú que hable de él. Las claves del diccionario (`nombre`, `precio`, `cantidad`, `categoria`) no cambian. Ejemplo para una biblioteca: libros, costo de reposición, ejemplares y género.
+
+---
+
 ## ✅ Requisitos
 
 ### Obligatorios (70 puntos)
@@ -71,6 +77,7 @@ def agregar_producto(inventario, nombre, precio, cantidad, categoria):
 - [ ] Cada producto se representa como diccionario con las 4 claves
 - [ ] Se agrega correctamente a la lista `inventario`
 - [ ] Valida que precio y cantidad sean números no negativos
+- [ ] Los datos son de tu dominio: 8 elementos y 3 categorías como mínimo
 
 #### R2: Consulta y Búsqueda (15 pts)
 

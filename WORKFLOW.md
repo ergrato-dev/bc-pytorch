@@ -33,8 +33,7 @@
 │  6️⃣  3-proyecto/                (3-4h)         │
 │      ├─ README.md (ultra-detallado)             │
 │      ├─ data/                                   │
-│      ├─ starter/                                │
-│      └─ solution/                               │
+│      └─ starter/                                │
 ├─────────────────────────────────────────────────┤
 │  7️⃣  4-recursos/ completos      (1h)           │
 │      ├─ README.md                               │
@@ -84,7 +83,7 @@ cp templates/rubrica-template.md week-XX/rubrica-evaluacion.md
 
 # Crear estructura de proyecto
 cd week-XX/3-proyecto/
-mkdir -p data/{raw,processed} starter solution checkpoints results
+mkdir -p data/{raw,processed} starter checkpoints results
 ```
 
 ---

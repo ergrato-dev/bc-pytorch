@@ -161,8 +161,8 @@ Nota Final = (Conocimiento × 0.30) + (Desempeño × 0.40) + (Producto × 0.30)
 Después de completar Week-02:
 
 1. **Repasa** cuándo usar cada estructura de datos
-2. **Prepárate** para Week-03: Funciones y Programación Modular
-3. Estas estructuras son la base conceptual de los **tensores de PyTorch** (Week 07+)
+2. **Prepárate** para Week-03: Funciones, Módulos y Clases
+3. Estas estructuras son la base conceptual de los **tensores de PyTorch** (Week 05+)
 
 ---
 

@@ -8,10 +8,10 @@
 
 | Etapa | Imagen Recomendada | Tamaño | Uso RAM | GPU |
 |:------|:-------------------|:------:|:-------:|:---:|
-| **Weeks 1-6** | `python:3.13.18-slim` | ~130MB | ~200MB | ❌ |
-| **Weeks 7-12** | `pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime` | ~5GB | ~500MB | ✅ |
-| **Weeks 13-18** | `pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime` | ~5GB | ~1GB | ✅ |
-| **Weeks 19-24** | `pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime` | ~5GB | ~1-2GB | ✅ |
+| **Weeks 1-4** | `python:3.13.18-slim` | ~130MB | ~200MB | ❌ |
+| **Weeks 5-10** | `pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime` | ~5GB | ~500MB | ✅ |
+| **Weeks 11-16** | `pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime` | ~5GB | ~1GB | ✅ |
+| **Weeks 17-24** | `pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime` | ~5GB | ~1-2GB | ✅ |
 
 > Ver [stack-versions.md](stack-versions.md) para el detalle de versiones y [dependency-security-policy.md](dependency-security-policy.md) para la auditoría CVE de estas versiones.
 
@@ -32,7 +32,7 @@
 
 ## 📦 Imágenes Recomendadas por Etapa
 
-### 🐍 Etapa 1: Fundamentos Python/NumPy (Weeks 1-6)
+### 🐍 Etapa 1: Fundamentos Python/NumPy (Weeks 1-4)
 
 #### Opción 1: **Python Slim** (⭐ RECOMENDADA)
 
@@ -66,7 +66,7 @@ FROM python:3.13-bookworm
 
 ---
 
-### 🔥 Etapa 2-4: PyTorch (Weeks 7-24)
+### 🔥 Etapa 2-4: PyTorch (Weeks 5-24)
 
 #### Opción 1: **PyTorch Runtime** (⭐ RECOMENDADA)
 
@@ -135,7 +135,7 @@ La Opción 2 ya construye desde `python:3.13.18-slim-bookworm` — no hace falta
 
 ## 🏗️ Dockerfiles Optimizados
 
-### Week 1-6: Python Fundamentos
+### Week 1-4: Python Fundamentos
 
 ```dockerfile
 # ============================================
@@ -144,7 +144,7 @@ La Opción 2 ya construye desde `python:3.13.18-slim-bookworm` — no hace falta
 FROM python:3.13.18-slim-bookworm AS base
 
 LABEL maintainer="Bootcamp PyTorch"
-LABEL description="Entorno optimizado Weeks 1-6"
+LABEL description="Entorno optimizado Weeks 1-4"
 
 # Variables de entorno
 ENV PYTHONUNBUFFERED=1 \
@@ -206,7 +206,7 @@ CMD ["jupyter", "lab", \
 
 ---
 
-### Week 7-24: PyTorch Optimizado
+### Week 5-24: PyTorch Optimizado
 
 ```dockerfile
 # ============================================
@@ -215,7 +215,7 @@ CMD ["jupyter", "lab", \
 FROM pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime
 
 LABEL maintainer="Bootcamp PyTorch"
-LABEL description="Entorno optimizado Weeks 7-24"
+LABEL description="Entorno optimizado Weeks 5-24"
 
 # Variables de entorno
 ENV PYTHONUNBUFFERED=1 \
@@ -269,7 +269,7 @@ CMD ["uv", "run", "jupyter", "lab", \
 
 Ver [stack-versions.md](stack-versions.md) para el template completo. Resumen por etapa (versiones exactas — ver [dependency-security-policy.md](dependency-security-policy.md) para por qué `==` y no `>=`):
 
-### Weeks 1-6: Python Fundamentos
+### Weeks 1-4: Python Fundamentos
 
 ```toml
 dependencies = [
@@ -286,7 +286,7 @@ dependencies = [
 # Total instalado: ~150-200MB
 ```
 
-### Weeks 7-24: PyTorch
+### Weeks 5-24: PyTorch
 
 ```toml
 dependencies = [
@@ -304,7 +304,7 @@ dependencies = [
     # Visión (solo si es necesario)
     # "opencv-python-headless==...",  # +100MB
 
-    # NLP (solo weeks 19-24)
+    # NLP (solo weeks 17-24)
     # "transformers==...",            # +500MB
 ]
 # Total adicional: ~200-300MB (sin opcionales)
@@ -451,7 +451,7 @@ python:3.13                          1.05GB
 + Matplotlib, Seaborn               +150MB
 + Build tools (gcc, etc)            +500MB
 =====================================
-TOTAL Week 1-6:                      ~2GB ❌
+TOTAL Week 1-4:                      ~2GB ❌
 ```
 
 ### Con Optimización (Multi-stage)
@@ -462,7 +462,7 @@ python:3.13.18-slim                     130MB
 + Matplotlib, Seaborn               +100MB
 + Runtime deps only                  +30MB
 =====================================
-TOTAL Week 1-6:                      ~500MB ✅
+TOTAL Week 1-4:                      ~500MB ✅
 AHORRO:                              ~75%
 ```
 
@@ -481,11 +481,11 @@ python:slim + torch CPU             ~2GB ✅✅ (sin GPU)
 ### Para Desarrollo Local (Laptop)
 
 ```dockerfile
-# Weeks 1-6: Python slim multi-stage
+# Weeks 1-4: Python slim multi-stage
 FROM python:3.13.18-slim-bookworm
 # ↳ Tamaño: ~500MB
 
-# Weeks 7-24: PyTorch CPU-only (índice CPU declarado en pyproject.toml, ver Opción 2 arriba)
+# Weeks 5-24: PyTorch CPU-only (índice CPU declarado en pyproject.toml, ver Opción 2 arriba)
 FROM python:3.13.18-slim-bookworm
 COPY --from=ghcr.io/astral-sh/uv:0.14.0 /uv /usr/local/bin/uv
 COPY pyproject.toml uv.lock ./
@@ -504,7 +504,7 @@ RUN uv sync --locked --no-dev
 ### Para Servidor con GPU
 
 ```dockerfile
-# Weeks 7-24: PyTorch Runtime GPU
+# Weeks 5-24: PyTorch Runtime GPU
 FROM pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime
 # ↳ Tamaño: ~5GB
 ```
@@ -617,9 +617,9 @@ docker build \
 
 | Escenario | Imagen Base | Tamaño | RAM |
 |:----------|:------------|:------:|:---:|
-| **Dev local (Weeks 1-6)** | `python:3.13.18-slim` | ~500MB | ~200MB |
-| **Dev local (Weeks 7-24, CPU)** | `python:3.13.18-slim` + torch CPU | ~2GB | ~500MB |
-| **Servidor GPU (Weeks 7-24)** | `pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime` | ~5GB | ~1GB |
+| **Dev local (Weeks 1-4)** | `python:3.13.18-slim` | ~500MB | ~200MB |
+| **Dev local (Weeks 5-24, CPU)** | `python:3.13.18-slim` + torch CPU | ~2GB | ~500MB |
+| **Servidor GPU (Weeks 5-24)** | `pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime` | ~5GB | ~1GB |
 | **Producción (inference)** | Multi-stage slim | ~800MB | ~300MB |
 
 ---
