@@ -18,7 +18,7 @@ Antes de buscar ayuda, por favor:
 
 Para preguntas generales, discusiones y ayuda con conceptos:
 
-👉 [GitHub Discussions](https://github.com/epti-dev/bc-pytorch/discussions)
+👉 [GitHub Discussions](https://github.com/ergrato-dev/bc-pytorch/discussions)
 
 **Categorías:**
 - **Q&A**: Preguntas y respuestas sobre PyTorch, conceptos de ML/DL
@@ -35,7 +35,7 @@ Para preguntas generales, discusiones y ayuda con conceptos:
 
 Para reportar bugs o solicitar características específicas:
 
-👉 [GitHub Issues](https://github.com/epti-dev/bc-pytorch/issues)
+👉 [GitHub Issues](https://github.com/ergrato-dev/bc-pytorch/issues)
 
 **Usa Issues para:**
 - 🐛 Reportar errores en código o notebooks
@@ -48,18 +48,9 @@ Para reportar bugs o solicitar características específicas:
 - ❌ Ayuda con ejercicios (usa Discussions)
 - ❌ Dudas sobre conceptos (usa Discussions)
 
-### Email
+### Vulnerabilidades de seguridad
 
-Para consultas privadas o asuntos sensibles:
-
-📧 [bootcamp-pytorch@epti.dev](mailto:bootcamp-pytorch@epti.dev)
-
-**Usa Email para:**
-- Reportar vulnerabilidades de seguridad (o usa Security Advisory)
-- Asuntos privados o sensibles
-- Colaboraciones institucionales
-
-**Tiempo de respuesta:** 2-3 días hábiles
+Usa el [reporte privado de GitHub](https://github.com/ergrato-dev/bc-pytorch/security/advisories/new). Detalles en [SECURITY.md](SECURITY.md).
 
 ## 🆘 Tipos de Ayuda
 
@@ -69,15 +60,15 @@ Para consultas privadas o asuntos sensibles:
 ```bash
 # Verificar versión de Docker
 docker --version
-docker-compose --version
+docker compose version
 
 # Ver logs del contenedor
-docker-compose logs
+docker compose logs
 
 # Reconstruir imagen limpia
-docker-compose down -v
-docker-compose build --no-cache
-docker-compose up
+docker compose down -v
+docker compose build --no-cache
+docker compose up
 ```
 
 **Incluye en tu pregunta:**
@@ -191,17 +182,16 @@ Para ayuda con proyectos semanales:
 
 ¿Quieres ayudar a otros?
 
-- 👀 Revisa [GitHub Discussions](https://github.com/epti-dev/bc-pytorch/discussions) y responde preguntas
+- 👀 Revisa [GitHub Discussions](https://github.com/ergrato-dev/bc-pytorch/discussions) y responde preguntas
 - 🐛 Ayuda a reproducir bugs reportados en Issues
 - 📚 Mejora la documentación cuando encuentres algo confuso
 - ✨ Comparte tus soluciones creativas en Show and Tell
 
 ## 📞 Información de Contacto
 
-- **Discussions**: https://github.com/epti-dev/bc-pytorch/discussions
-- **Issues**: https://github.com/epti-dev/bc-pytorch/issues
-- **Email**: bootcamp-pytorch@epti.dev
-- **Security**: security@epti.dev
+- **Discussions**: https://github.com/ergrato-dev/bc-pytorch/discussions
+- **Issues**: https://github.com/ergrato-dev/bc-pytorch/issues
+- **Seguridad**: https://github.com/ergrato-dev/bc-pytorch/security/advisories/new
 
 ---
 

@@ -3,13 +3,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/epti-dev/bc-pytorch/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License MIT"></a>
+  <a href="https://github.com/ergrato-dev/bc-pytorch/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License MIT"></a>
   <a href="#"><img src="https://img.shields.io/badge/semanas-24-yellow.svg" alt="24 Semanas"></a>
   <a href="#"><img src="https://img.shields.io/badge/horas-168-orange.svg" alt="168 Horas"></a>
-  <a href="#"><img src="https://img.shields.io/badge/PyTorch-2.0+-EE4C2C?logo=pytorch" alt="PyTorch 2.0+"></a>
-  <a href="#"><img src="https://img.shields.io/badge/Python-3.11+-3776AB?logo=python" alt="Python 3.11+"></a>
+  <a href="#"><img src="https://img.shields.io/badge/PyTorch-2.15-EE4C2C?logo=pytorch" alt="PyTorch 2.15"></a>
+  <a href="#"><img src="https://img.shields.io/badge/Python-3.13-3776AB?logo=python" alt="Python 3.13"></a>
   <a href="#"><img src="https://img.shields.io/badge/Docker-Enabled-2496ED?logo=docker" alt="Docker"></a>
-  <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square" alt="PRs Welcome"></a>
+  <a href="https://github.com/ergrato-dev/bc-pytorch/issues"><img src="https://img.shields.io/badge/Issues-Welcome-brightgreen?style=flat-square" alt="Issues Welcome"></a>
 </p>
 
 <p align="center">
@@ -17,6 +17,8 @@
 </p>
 
 ---
+
+> 🚧 **En construcción: 2 de 24 semanas publicadas.** Hoy solo están disponibles las semanas 01 y 02 (fundamentos de Python). Ver el [estado por semana](bootcamp/README.md).
 
 ## 📋 Descripción
 
@@ -26,7 +28,7 @@ Bootcamp intensivo de **24 semanas (6 meses)** diseñado para llevar a estudiant
 
 Al finalizar el bootcamp, los estudiantes serán capaces de:
 
-- ✅ Dominar Python moderno (3.11+) y librerías científicas (NumPy, pandas, matplotlib)
+- ✅ Dominar Python moderno (3.13) y librerías científicas (NumPy, pandas, matplotlib)
 - ✅ Implementar redes neuronales desde cero con PyTorch
 - ✅ Diseñar y entrenar CNNs para visión computacional
 - ✅ Crear modelos RNN/LSTM para procesamiento de secuencias
@@ -45,7 +47,7 @@ Todo el bootcamp se ejecuta en contenedores Docker, garantizando que cada estudi
 
 > **El framework preferido en investigación y producción** - Dinámico, pythónico y con un ecosistema robusto.
 
-PyTorch 2.0+ ofrece la flexibilidad de desarrollo que necesitas y el rendimiento que demandan las aplicaciones reales. Su sintaxis intuitiva y debugging sencillo lo hacen ideal para aprender deep learning.
+PyTorch 2 ofrece la flexibilidad de desarrollo que necesitas y el rendimiento que demandan las aplicaciones reales. Su sintaxis intuitiva y debugging sencillo lo hacen ideal para aprender deep learning.
 
 ---
 
@@ -72,7 +74,8 @@ bootcamp/week-XX/
 ├── rubrica-evaluacion.md     # Criterios de evaluación
 ├── Dockerfile                # Imagen Docker personalizada
 ├── docker-compose.yml        # Configuración de servicios
-├── requirements.txt          # Dependencias Python
+├── pyproject.toml            # Dependencias Python (uv)
+├── uv.lock                   # Versiones exactas bloqueadas
 ├── 0-assets/                 # Imágenes y diagramas
 ├── 1-teoria/                 # Material teórico
 │   ├── *.md                  # Explicaciones conceptuales
@@ -80,18 +83,15 @@ bootcamp/week-XX/
 ├── 2-practicas/              # Ejercicios guiados
 │   ├── practica-01-nombre/
 │   │   ├── README.md
-│   │   ├── starter/          # Código inicial
-│   │   └── solution/         # Solución de referencia
+│   │   └── starter/          # Código inicial
 │   └── practica-02-nombre/
 ├── 3-proyecto/               # 🎯 ÚNICO ENTREGABLE
 │   ├── README.md
-│   ├── starter/
-│   │   └── notebook.ipynb
-│   └── solution/
+│   └── starter/
 │       └── notebook.ipynb
 ├── 4-recursos/               # Material complementario
-│   ├── papers/               # Papers relevantes
-│   ├── videos/               # Enlaces a videos
+│   ├── ebooks-free/          # Libros gratuitos
+│   ├── videografia/          # Enlaces a videos
 │   └── webgrafia/            # Artículos y tutoriales
 └── 5-glosario/               # Términos y referencia
     ├── README.md             # Glosario de conceptos
@@ -112,17 +112,17 @@ bootcamp/week-XX/
 
 | Tecnología | Versión | Uso |
 |------------|---------|-----|
-| Python | 3.11+ | Lenguaje principal |
-| PyTorch | 2.0+ | Framework de deep learning |
-| NumPy | 1.24+ | Computación científica |
-| pandas | 2.0+ | Análisis de datos |
-| matplotlib | 3.7+ | Visualización |
-| Jupyter Lab | 4.0+ | Desarrollo interactivo |
-| Docker | 24+ | Containerización |
-| CUDA | 11.7+ | Aceleración GPU (opcional) |
+| Python | 3.13 | Lenguaje principal |
+| PyTorch | 2.15.0 | Framework de deep learning |
+| NumPy | 2.5.5 | Computación científica |
+| pandas | 3.1.2 | Análisis de datos |
+| matplotlib | 3.11.2 | Visualización |
+| Jupyter Lab | 4.7.0 | Desarrollo interactivo |
+| Docker | 27+ | Containerización |
+| CUDA | 13.2 | Aceleración GPU (opcional) |
 | Git | 2.30+ | Control de versiones |
 
-**Imagen base Docker**: `pytorch/pytorch:2.0.0-cuda11.7-cudnn8-runtime`
+**Imagen base Docker**: `python:3.13.18-slim` (semanas 1-6) y `pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime` (semanas 7-24)
 
 ---
 
@@ -130,7 +130,7 @@ bootcamp/week-XX/
 
 ### Prerrequisitos
 
-- **Docker** 24+ con Docker Compose
+- **Docker** 27+ con Docker Compose
 - **Git** para control de versiones
 - **NVIDIA Docker** (opcional, para GPU)
 - **VS Code** (recomendado) con extensiones incluidas
@@ -139,7 +139,7 @@ bootcamp/week-XX/
 ### 1. Clonar el Repositorio
 
 ```bash
-git clone https://github.com/epti-dev/bc-pytorch.git
+git clone https://github.com/ergrato-dev/bc-pytorch.git
 cd bc-pytorch
 ```
 
@@ -156,13 +156,13 @@ code .
 ### 3. Iniciar Week-01 con Docker
 
 ```bash
-cd bootcamp/week-01
+cd bootcamp/week-01-introduccion_python
 
 # Construir la imagen Docker
-docker-compose build
+docker compose build
 
 # Iniciar Jupyter Lab
-docker-compose up
+docker compose up
 ```
 
 ### 4. Acceder a Jupyter Lab
@@ -210,22 +210,22 @@ Cada semana incluye tres tipos de evidencias:
 ```bash
 # Construir imagen de una semana
 cd bootcamp/week-XX
-docker-compose build
+docker compose build
 
 # Iniciar servicios
-docker-compose up
+docker compose up
 
 # Iniciar en background
-docker-compose up -d
+docker compose up -d
 
 # Ver logs
-docker-compose logs -f
+docker compose logs -f
 
 # Acceder al contenedor
-docker-compose exec jupyter bash
+docker compose exec jupyter bash
 
 # Detener servicios
-docker-compose down
+docker compose down
 ```
 
 ### Usar GPU (NVIDIA)
@@ -254,35 +254,17 @@ print(f"GPU: {torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'N
 
 ## 🤝 Contribuir
 
-¡Las contribuciones son bienvenidas! Este es un proyecto educativo de código abierto.
+Este repositorio **no acepta pull requests externos**: se cierran automáticamente. Las correcciones y sugerencias se reciben como issue.
 
-### Cómo Contribuir
-
-1. Lee la [Guía de Contribución](CONTRIBUTING.md)
-2. Revisa el [Código de Conducta](CODE_OF_CONDUCT.md)
-3. Fork del repositorio
-4. Crea tu rama (`git checkout -b feature/nueva-practica`)
-5. Commit con [Conventional Commits](https://www.conventionalcommits.org/) (`git commit -m 'feat: add CNN visualization exercise'`)
-6. Push a la rama (`git push origin feature/nueva-practica`)
-7. Abre un Pull Request
-
-### 📋 Áreas de Contribución
-
-- ✨ Ejercicios adicionales con nuevos datasets
-- 📚 Mejoras en documentación y tutoriales
-- 🐛 Corrección de errores en código o notebooks
-- 🎨 Recursos visuales (diagramas de arquitecturas)
-- 🌐 Traducciones a otros idiomas
-- 📹 Videos tutoriales explicativos
-- 🐳 Optimizaciones en configuraciones Docker
+1. Revisa el [Código de Conducta](CODE_OF_CONDUCT.md)
+2. Abre un [issue](https://github.com/ergrato-dev/bc-pytorch/issues) con la semana, el archivo y el error o la propuesta
 
 ---
 
 ## 📞 Soporte
 
-- 💬 Discussions: [GitHub Discussions](https://github.com/epti-dev/bc-pytorch/discussions)
-- 🐛 Issues: [GitHub Issues](https://github.com/epti-dev/bc-pytorch/issues)
-- 📧 Email: [bootcamp-pytorch@epti.dev](mailto:bootcamp-pytorch@epti.dev)
+- 💬 Discussions: [GitHub Discussions](https://github.com/ergrato-dev/bc-pytorch/discussions)
+- 🐛 Issues: [GitHub Issues](https://github.com/ergrato-dev/bc-pytorch/issues)
 
 ---
 
@@ -347,9 +329,9 @@ Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE](LICENSE) par
 </p>
 
 <p align="center">
-  <a href="bootcamp/week-01">Comenzar Semana 1</a> •
+  <a href="bootcamp/week-01-introduccion_python/README.md">Comenzar Semana 1</a> •
   <a href="docs">Ver Documentación</a> •
-  <a href="../../issues">Reportar Issue</a> •
+  <a href="https://github.com/ergrato-dev/bc-pytorch/issues">Reportar Issue</a> •
   <a href="CONTRIBUTING.md">Contribuir</a>
 </p>
 

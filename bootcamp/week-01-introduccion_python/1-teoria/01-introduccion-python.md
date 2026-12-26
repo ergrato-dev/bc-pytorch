@@ -245,7 +245,7 @@ docker compose up
 
 ```dockerfile
 # Python 3.13 oficial
-FROM python:3.13-slim
+FROM python:3.13.18-slim
 
 # Herramientas esenciales
 - Jupyter Lab

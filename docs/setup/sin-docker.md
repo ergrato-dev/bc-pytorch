@@ -122,7 +122,7 @@ uv audit                        # auditar CVEs contra OSV
 | 1–6 | No | Solo Python/NumPy/pandas, sin GPU |
 | 7–24 | **Recomendado** | PyTorch con GPU necesita CUDA + NVIDIA Container Toolkit, mucho más simple vía Docker que instalando drivers/CUDA toolkit localmente |
 
-Para semanas 7+, si no usas Docker, PyTorch funcionará en **CPU** (más lento) instalando la variante CPU-only: `uv add torch==2.13.0 --index https://download.pytorch.org/whl/cpu`.
+Para semanas 7+, si no usas Docker, PyTorch funcionará en **CPU** (más lento) instalando la variante CPU-only: `uv add torch==2.15.0 --index https://download.pytorch.org/whl/cpu`.
 
 ---
 

@@ -19,7 +19,7 @@ assignees: ''
 ## 🔄 Pasos para Reproducir
 
 1. Navegar a `bootcamp/week-XX`
-2. Ejecutar `docker-compose up`
+2. Ejecutar `docker compose up`
 3. Abrir notebook '...'
 4. Ejecutar celda '...'
 5. Ver error

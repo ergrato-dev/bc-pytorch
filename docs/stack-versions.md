@@ -2,7 +2,7 @@
 
 Este documento define las versiones oficiales de todas las tecnologías usadas en el bootcamp.
 
-> ⚠️ **IMPORTANTE**: Siempre usar las versiones especificadas para evitar incompatibilidades. Verificadas contra PyPI/Docker Hub el 12/07/2026 — ver [dependency-security-policy.md](dependency-security-policy.md) para el procedimiento de re-verificación.
+> ⚠️ **IMPORTANTE**: Siempre usar las versiones especificadas para evitar incompatibilidades. Verificadas contra PyPI/Docker Hub el 26/12/2026 — ver [dependency-security-policy.md](dependency-security-policy.md) para el procedimiento de re-verificación.
 
 ## 🐍 Lenguaje y Runtime
 
@@ -17,27 +17,27 @@ Este documento define las versiones oficiales de todas las tecnologías usadas e
 
 | Paquete | Versión | Propósito |
 |---------|---------|-----------|
-| `numpy` | **2.5.1** | Cómputo numérico |
-| `pandas` | **3.0.3** | Análisis de datos |
-| `matplotlib` | **3.11.0** | Visualización |
+| `numpy` | **2.5.5** | Cómputo numérico |
+| `pandas` | **3.1.2** | Análisis de datos |
+| `matplotlib` | **3.11.2** | Visualización |
 | `seaborn` | **0.13.2** | Visualización estadística |
-| `jupyterlab` | **4.6.1** | Entorno de notebooks |
-| `ipywidgets` | **8.1.8** | Widgets interactivos |
-| `scikit-learn` | **1.9.0** | ML clásico |
-| `pillow` | **12.3.0** | Procesamiento de imágenes |
-| `tqdm` | **4.68.4** | Barras de progreso |
+| `jupyterlab` | **4.7.0** | Entorno de notebooks |
+| `ipywidgets` | **8.1.9** | Widgets interactivos |
+| `scikit-learn` | **1.10.0** | ML clásico |
+| `pillow` | **13.0.0** | Procesamiento de imágenes |
+| `tqdm` | **4.70.2** | Barras de progreso |
 
-Imagen base: `python:3.13-slim`
+Imagen base: `python:3.13.18-slim`
 
 ## 🔥 Etapa 2-4: PyTorch (Semanas 7-24)
 
 | Paquete | Versión | Propósito |
 |---------|---------|-----------|
-| `torch` | **2.13.0** | Framework de deep learning |
-| `torchvision` | **0.28.0** | Utilidades de visión por computador |
-| `tensorboard` | **2.21.0** | Visualización de entrenamiento |
+| `torch` | **2.15.0** | Framework de deep learning |
+| `torchvision` | **0.29.2** | Utilidades de visión por computador |
+| `tensorboard` | **2.22.0** | Visualización de entrenamiento |
 
-Imagen base: `pytorch/pytorch:2.13.0-cuda13.0-cudnn9-runtime` (incluye torch/torchvision preinstalados con soporte CUDA)
+Imagen base: `pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime` (incluye torch/torchvision preinstalados con soporte CUDA)
 
 > Re-verificar estas versiones al construir el `pyproject.toml`/Dockerfile real de cada semana 7+: `curl -s https://pypi.org/pypi/torch/json | jq -r .info.version` y `docker search` / Docker Hub para el tag de imagen vigente.
 
@@ -50,26 +50,29 @@ version = "0.1.0"
 description = "Bootcamp PyTorch - Week XX"
 requires-python = "==3.13.*"
 dependencies = [
-    "numpy==2.5.1",
-    "pandas==3.0.3",
-    "matplotlib==3.11.0",
+    "numpy==2.5.5",
+    "pandas==3.1.2",
+    "matplotlib==3.11.2",
     "seaborn==0.13.2",
-    "jupyterlab==4.6.1",
-    "ipywidgets==8.1.8",
-    "scikit-learn==1.9.0",
-    "pillow==12.3.0",
-    "tqdm==4.68.4",
+    "jupyterlab==4.7.0",
+    "ipywidgets==8.1.9",
+    "scikit-learn==1.10.0",
+    "pillow==13.0.0",
+    "tqdm==4.70.2",
 ]
 
 [tool.ruff]
 target-version = "py313"
 line-length = 100
+
+[tool.uv]
+exclude-newer = "7 days"
 ```
 
 ## 🐳 Dockerfile Base (Fundamentos, semanas 1-6)
 
 ```dockerfile
-FROM python:3.13-slim
+FROM python:3.13.18-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
@@ -79,11 +82,11 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     git curl build-essential \
     && rm -rf /var/lib/apt/lists/*
 
-RUN pip install --no-cache-dir uv
+COPY --from=ghcr.io/astral-sh/uv:0.14.0 /uv /usr/local/bin/uv
 
 WORKDIR /bootcamp
 COPY pyproject.toml uv.lock ./
-RUN uv sync --frozen --no-dev
+RUN uv sync --locked --no-dev
 
 COPY . .
 EXPOSE 8888
@@ -93,7 +96,7 @@ CMD ["uv", "run", "jupyter", "lab", "--ip=0.0.0.0", "--port=8888", "--no-browser
 ## 🐳 Dockerfile Base (PyTorch, semanas 7-24)
 
 ```dockerfile
-FROM pytorch/pytorch:2.13.0-cuda13.0-cudnn9-runtime
+FROM pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
@@ -104,11 +107,11 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     git curl build-essential graphviz \
     && rm -rf /var/lib/apt/lists/*
 
-RUN pip install --no-cache-dir uv
+COPY --from=ghcr.io/astral-sh/uv:0.14.0 /uv /usr/local/bin/uv
 
 WORKDIR /bootcamp
 COPY pyproject.toml uv.lock ./
-RUN uv sync --frozen --no-dev
+RUN uv sync --locked --no-dev
 
 COPY . .
 RUN mkdir -p /bootcamp/data /bootcamp/checkpoints /bootcamp/.cache
@@ -120,7 +123,7 @@ CMD ["uv", "run", "jupyter", "lab", "--ip=0.0.0.0", "--port=8888", "--no-browser
 
 - **Cada 3 meses**: revisión de parches de seguridad (`uv audit`, ver [dependency-security-policy.md](dependency-security-policy.md))
 - **Por release mayor**: evaluación de breaking changes antes de actualizar
-- **Fecha de esta revisión**: 12/07/2026
+- **Fecha de esta revisión**: 26/12/2026
 
 ## ✅ Verificación de Versiones
 

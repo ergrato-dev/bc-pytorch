@@ -131,7 +131,7 @@ week-XX-tema_snake_case/
 
 | Semana | Tema Principal | Horas |
 |--------|----------------|-------|
-| week-01 | Introducción a Python 3.11+ | 7h |
+| week-01 | Introducción a Python 3.13 | 7h |
 | week-02 | Estructuras de Datos y Control de Flujo | 7h |
 | week-03 | Funciones y Programación Modular | 7h |
 | week-04 | NumPy: Arrays y Operaciones | 7h |

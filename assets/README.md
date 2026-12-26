@@ -23,7 +23,7 @@ Este directorio contiene los recursos visuales y multimedia del bootcamp.
 - ✅ Tema dark sin degradados
 - ✅ Fuentes sin serifas
 - ✅ Iconografía inspirada en PyTorch (llama)
-- ✅ Pills tecnológicos (Python 3.11+, PyTorch 2.0+, Docker, 168 hrs)
+- ✅ Pills tecnológicos (Python 3.13, PyTorch 2.15, Docker, 168 hrs)
 - ✅ Acentos decorativos en esquinas
 - ✅ Diseño minimalista y profesional
 

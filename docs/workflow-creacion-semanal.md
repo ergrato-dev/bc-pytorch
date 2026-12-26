@@ -912,7 +912,7 @@ python download_data.py
 2. **Configurar entorno**
    ```bash
    cd week-XX/3-proyecto/
-   pip install -r requirements.txt
+   uv sync --locked
    ```
 
 3. **Explorar starter code**
@@ -1315,7 +1315,7 @@ Ver [datasets/README.md](datasets/README.md).
 
 - **TensorBoard**: Monitor de entrenamiento
   ```bash
-  pip install tensorboard
+  uv add tensorboard==2.22.0
   tensorboard --logdir=runs
   ```
 

@@ -62,8 +62,8 @@ Addresses #(issue)
 ```bash
 # Comandos ejecutados para probar
 cd bootcamp/week-XX
-docker-compose build
-docker-compose up
+docker compose build
+docker compose up
 # ... probado notebook X, Y, Z
 ```
 

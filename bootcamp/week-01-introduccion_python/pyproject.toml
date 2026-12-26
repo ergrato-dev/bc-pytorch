@@ -20,16 +20,20 @@ description = "Bootcamp PyTorch — Week 01: Introducción a Python"
 requires-python = "==3.13.*"
 
 dependencies = [
-    "numpy==2.5.1",
-    "pandas==3.0.3",
-    "matplotlib==3.11.0",
+    "numpy==2.5.5",
+    "pandas==3.1.2",
+    "matplotlib==3.11.2",
     "seaborn==0.13.2",
-    "jupyterlab==4.6.1",
-    "ipywidgets==8.1.8",
-    "scikit-learn==1.9.0",
-    "pillow==12.3.0",
-    "tqdm==4.68.4",
+    "jupyterlab==4.7.0",
+    "ipywidgets==8.1.9",
+    "scikit-learn==1.10.0",
+    "pillow==13.0.0",
+    "tqdm==4.70.2",
 ]
+
+# Ninguna versión con menos de 7 días (riesgo de cadena de suministro)
+[tool.uv]
+exclude-newer = "7 days"
 
 [tool.ruff]
 target-version = "py313"

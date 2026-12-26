@@ -18,7 +18,7 @@ Este documento proporciona las directrices para contribuir al proyecto.
 
 ## Código de Conducta
 
-Este proyecto se adhiere al [Código de Conducta](CODE_OF_CONDUCT.md). Al participar, se espera que mantengas este código. Por favor, reporta comportamientos inaceptables a [bootcamp-pytorch@epti.dev](mailto:bootcamp-pytorch@epti.dev).
+Este proyecto se adhiere al [Código de Conducta](CODE_OF_CONDUCT.md). Al participar, se espera que mantengas este código. Por favor, reporta comportamientos inaceptables como indica ese documento.
 
 ---
 
@@ -106,7 +106,7 @@ git clone https://github.com/TU-USUARIO/bc-pytorch.git
 cd bc-pytorch
 
 # Agrega el repositorio original como upstream
-git remote add upstream https://github.com/epti-dev/bc-pytorch.git
+git remote add upstream https://github.com/ergrato-dev/bc-pytorch.git
 ```
 
 ### 2. Instalar Docker
@@ -116,7 +116,7 @@ Asegúrate de tener Docker y Docker Compose instalados:
 ```bash
 # Verificar instalación
 docker --version
-docker-compose --version
+docker compose version
 
 # Para GPU (opcional)
 docker run --rm --gpus all nvidia/cuda:11.7.0-base-ubuntu20.04 nvidia-smi
@@ -162,7 +162,7 @@ git checkout -b docs/improve-readme-week-08
 cd bootcamp/week-XX
 
 # Iniciar Docker
-docker-compose up
+docker compose up
 
 # Editar notebooks en Jupyter Lab (localhost:8888)
 # Token: bootcamp
@@ -347,7 +347,7 @@ criterion = nn.CrossEntropyLoss()
 
 ```dockerfile
 # ✅ Buenas prácticas
-FROM pytorch/pytorch:2.13.0-cuda13.0-cudnn9-runtime
+FROM pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime
 
 # Metadata
 LABEL maintainer="Bootcamp PyTorch"
@@ -360,9 +360,9 @@ RUN apt-get update && apt-get install -y \
     && rm -rf /var/lib/apt/lists/*
 
 # Instalar uv y copiar pyproject.toml/uv.lock primero (layer caching)
-RUN pip install --no-cache-dir uv
+COPY --from=ghcr.io/astral-sh/uv:0.14.0 /uv /usr/local/bin/uv
 COPY pyproject.toml uv.lock ./
-RUN uv sync --frozen --no-dev
+RUN uv sync --locked --no-dev
 ```
 
 > Ver [docs/stack-versions.md](docs/stack-versions.md) para las versiones vigentes y [docs/dependency-security-policy.md](docs/dependency-security-policy.md) para la regla de versiones exactas (`==`) y auditoría CVE con `uv audit`.
@@ -454,9 +454,8 @@ Tu PR será revisado por los mantenedores. Esperamos:
 
 Si tienes dudas:
 
-- 💬 [GitHub Discussions](https://github.com/epti-dev/bc-pytorch/discussions)
-- 🐛 [GitHub Issues](https://github.com/epti-dev/bc-pytorch/issues)
-- 📧 Email: [bootcamp-pytorch@epti.dev](mailto:bootcamp-pytorch@epti.dev)
+- 💬 [GitHub Discussions](https://github.com/ergrato-dev/bc-pytorch/discussions)
+- 🐛 [GitHub Issues](https://github.com/ergrato-dev/bc-pytorch/issues)
 
 ---
 

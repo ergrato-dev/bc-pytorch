@@ -949,15 +949,15 @@ name = "bc-pytorch-weekXX"
 version = "0.1.0"
 requires-python = "==3.13.*"
 dependencies = [
-    "numpy==2.5.1",
-    "pandas==3.0.3",
-    "matplotlib==3.11.0",
+    "numpy==2.5.5",
+    "pandas==3.1.2",
+    "matplotlib==3.11.2",
     "seaborn==0.13.2",
-    "jupyterlab==4.6.1",
-    "ipywidgets==8.1.8",
-    "scikit-learn==1.9.0",
-    "pillow==12.3.0",
-    "tqdm==4.68.4",
+    "jupyterlab==4.7.0",
+    "ipywidgets==8.1.9",
+    "scikit-learn==1.10.0",
+    "pillow==13.0.0",
+    "tqdm==4.70.2",
 ]
 ```
 
@@ -969,16 +969,16 @@ name = "bc-pytorch-weekXX"
 version = "0.1.0"
 requires-python = "==3.13.*"
 dependencies = [
-    "jupyterlab==4.6.1",
-    "ipywidgets==8.1.8",
-    "numpy==2.5.1",
-    "pandas==3.0.3",
-    "matplotlib==3.11.0",
+    "jupyterlab==4.7.0",
+    "ipywidgets==8.1.9",
+    "numpy==2.5.5",
+    "pandas==3.1.2",
+    "matplotlib==3.11.2",
     "seaborn==0.13.2",
-    "scikit-learn==1.9.0",
-    "pillow==12.3.0",
-    "tqdm==4.68.4",
-    "tensorboard==2.21.0",
+    "scikit-learn==1.10.0",
+    "pillow==13.0.0",
+    "tqdm==4.70.2",
+    "tensorboard==2.22.0",
     "torchinfo==1.8.0",
 
     # Extras según semana
@@ -992,7 +992,7 @@ dependencies = [
 **Para semanas 1-6 (Fundamentos Python/NumPy):**
 
 ```dockerfile
-FROM python:3.13-slim
+FROM python:3.13.18-slim
 
 LABEL maintainer="Bootcamp PyTorch"
 LABEL description="Entorno para Week XX - [Tema]"
@@ -1009,12 +1009,12 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     build-essential \
     && rm -rf /var/lib/apt/lists/*
 
-RUN pip install --no-cache-dir uv
+COPY --from=ghcr.io/astral-sh/uv:0.14.0 /uv /usr/local/bin/uv
 
 WORKDIR /bootcamp
 
 COPY pyproject.toml uv.lock ./
-RUN uv sync --frozen --no-dev
+RUN uv sync --locked --no-dev
 
 COPY . .
 
@@ -1026,7 +1026,7 @@ CMD ["uv", "run", "jupyter", "lab", "--ip=0.0.0.0", "--port=8888", "--no-browser
 **Para semanas 7-24 (PyTorch):**
 
 ```dockerfile
-FROM pytorch/pytorch:2.13.0-cuda13.0-cudnn9-runtime
+FROM pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime
 
 LABEL maintainer="Bootcamp PyTorch"
 LABEL description="Entorno para Week XX - [Tema]"
@@ -1045,12 +1045,12 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     graphviz \
     && rm -rf /var/lib/apt/lists/*
 
-RUN pip install --no-cache-dir uv
+COPY --from=ghcr.io/astral-sh/uv:0.14.0 /uv /usr/local/bin/uv
 
 WORKDIR /bootcamp
 
 COPY pyproject.toml uv.lock ./
-RUN uv sync --frozen --no-dev
+RUN uv sync --locked --no-dev
 
 COPY . .
 
@@ -1073,7 +1073,7 @@ services:
       dockerfile: Dockerfile
     container_name: bootcamp-week-XX
     ports:
-      - "8888:8888" # Jupyter Lab
+      - "127.0.0.1:8888:8888" # Jupyter Lab
     volumes:
       - ./1-teoria:/bootcamp/1-teoria
       - ./2-practicas:/bootcamp/2-practicas
@@ -1256,7 +1256,7 @@ solution/
 
 ```dockerfile
 # Usar imágenes oficiales
-FROM pytorch/pytorch:2.13.0-cuda13.0-cudnn9-runtime
+FROM pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime
 
 # Mantener capas pequeñas
 RUN apt-get update && apt-get install -y \
@@ -1264,9 +1264,9 @@ RUN apt-get update && apt-get install -y \
     && rm -rf /var/lib/apt/lists/*
 
 # Copiar pyproject.toml/uv.lock primero (layer caching)
-RUN pip install --no-cache-dir uv
+COPY --from=ghcr.io/astral-sh/uv:0.14.0 /uv /usr/local/bin/uv
 COPY pyproject.toml uv.lock ./
-RUN uv sync --frozen --no-dev
+RUN uv sync --locked --no-dev
 
 # Código al final
 COPY . .
@@ -1454,7 +1454,7 @@ Incluir en carpetas de recursos semanales:
 
 **Al finalizar podrás:**
 
-- Programar en Python moderno (3.11+)
+- Programar en Python moderno (3.13)
 - Manipular arrays con NumPy eficientemente
 - Visualizar datos con matplotlib/seaborn
 - Trabajar con pandas para análisis de datos
@@ -1517,7 +1517,7 @@ Al completar las 24 semanas, el estudiante será capaz de:
 ---
 
 **Última actualización**: 12/07/2026  
-**Versión**: 1.1 (migración a `uv`, Python 3.13, PyTorch 2.13.0)  
+**Versión**: 1.1 (migración a `uv`, Python 3.13, PyTorch 2.15.0)  
 **Mantenido por**: Equipo Bootcamp PyTorch
 
 ---

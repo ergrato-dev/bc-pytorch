@@ -12,7 +12,7 @@ Esta semana nos enfocamos en **Fundamentos de Python**. Aquí encontrarás una s
 
 Si solo tienes tiempo para ver una cosa extra, te recomendamos:
 
-> **[Python 3.11 Official Tutorial](https://docs.python.org/3/tutorial/index.html)**  
+> **[Python 3.13 Official Tutorial](https://docs.python.org/3/tutorial/index.html)**  
 > La fuente oficial, siempre actualizada y muy clara.
 
 ## 📌 Cómo usar estos recursos

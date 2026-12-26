@@ -8,10 +8,10 @@
 
 | Etapa | Imagen Recomendada | Tamaño | Uso RAM | GPU |
 |:------|:-------------------|:------:|:-------:|:---:|
-| **Weeks 1-6** | `python:3.13-slim` | ~130MB | ~200MB | ❌ |
-| **Weeks 7-12** | `pytorch/pytorch:2.13.0-cuda13.0-cudnn9-runtime` | ~5GB | ~500MB | ✅ |
-| **Weeks 13-18** | `pytorch/pytorch:2.13.0-cuda13.0-cudnn9-runtime` | ~5GB | ~1GB | ✅ |
-| **Weeks 19-24** | `pytorch/pytorch:2.13.0-cuda13.0-cudnn9-runtime` | ~5GB | ~1-2GB | ✅ |
+| **Weeks 1-6** | `python:3.13.18-slim` | ~130MB | ~200MB | ❌ |
+| **Weeks 7-12** | `pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime` | ~5GB | ~500MB | ✅ |
+| **Weeks 13-18** | `pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime` | ~5GB | ~1GB | ✅ |
+| **Weeks 19-24** | `pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime` | ~5GB | ~1-2GB | ✅ |
 
 > Ver [stack-versions.md](stack-versions.md) para el detalle de versiones y [dependency-security-policy.md](dependency-security-policy.md) para la auditoría CVE de estas versiones.
 
@@ -37,7 +37,7 @@
 #### Opción 1: **Python Slim** (⭐ RECOMENDADA)
 
 ```dockerfile
-FROM python:3.13-slim-bookworm
+FROM python:3.13.18-slim-bookworm
 
 # Tamaño: ~130MB base
 # RAM: ~200MB en ejecución
@@ -71,7 +71,7 @@ FROM python:3.13-bookworm
 #### Opción 1: **PyTorch Runtime** (⭐ RECOMENDADA)
 
 ```dockerfile
-FROM pytorch/pytorch:2.13.0-cuda13.0-cudnn9-runtime
+FROM pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime
 
 # Tamaño: ~5GB
 # RAM: ~500MB-2GB según uso
@@ -79,7 +79,7 @@ FROM pytorch/pytorch:2.13.0-cuda13.0-cudnn9-runtime
 ```
 
 **Ventajas:**
-- ✅ PyTorch 2.13.0 pre-instalado
+- ✅ PyTorch 2.15.0 pre-instalado
 - ✅ CUDA 13.0 + cuDNN 9 optimizados
 - ✅ Runtime-only (sin herramientas de compilación)
 - ✅ Menor que devel (~2GB de ahorro)
@@ -92,15 +92,15 @@ FROM pytorch/pytorch:2.13.0-cuda13.0-cudnn9-runtime
 #### Opción 2: PyTorch CPU-only (Para laptops sin GPU)
 
 ```dockerfile
-FROM python:3.13-slim-bookworm
+FROM python:3.13.18-slim-bookworm
 
-RUN pip install --no-cache-dir uv
+COPY --from=ghcr.io/astral-sh/uv:0.14.0 /uv /usr/local/bin/uv
 WORKDIR /bootcamp
 COPY pyproject.toml uv.lock ./
 
 # pyproject.toml debe declarar el índice CPU de PyTorch y fijar torch/torchvision
 # a ese índice (ver bloque [tool.uv] más abajo) — uv sync respeta esa config.
-RUN uv sync --frozen --no-dev
+RUN uv sync --locked --no-dev
 
 # Tamaño: ~2GB (ahorro de 3GB frente a la imagen GPU)
 # RAM: ~300-800MB según uso
@@ -129,7 +129,7 @@ explicit = true
 
 #### Opción 3: Build desde Debian Slim + PyTorch (equivalente a Opción 2)
 
-La Opción 2 ya construye desde `python:3.13-slim-bookworm` — no hace falta una variante adicional. Si se necesita más control sobre el índice de paquetes, ajustar el flag `--index` de `uv sync`/`uv add` en el Dockerfile de la Opción 2.
+La Opción 2 ya construye desde `python:3.13.18-slim-bookworm` — no hace falta una variante adicional. Si se necesita más control sobre el índice de paquetes, ajustar el flag `--index` de `uv sync`/`uv add` en el Dockerfile de la Opción 2.
 
 ---
 
@@ -141,7 +141,7 @@ La Opción 2 ya construye desde `python:3.13-slim-bookworm` — no hace falta un
 # ============================================
 # STAGE: Base Image
 # ============================================
-FROM python:3.13-slim-bookworm AS base
+FROM python:3.13.18-slim-bookworm AS base
 
 LABEL maintainer="Bootcamp PyTorch"
 LABEL description="Entorno optimizado Weeks 1-6"
@@ -162,13 +162,13 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     build-essential \
     && rm -rf /var/lib/apt/lists/*
 
-RUN pip install --no-cache-dir uv
+COPY --from=ghcr.io/astral-sh/uv:0.14.0 /uv /usr/local/bin/uv
 
 # Copiar pyproject.toml/uv.lock y sincronizar en un venv aislado
 WORKDIR /build
 COPY pyproject.toml uv.lock ./
 ENV UV_PROJECT_ENVIRONMENT=/opt/venv
-RUN uv sync --frozen --no-dev
+RUN uv sync --locked --no-dev
 
 # ============================================
 # STAGE: Runtime (imagen final)
@@ -212,7 +212,7 @@ CMD ["jupyter", "lab", \
 # ============================================
 # IMAGEN BASE: PyTorch Runtime
 # ============================================
-FROM pytorch/pytorch:2.13.0-cuda13.0-cudnn9-runtime
+FROM pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime
 
 LABEL maintainer="Bootcamp PyTorch"
 LABEL description="Entorno optimizado Weeks 7-24"
@@ -231,14 +231,14 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     curl \
     && rm -rf /var/lib/apt/lists/*
 
-RUN pip install --no-cache-dir uv
+COPY --from=ghcr.io/astral-sh/uv:0.14.0 /uv /usr/local/bin/uv
 
 WORKDIR /bootcamp
 
 # Copiar pyproject.toml/uv.lock (torch/torchvision ya vienen en la imagen base;
 # el resto de dependencias del pyproject se resuelven sobre ellos)
 COPY pyproject.toml uv.lock ./
-RUN uv sync --frozen --no-dev
+RUN uv sync --locked --no-dev
 
 # Crear directorios
 RUN mkdir -p data checkpoints .cache
@@ -273,15 +273,15 @@ Ver [stack-versions.md](stack-versions.md) para el template completo. Resumen po
 
 ```toml
 dependencies = [
-    "numpy==2.5.1",
-    "pandas==3.0.3",
-    "matplotlib==3.11.0",
+    "numpy==2.5.5",
+    "pandas==3.1.2",
+    "matplotlib==3.11.2",
     "seaborn==0.13.2",
-    "jupyterlab==4.6.1",
-    "ipywidgets==8.1.8",
-    "scikit-learn==1.9.0",
-    "pillow==12.3.0",
-    "tqdm==4.68.4",
+    "jupyterlab==4.7.0",
+    "ipywidgets==8.1.9",
+    "scikit-learn==1.10.0",
+    "pillow==13.0.0",
+    "tqdm==4.70.2",
 ]
 # Total instalado: ~150-200MB
 ```
@@ -291,15 +291,15 @@ dependencies = [
 ```toml
 dependencies = [
     # torch/torchvision ya están en la imagen base pytorch/pytorch:*-runtime
-    "jupyterlab==4.6.1",
-    "ipywidgets==8.1.8",
-    "numpy==2.5.1",
-    "pandas==3.0.3",
-    "matplotlib==3.11.0",
+    "jupyterlab==4.7.0",
+    "ipywidgets==8.1.9",
+    "numpy==2.5.5",
+    "pandas==3.1.2",
+    "matplotlib==3.11.2",
     "seaborn==0.13.2",
-    "tensorboard==2.21.0",
-    "tqdm==4.68.4",
-    "scikit-learn==1.9.0",
+    "tensorboard==2.22.0",
+    "tqdm==4.70.2",
+    "scikit-learn==1.10.0",
 
     # Visión (solo si es necesario)
     # "opencv-python-headless==...",  # +100MB
@@ -457,7 +457,7 @@ TOTAL Week 1-6:                      ~2GB ❌
 ### Con Optimización (Multi-stage)
 
 ```
-python:3.13-slim                     130MB
+python:3.13.18-slim                     130MB
 + NumPy, Pandas, Jupyter            +250MB
 + Matplotlib, Seaborn               +100MB
 + Runtime deps only                  +30MB
@@ -482,14 +482,14 @@ python:slim + torch CPU             ~2GB ✅✅ (sin GPU)
 
 ```dockerfile
 # Weeks 1-6: Python slim multi-stage
-FROM python:3.13-slim-bookworm
+FROM python:3.13.18-slim-bookworm
 # ↳ Tamaño: ~500MB
 
 # Weeks 7-24: PyTorch CPU-only (índice CPU declarado en pyproject.toml, ver Opción 2 arriba)
-FROM python:3.13-slim-bookworm
-RUN pip install --no-cache-dir uv
+FROM python:3.13.18-slim-bookworm
+COPY --from=ghcr.io/astral-sh/uv:0.14.0 /uv /usr/local/bin/uv
 COPY pyproject.toml uv.lock ./
-RUN uv sync --frozen --no-dev
+RUN uv sync --locked --no-dev
 # ↳ Tamaño: ~2GB
 ```
 
@@ -505,7 +505,7 @@ RUN uv sync --frozen --no-dev
 
 ```dockerfile
 # Weeks 7-24: PyTorch Runtime GPU
-FROM pytorch/pytorch:2.13.0-cuda13.0-cudnn9-runtime
+FROM pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime
 # ↳ Tamaño: ~5GB
 ```
 
@@ -522,14 +522,14 @@ FROM pytorch/pytorch:2.13.0-cuda13.0-cudnn9-runtime
 
 ```dockerfile
 # Multi-stage ultra-optimizado
-FROM pytorch/pytorch:2.13.0-cuda13.0-cudnn9-runtime AS builder
+FROM pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime AS builder
 # ... instalar deps con uv y entrenar modelo ...
 
-FROM python:3.13-slim-bookworm AS runtime
+FROM python:3.13.18-slim-bookworm AS runtime
 COPY --from=builder /model /model
-RUN pip install --no-cache-dir uv
+COPY --from=ghcr.io/astral-sh/uv:0.14.0 /uv /usr/local/bin/uv
 COPY pyproject.toml uv.lock ./
-RUN uv sync --frozen --no-dev
+RUN uv sync --locked --no-dev
 # ↳ Tamaño: ~800MB (solo inferencia, índice CPU declarado en pyproject.toml)
 ```
 
@@ -542,11 +542,11 @@ RUN uv sync --frozen --no-dev
 ```dockerfile
 # ❌ MAL: Cambios invalidan todo el cache
 COPY . /app
-RUN uv sync --frozen --no-dev
+RUN uv sync --locked --no-dev
 
 # ✅ BIEN: pyproject.toml/uv.lock primero (rara vez cambian)
 COPY pyproject.toml uv.lock ./
-RUN uv sync --frozen --no-dev
+RUN uv sync --locked --no-dev
 COPY . /app
 ```
 
@@ -617,9 +617,9 @@ docker build \
 
 | Escenario | Imagen Base | Tamaño | RAM |
 |:----------|:------------|:------:|:---:|
-| **Dev local (Weeks 1-6)** | `python:3.13-slim` | ~500MB | ~200MB |
-| **Dev local (Weeks 7-24, CPU)** | `python:3.13-slim` + torch CPU | ~2GB | ~500MB |
-| **Servidor GPU (Weeks 7-24)** | `pytorch/pytorch:2.13.0-cuda13.0-cudnn9-runtime` | ~5GB | ~1GB |
+| **Dev local (Weeks 1-6)** | `python:3.13.18-slim` | ~500MB | ~200MB |
+| **Dev local (Weeks 7-24, CPU)** | `python:3.13.18-slim` + torch CPU | ~2GB | ~500MB |
+| **Servidor GPU (Weeks 7-24)** | `pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime` | ~5GB | ~1GB |
 | **Producción (inference)** | Multi-stage slim | ~800MB | ~300MB |
 
 ---

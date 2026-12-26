@@ -18,6 +18,10 @@ y este proyecto adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 
 ### Completado Recientemente
 
+- ✅ 26/12/2026: retirados los correos `@epti.dev`; los reportes de seguridad van por GitHub Security Advisory
+- ✅ 26/12/2026: dependencias de las semanas 01 y 02 actualizadas; de 77 vulnerabilidades conocidas por lockfile a 1 sin corrección publicada
+- ✅ 26/12/2026: Jupyter publicado solo en `127.0.0.1`, `uv` e imagen base con versión fija, y antigüedad mínima de 7 días para dependencias
+- ✅ 26/12/2026: README.md/README_EN.md corregidos (versiones, enlaces, comandos, estado real) y nuevo `bootcamp/README.md` con el estado por semana
 - ✅ Migración de gestión de dependencias de `pip`/`requirements.txt` a `uv`/`pyproject.toml`+`uv.lock` en toda la documentación
 - ✅ `docs/dependency-security-policy.md`: regla de versiones exactas (`==`) y auditoría CVE real con `uv audit`
 - ✅ `docs/stack-versions.md` y `docs/setup/{con-docker,sin-docker}.md`
@@ -90,11 +94,11 @@ y este proyecto adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 
 ## Links
 
-- [GitHub Releases](https://github.com/epti-dev/bc-pytorch/releases)
-- [GitHub Issues](https://github.com/epti-dev/bc-pytorch/issues)
+- [GitHub Releases](https://github.com/ergrato-dev/bc-pytorch/releases)
+- [GitHub Issues](https://github.com/ergrato-dev/bc-pytorch/issues)
 - [Contributing Guide](CONTRIBUTING.md)
 
 ---
 
-[Unreleased]: https://github.com/epti-dev/bc-pytorch/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/epti-dev/bc-pytorch/releases/tag/v0.1.0
+[Unreleased]: https://github.com/ergrato-dev/bc-pytorch/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/ergrato-dev/bc-pytorch/releases/tag/v0.1.0

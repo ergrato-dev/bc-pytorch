@@ -6,7 +6,7 @@ Artículos, documentación oficial y tutoriales interactivos recomendados.
 
 Siempre la fuente primaria de verdad.
 
-- **[Python 3.11 Documentation](https://docs.python.org/3/)**: Índice principal.
+- **[Python 3.13 Documentation](https://docs.python.org/3/)**: Índice principal.
 - **[Python Tutorial](https://docs.python.org/3/tutorial/index.html)**: Tutorial oficial paso a paso.
 - **[Built-in Functions](https://docs.python.org/3/library/functions.html)**: Lista de funciones integradas (print, len, range, etc.).
 - **[Built-in Types](https://docs.python.org/3/library/stdtypes.html)**: Detalles sobre int, float, str, list, dict, etc.

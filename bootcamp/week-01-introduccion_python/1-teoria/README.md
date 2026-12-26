@@ -1,6 +1,6 @@
 # 📖 Teoría - Semana 01: Fundamentos de Python
 
-> Material teórico sobre conceptos fundamentales de Python 3.11+
+> Material teórico sobre conceptos fundamentales de Python 3.13
 
 ---
 

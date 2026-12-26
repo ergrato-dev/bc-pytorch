@@ -77,7 +77,7 @@ Este Código de Conducta aplica tanto en espacios del proyecto como en espacios 
 
 ## Aplicación
 
-Instancias de comportamiento abusivo, acosador o de otro modo inaceptable pueden ser reportadas contactando al equipo del proyecto en [bootcamp-pytorch@epti.dev](mailto:bootcamp-pytorch@epti.dev).
+Instancias de comportamiento abusivo, acosador o de otro modo inaceptable pueden ser reportadas con un [issue](https://github.com/ergrato-dev/bc-pytorch/issues) sin datos personales o, si el caso es sensible, con el [formulario de abuso de GitHub](https://github.com/contact/report-abuse).
 
 Todas las quejas serán revisadas e investigadas y resultarán en una respuesta que se considere necesaria y apropiada a las circunstancias. El equipo del proyecto está obligado a mantener la confidencialidad con respecto al reportero de un incidente.
 
@@ -85,7 +85,7 @@ Detalles adicionales de políticas de aplicación específicas pueden ser public
 
 ### Proceso de Resolución
 
-1. **Reporte**: Envía un email detallado a bootcamp-pytorch@epti.dev
+1. **Reporte**: Abre un issue sin datos personales o usa el formulario de abuso de GitHub
 2. **Acuse de recibo**: Confirmaremos recepción en 48 horas
 3. **Investigación**: Revisaremos el incidente con confidencialidad
 4. **Acción**: Tomaremos medidas apropiadas según la severidad
@@ -136,10 +136,11 @@ Para respuestas a preguntas comunes sobre este código de conducta, consulta las
 
 Para reportar violaciones al Código de Conducta:
 
-- 📧 Email: [bootcamp-pytorch@epti.dev](mailto:bootcamp-pytorch@epti.dev)
-- 💬 Discussions (para temas generales): [GitHub Discussions](https://github.com/epti-dev/bc-pytorch/discussions)
+- 🚩 Casos sensibles: [formulario de abuso de GitHub](https://github.com/contact/report-abuse)
+- 🐛 Otros casos: [issue](https://github.com/ergrato-dev/bc-pytorch/issues), sin datos personales
+- 💬 Discussions (para temas generales): [GitHub Discussions](https://github.com/ergrato-dev/bc-pytorch/discussions)
 
-**Todas las comunicaciones serán tratadas con confidencialidad.**
+**Los issues son públicos: no incluyas datos personales.**
 
 ---
 

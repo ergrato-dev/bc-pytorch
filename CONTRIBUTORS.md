@@ -8,7 +8,7 @@ Este proyecto existe gracias a todos los que aportan su tiempo, conocimiento y e
 
 <!-- Mantenedores principales del proyecto -->
 
-- **EPTI Development** - [@epti-dev](https://github.com/epti-dev) - Creador y mantenedor principal
+- **EPTI Development** - [@ergrato-dev](https://github.com/ergrato-dev) - Creador y mantenedor principal
 
 ## 🌟 Contributors
 

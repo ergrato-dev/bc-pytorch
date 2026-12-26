@@ -5,7 +5,7 @@ services:
       dockerfile: Dockerfile
     container_name: bootcamp-week-01
     ports:
-      - "8888:8888"
+      - "127.0.0.1:8888:8888"
     volumes:
       - ./1-teoria:/bootcamp/1-teoria
       - ./2-practicas:/bootcamp/2-practicas

@@ -87,8 +87,8 @@ bootcamp/week-XX-tema/
 
 | Semanas | Imagen base | GPU |
 |---------|-------------|-----|
-| 1–6 (Fundamentos) | `python:3.13-slim` | No |
-| 7–24 (PyTorch) | `pytorch/pytorch:2.13.0-cuda13.0-cudnn9-runtime` | Opcional (recomendada) |
+| 1–6 (Fundamentos) | `python:3.13.18-slim` | No |
+| 7–24 (PyTorch) | `pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime` | Opcional (recomendada) |
 
 Ver [stack-versions.md](../stack-versions.md) para el detalle completo de versiones.
 
@@ -175,7 +175,7 @@ sudo usermod -aG docker $USER
 
 ```bash
 sudo lsof -i :8888
-# O cambiar el puerto en docker-compose.yml: "8889:8888"
+# O cambiar el puerto en docker-compose.yml: "127.0.0.1:8889:8888"
 ```
 
 ### Cambios en código no se reflejan

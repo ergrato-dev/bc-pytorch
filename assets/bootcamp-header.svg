@@ -56,7 +56,7 @@
           font-weight="600" 
           fill="#ffffff" 
           text-anchor="middle">
-      Python 3.11+
+      Python 3.13
     </text>
     
     <!-- PyTorch -->
@@ -67,7 +67,7 @@
           font-weight="600" 
           fill="#ffffff" 
           text-anchor="middle">
-      PyTorch 2.0+
+      PyTorch 2.15
     </text>
     
     <!-- Docker -->

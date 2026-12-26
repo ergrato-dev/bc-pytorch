@@ -50,9 +50,9 @@ En el contexto de este bootcamp educativo de ML/DL, consideramos vulnerabilidade
 
 ## 📧 Cómo Reportar
 
-### Opción 1: Email Privado (Preferido para vulnerabilidades críticas)
+### Opción 1: GitHub Security Advisory (vulnerabilidades críticas y moderadas)
 
-Envía un email a: **[security@epti.dev](mailto:security@epti.dev)**
+Abre un [reporte privado](https://github.com/ergrato-dev/bc-pytorch/security/advisories/new).
 
 **Incluye:**
 - Descripción de la vulnerabilidad
@@ -62,18 +62,11 @@ Envía un email a: **[security@epti.dev](mailto:security@epti.dev)**
 - Tu sugerencia de solución (opcional)
 - Versión de PyTorch, Python, Docker afectada
 
-### Opción 2: GitHub Security Advisory (Para vulnerabilidades moderadas)
+### Opción 2: Issue
 
-1. Ve a la pestaña "Security" del repositorio
-2. Click en "Report a vulnerability"
-3. Completa el formulario con detalles técnicos
-
-### Opción 3: Issue Privado
-
-Para problemas de seguridad menores:
+Los issues son públicos. Solo para problemas menores:
 - Crea un issue con la etiqueta `security`
-- **NO incluyas detalles sensibles** en el título
-- Menciona `@mantenedores` para atención inmediata
+- **NO incluyas detalles sensibles**
 
 ---
 
@@ -232,7 +225,7 @@ Mantenemos actualizadas las dependencias del proyecto:
 uv audit
 
 # En pyproject.toml, siempre especifica versiones exactas
-# dependencies = ["torch==2.13.0", "torchvision==0.28.0"]
+# dependencies = ["torch==2.15.0", "torchvision==0.29.2"]
 
 # Ver versiones desactualizadas
 uv tree --outdated
@@ -265,8 +258,7 @@ Nos comprometemos a:
 
 ## 📞 Contacto de Seguridad
 
-- **Email Principal**: [security@epti.dev](mailto:security@epti.dev)
-- **Email Alternativo**: [bootcamp-pytorch@epti.dev](mailto:bootcamp-pytorch@epti.dev)
+- **Reporte privado**: [GitHub Security Advisory](https://github.com/ergrato-dev/bc-pytorch/security/advisories/new)
 - **Respuesta esperada**: 24-48 horas
 
 ---
@@ -294,5 +286,3 @@ Agradecemos a todos los investigadores de seguridad y contribuidores que nos ayu
 
 *Última actualización: Febrero 2026*
 *Versión: 1.0*
-
-**Para consultas urgentes de seguridad, contacta: [security@epti.dev](mailto:security@epti.dev)**

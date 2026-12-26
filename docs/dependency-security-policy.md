@@ -9,9 +9,9 @@
 ```toml
 # ✅ CORRECTO — versión exacta, reproducible y auditable
 dependencies = [
-    "numpy==2.5.1",
-    "pandas==3.0.3",
-    "torch==2.13.0",
+    "numpy==2.5.5",
+    "pandas==3.1.2",
+    "torch==2.15.0",
 ]
 
 # ❌ PROHIBIDO — rango abierto, deja entrar versiones vulnerables sin aviso
@@ -30,6 +30,15 @@ dependencies = [
 | `^X.Y.Z` | Notación Poetry/npm. **Inválida en pyproject.toml estándar (PEP 508)** |
 | Sin versión | No reproducible. Cada `uv sync` puede dar un resultado diferente |
 | `==X.Y.*` | Permite parches que pueden incluir cambios de comportamiento |
+
+### Antigüedad mínima: 7 días
+
+Nunca se fija una versión publicada hace menos de 7 días: los paquetes comprometidos suelen retirarse en pocos días. Cada `pyproject.toml` lo aplica también a las dependencias transitivas:
+
+```toml
+[tool.uv]
+exclude-newer = "7 days"
+```
 
 ### ¿Por qué sí `==`?
 
@@ -52,10 +61,22 @@ uv audit
 > ⚠️ `uv audit` está en **preview** (comando experimental) a la fecha de este documento. Si deja de estar disponible o falla en tu versión de `uv`, usar como respaldo:
 >
 > ```bash
-> pip install pip-audit
 > uv export --frozen --no-dev -o /tmp/requirements.txt
-> pip-audit -r /tmp/requirements.txt
+> uvx pip-audit@2.10.1 -r /tmp/requirements.txt
 > ```
+
+---
+
+## 🚨 Auditoría CVE — Diciembre 2026
+
+Auditoría realizada el **26/12/2026** con `uv audit` (uv 0.13.7) contra **OSV** sobre los `uv.lock` de las semanas 01 y 02 (113 paquetes cada uno).
+
+| Momento | Vulnerabilidades conocidas |
+|---|---|
+| Antes de actualizar (versiones de julio) | 77 por lockfile (44 de `pillow`) |
+| Después de actualizar | 1 por lockfile |
+
+**Pendiente:** `pillow==13.0.0` tiene GHSA-rr9w-vmjp-9cg9 (CVE-2026-137940): la división entera y el módulo en `ImageMath` pueden provocar una excepción de hardware. No hay versión corregida. El material publicado no usa `ImageMath`; revisar en la próxima auditoría.
 
 ---
 
@@ -83,29 +104,29 @@ Found no known vulnerabilities and no adverse project statuses in 113 packages
 
 ## 📋 Versiones pineadas — Mapa de referencia
 
-Verificadas contra PyPI el 12/07/2026. Tabla de referencia para instructores al crear contenido nuevo.
+Verificadas contra PyPI el 26/12/2026. Tabla de referencia para instructores al crear contenido nuevo.
 
 ### Fundamentos (Semanas 1-6)
 
 | Paquete | Versión pineada | Notas |
 |---|---|---|
-| `numpy` | `2.5.1` | Requiere Python ≥3.12 |
-| `pandas` | `3.0.3` | Requiere Python ≥3.11 |
-| `matplotlib` | `3.11.0` | Requiere Python ≥3.11 |
+| `numpy` | `2.5.5` | Requiere Python ≥3.12 |
+| `pandas` | `3.1.2` | Requiere Python ≥3.11 |
+| `matplotlib` | `3.11.2` | Requiere Python ≥3.11 |
 | `seaborn` | `0.13.2` | |
-| `jupyterlab` | `4.6.1` | |
-| `ipywidgets` | `8.1.8` | |
-| `scikit-learn` | `1.9.0` | Requiere Python ≥3.11 |
-| `pillow` | `12.3.0` | |
-| `tqdm` | `4.68.4` | |
+| `jupyterlab` | `4.7.0` | |
+| `ipywidgets` | `8.1.9` | |
+| `scikit-learn` | `1.10.0` | Requiere Python ≥3.11 |
+| `pillow` | `13.0.0` | |
+| `tqdm` | `4.70.2` | |
 
 ### PyTorch (Semanas 7-24)
 
 | Paquete | Versión pineada | Notas |
 |---|---|---|
-| `torch` | `2.13.0` | Imagen base: `pytorch/pytorch:2.13.0-cuda13.0-cudnn9-runtime` |
-| `torchvision` | `0.28.0` | Compatible con torch 2.13.0 |
-| `tensorboard` | `2.21.0` | |
+| `torch` | `2.15.0` | Imagen base: `pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime` |
+| `torchvision` | `0.29.2` | Compatible con torch 2.15.0 |
+| `tensorboard` | `2.22.0` | |
 
 > ⚠️ Estas versiones deben **re-verificarse contra PyPI/Docker Hub** en el momento de crear el `pyproject.toml`/Dockerfile real de cada semana 7+ — el ecosistema PyTorch libera versiones frecuentemente y este documento puede quedar desactualizado. Ver procedimiento de actualización abajo.
 
@@ -150,11 +171,11 @@ grep -rh '".*>=' bootcamp --include="pyproject.toml" | grep -v "^#"
 
 - **Frecuencia**: cada 3 meses o ante cualquier aviso de seguridad
 - **Herramienta**: `uv audit` (respaldo: `pip-audit`)
-- **Próxima fecha sugerida**: **Octubre 2026**
+- **Próxima fecha sugerida**: **Marzo 2027**
 - **Responsable**: Mantenedor del bootcamp
 
 ---
 
 _Documento creado: 12/07/2026_
-_Última auditoría: 12/07/2026 (solo week-01 / stack de fundamentos)_
-_Próxima auditoría: 12/10/2026_
+_Última auditoría: 26/12/2026 (semanas 01 y 02 / stack de fundamentos)_
+_Próxima auditoría: 26/03/2027_

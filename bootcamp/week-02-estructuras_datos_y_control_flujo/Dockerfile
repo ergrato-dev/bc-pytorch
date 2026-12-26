@@ -1,6 +1,6 @@
 # Dockerfile — Week 02: Estructuras de Datos y Control de Flujo
 # Etapa Fundamentos (Semanas 1-6): sin PyTorch, solo Python/NumPy/pandas
-FROM python:3.13-slim
+FROM python:3.13.18-slim
 
 LABEL maintainer="Bootcamp PyTorch"
 LABEL description="Entorno para Week 02 - Estructuras de Datos y Control de Flujo"
@@ -15,12 +15,12 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     build-essential \
     && rm -rf /var/lib/apt/lists/*
 
-RUN pip install --no-cache-dir uv
+COPY --from=ghcr.io/astral-sh/uv:0.14.0 /uv /usr/local/bin/uv
 
 WORKDIR /bootcamp
 
 COPY pyproject.toml uv.lock ./
-RUN uv sync --frozen --no-dev
+RUN uv sync --locked --no-dev
 
 COPY . .
 

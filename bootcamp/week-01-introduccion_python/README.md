@@ -1,6 +1,6 @@
 # 📅 Semana 01: Fundamentos de Python
 
-> Introducción a Python 3.11+, variables, tipos de datos, operadores y estructuras de control básicas. Primera toma de contacto con la programación y el entorno de desarrollo.
+> Introducción a Python 3.13, variables, tipos de datos, operadores y estructuras de control básicas. Primera toma de contacto con la programación y el entorno de desarrollo.
 
 ---
 
@@ -183,7 +183,7 @@ Ver carpeta [4-recursos/](4-recursos/) para:
 - 📄 **Papers**: PEP 8 - Style Guide for Python Code
 - 🎥 **Videos**: Python for Everybody (Dr. Chuck)
 - 📝 **Artículos**: Real Python - Python Basics
-- 📖 **Documentación**: Python 3.11 Official Tutorial
+- 📖 **Documentación**: Python 3.13 Official Tutorial
 
 ---
 
