@@ -14,39 +14,18 @@ Antes de buscar ayuda, por favor:
 
 ## 💬 Canales de Soporte
 
-### GitHub Discussions (Recomendado)
-
-Para preguntas generales, discusiones y ayuda con conceptos:
-
-👉 [GitHub Discussions](https://github.com/ergrato-dev/bc-pytorch/discussions)
-
-**Categorías:**
-- **Q&A**: Preguntas y respuestas sobre PyTorch, conceptos de ML/DL
-- **Show and Tell**: Comparte tus proyectos y experimentos
-- **Ideas**: Sugerencias para mejorar el bootcamp
-- **General**: Discusiones generales sobre el bootcamp
-
-**Ventajas:**
-- ✅ Respuestas visibles para toda la comunidad
-- ✅ Otros pueden beneficiarse de la pregunta
-- ✅ Participación de la comunidad
-
 ### GitHub Issues
 
-Para reportar bugs o solicitar características específicas:
+Para preguntas, bugs y solicitudes de mejora. Cada caso tiene su plantilla:
 
 👉 [GitHub Issues](https://github.com/ergrato-dev/bc-pytorch/issues)
 
 **Usa Issues para:**
+- ❓ Preguntas sobre conceptos o ejercicios
 - 🐛 Reportar errores en código o notebooks
 - ✨ Solicitar nuevas características
 - 📚 Mejorar documentación
 - 🐳 Problemas con Docker
-
-**No uses Issues para:**
-- ❌ Preguntas generales (usa Discussions)
-- ❌ Ayuda con ejercicios (usa Discussions)
-- ❌ Dudas sobre conceptos (usa Discussions)
 
 ### Vulnerabilidades de seguridad
 
@@ -182,14 +161,12 @@ Para ayuda con proyectos semanales:
 
 ¿Quieres ayudar a otros?
 
-- 👀 Revisa [GitHub Discussions](https://github.com/ergrato-dev/bc-pytorch/discussions) y responde preguntas
+- 👀 Revisa los [issues abiertos](https://github.com/ergrato-dev/bc-pytorch/issues) y responde preguntas
 - 🐛 Ayuda a reproducir bugs reportados en Issues
 - 📚 Mejora la documentación cuando encuentres algo confuso
-- ✨ Comparte tus soluciones creativas en Show and Tell
 
 ## 📞 Información de Contacto
 
-- **Discussions**: https://github.com/ergrato-dev/bc-pytorch/discussions
 - **Issues**: https://github.com/ergrato-dev/bc-pytorch/issues
 - **Seguridad**: https://github.com/ergrato-dev/bc-pytorch/security/advisories/new
 

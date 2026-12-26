@@ -138,7 +138,6 @@ Para reportar violaciones al Código de Conducta:
 
 - 🚩 Casos sensibles: [formulario de abuso de GitHub](https://github.com/contact/report-abuse)
 - 🐛 Otros casos: [issue](https://github.com/ergrato-dev/bc-pytorch/issues), sin datos personales
-- 💬 Discussions (para temas generales): [GitHub Discussions](https://github.com/ergrato-dev/bc-pytorch/discussions)
 
 **Los issues son públicos: no incluyas datos personales.**
 

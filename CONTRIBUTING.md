@@ -455,7 +455,6 @@ Tu PR será revisado por los mantenedores. Esperamos:
 
 Si tienes dudas:
 
-- 💬 [GitHub Discussions](https://github.com/ergrato-dev/bc-pytorch/discussions)
 - 🐛 [GitHub Issues](https://github.com/ergrato-dev/bc-pytorch/issues)
 
 ---
