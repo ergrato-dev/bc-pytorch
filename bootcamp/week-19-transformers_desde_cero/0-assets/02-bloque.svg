@@ -1,0 +1,34 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="El bloque Transformer">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">El bloque Transformer</text>
+  <rect x="20" y="170" width="80" height="60" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="60" y="195" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">x</text>
+  <text x="60" y="215" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">[N, T, D]</text>
+  <line x1="102" y1="200" x2="145" y2="200" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="150" y="170" width="90" height="60" rx="6" fill="#16213e" stroke="#4a5568" stroke-width="2"/>
+  <text x="195" y="205" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Norma</text>
+  <line x1="242" y1="200" x2="260" y2="200" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="265" y="170" width="120" height="60" rx="6" fill="#16213e" stroke="#FFD43B" stroke-width="2"/>
+  <text x="325" y="195" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Atención</text>
+  <text x="325" y="215" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">causal</text>
+  <line x1="387" y1="200" x2="408" y2="200" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <text x="425" y="207" font-family="system-ui, sans-serif" font-size="24" fill="#48bb78" text-anchor="middle">+</text>
+  <path d="M 122 200 L 122 115 L 425 115 L 425 182" fill="none" stroke="#48bb78" stroke-width="2"/>
+  <text x="270" y="103" font-family="system-ui, sans-serif" font-size="14" fill="#48bb78" text-anchor="middle">atajo</text>
+  <line x1="440" y1="200" x2="460" y2="200" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="465" y="170" width="80" height="60" rx="6" fill="#16213e" stroke="#4a5568" stroke-width="2"/>
+  <text x="505" y="205" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Norma</text>
+  <line x1="547" y1="200" x2="565" y2="200" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="570" y="170" width="100" height="60" rx="6" fill="#16213e" stroke="#EE4C2C" stroke-width="2"/>
+  <text x="620" y="195" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Red</text>
+  <text x="620" y="215" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">×4 ancho</text>
+  <line x1="672" y1="200" x2="690" y2="200" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <text x="706" y="207" font-family="system-ui, sans-serif" font-size="24" fill="#48bb78" text-anchor="middle">+</text>
+  <path d="M 450 200 L 450 115 L 706 115 L 706 182" fill="none" stroke="#48bb78" stroke-width="2"/>
+  <text x="580" y="103" font-family="system-ui, sans-serif" font-size="14" fill="#48bb78" text-anchor="middle">atajo</text>
+  <line x1="720" y1="200" x2="780" y2="200" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <text x="325" y="265" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">mezcla posiciones</text>
+  <text x="620" y="265" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">cada posición sola</text>
+  <text x="400" y="345" font-family="system-ui, sans-serif" font-size="16" fill="#a0aec0" text-anchor="middle">Entra y sale la misma forma: se apilan los que quieras.</text>
+</svg>

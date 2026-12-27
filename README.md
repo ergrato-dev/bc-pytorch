@@ -18,7 +18,7 @@
 
 ---
 
-> 🚧 **En construcción: 18 de 24 semanas publicadas.** Hoy están disponibles las semanas 01 a 18: Python, NumPy, PyTorch, visión por computador y redes recurrentes. Ver el [estado por semana](bootcamp/README.md).
+> 🚧 **En construcción: 19 de 24 semanas publicadas.** Hoy están disponibles las semanas 01 a 19: Python, NumPy, PyTorch, visión por computador y redes recurrentes. Ver el [estado por semana](bootcamp/README.md).
 
 ## 📋 Descripción
 

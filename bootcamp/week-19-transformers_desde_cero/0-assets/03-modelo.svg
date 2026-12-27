@@ -1,0 +1,33 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="El modelo completo">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">El modelo completo</text>
+  <rect x="20" y="160" width="90" height="70" rx="6" fill="#16213e" stroke="#4a5568" stroke-width="2"/>
+  <text x="65" y="190" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Ids</text>
+  <text x="65" y="210" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">[N, T]</text>
+  <line x1="112" y1="195" x2="135" y2="195" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="140" y="160" width="130" height="70" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="205" y="190" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Símbolo +</text>
+  <text x="205" y="210" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">posición</text>
+  <line x1="272" y1="195" x2="295" y2="195" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="310" y="140" width="130" height="70" rx="6" fill="#16213e" stroke="#FFD43B" stroke-width="2"/>
+  <text x="375" y="180" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Bloque</text>
+  <rect x="305" y="150" width="130" height="70" rx="6" fill="#16213e" stroke="#FFD43B" stroke-width="2"/>
+  <text x="370" y="190" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Bloque</text>
+  <rect x="300" y="160" width="130" height="70" rx="6" fill="#16213e" stroke="#FFD43B" stroke-width="2"/>
+  <text x="365" y="190" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Bloque</text>
+  <text x="365" y="210" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">× L</text>
+  <line x1="442" y1="195" x2="465" y2="195" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="470" y="160" width="90" height="70" rx="6" fill="#16213e" stroke="#4a5568" stroke-width="2"/>
+  <text x="515" y="200" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Norma</text>
+  <line x1="562" y1="195" x2="585" y2="195" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="590" y="160" width="80" height="70" rx="6" fill="#16213e" stroke="#EE4C2C" stroke-width="2"/>
+  <text x="630" y="200" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Lineal</text>
+  <line x1="672" y1="195" x2="690" y2="195" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="695" y="160" width="90" height="70" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="740" y="190" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Puntajes</text>
+  <text x="740" y="210" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">[N, T, V]</text>
+  <path d="M 205 235 L 205 290 L 630 290 L 630 235" fill="none" stroke="#a0aec0" stroke-width="2"/>
+  <text x="418" y="312" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">la misma tabla para leer y escribir</text>
+  <text x="400" y="365" font-family="system-ui, sans-serif" font-size="16" fill="#a0aec0" text-anchor="middle">Cada posición predice el símbolo que sigue.</text>
+</svg>

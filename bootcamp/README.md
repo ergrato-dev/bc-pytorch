@@ -1,6 +1,6 @@
 # 🗓️ Semanas del bootcamp
 
-18 de 24 semanas publicadas. ✅ publicada · 🚧 pendiente. El temario de las semanas pendientes puede cambiar.
+19 de 24 semanas publicadas. ✅ publicada · 🚧 pendiente. El temario de las semanas pendientes puede cambiar.
 
 | Semana | Tema | Estado |
 |:------:|------|:------:|
@@ -22,7 +22,7 @@
 | [16](week-16-fine_tuning_modelos_de_vision/README.md) | [Fine-tuning de Modelos de Visión](week-16-fine_tuning_modelos_de_vision/README.md) | ✅ |
 | [17](week-17-rnn_lstm_y_gru/README.md) | [Secuencias con RNN, LSTM y GRU](week-17-rnn_lstm_y_gru/README.md) | ✅ |
 | [18](week-18-mecanismo_de_atencion/README.md) | [Mecanismo de Atención](week-18-mecanismo_de_atencion/README.md) | ✅ |
-| 19 | Transformers desde Cero | 🚧 |
+| [19](week-19-transformers_desde_cero/README.md) | [Transformers desde Cero](week-19-transformers_desde_cero/README.md) | ✅ |
 | 20 | Fine-tuning de Transformers con Hugging Face | 🚧 |
 | 21 | Optimización de Hiperparámetros | 🚧 |
 | 22 | Interpretabilidad y Visualización | 🚧 |

@@ -130,7 +130,7 @@ Referencia rápida: [glosario](5-glosario/glosario.md) · [cheat sheet](5-glosar
 
 | ⬅️ Anterior | 🏠 Índice | ➡️ Siguiente |
 |:---|:---:|---:|
-| [Week 17](../week-17-rnn_lstm_y_gru/README.md) | [Bootcamp](../README.md) | Week 19 |
+| [Week 17](../week-17-rnn_lstm_y_gru/README.md) | [Bootcamp](../README.md) | [Week 19](../week-19-transformers_desde_cero/README.md) |
 
 ---
 
