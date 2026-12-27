@@ -1,0 +1,33 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Por dentro de una LSTM">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Por dentro de una LSTM</text>
+  <rect x="130" y="80" width="540" height="250" rx="6" fill="#16213e" stroke="#4a5568" stroke-width="2"/>
+  <text x="65" y="130" font-family="system-ui, sans-serif" font-size="14" fill="#FFD43B" text-anchor="middle">c anterior</text>
+  <line x1="105" y1="125" x2="755" y2="125" stroke="#FFD43B" stroke-width="4" marker-end="url(#f)"/>
+  <text x="735" y="108" font-family="system-ui, sans-serif" font-size="14" fill="#FFD43B" text-anchor="middle">c nueva</text>
+  <circle cx="230" cy="125" r="18" fill="#16213e" stroke="#FFD43B" stroke-width="3"/>
+  <text x="230" y="132" font-family="system-ui, sans-serif" font-size="22" fill="#FFD43B" text-anchor="middle">×</text>
+  <circle cx="410" cy="125" r="18" fill="#16213e" stroke="#FFD43B" stroke-width="3"/>
+  <text x="410" y="132" font-family="system-ui, sans-serif" font-size="22" fill="#FFD43B" text-anchor="middle">+</text>
+  <rect x="170" y="200" width="120" height="60" rx="6" fill="#16213e" stroke="#EE4C2C" stroke-width="2"/>
+  <text x="230" y="225" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Olvido</text>
+  <text x="230" y="245" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">¿qué conservo?</text>
+  <line x1="230" y1="198" x2="230" y2="147" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="350" y="200" width="120" height="60" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="410" y="225" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Entrada</text>
+  <text x="410" y="245" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">¿qué guardo?</text>
+  <line x1="410" y1="198" x2="410" y2="147" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="530" y="200" width="120" height="60" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="590" y="225" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Salida</text>
+  <text x="590" y="245" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">¿qué muestro?</text>
+  <line x1="590" y1="127" x2="590" y2="196" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="652" y1="230" x2="755" y2="230" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <text x="735" y="218" font-family="system-ui, sans-serif" font-size="14" fill="#48bb78" text-anchor="middle">h nueva</text>
+  <text x="62" y="300" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">x, h anterior</text>
+  <path d="M 110 295 L 590 295" fill="none" stroke="#a0aec0" stroke-width="2"/>
+  <line x1="230" y1="295" x2="230" y2="264" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="410" y1="295" x2="410" y2="264" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="590" y1="295" x2="590" y2="264" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <text x="400" y="365" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">c nueva = olvido × c anterior + entrada × candidato</text>
+</svg>

@@ -80,9 +80,9 @@ Auditoría realizada el **26/12/2026** con `uv audit` (uv 0.13.7) contra **OSV**
 
 ---
 
-## 🚨 Auditoría CVE — Semanas 03 a 12 (26/12/2026)
+## 🚨 Auditoría CVE — Semanas 03 a 17 (26/12/2026)
 
-`uv audit` sobre los lockfiles de las semanas 03 y 04 (sin PyTorch) y 05 a 12 (con `torch==2.15.0` para CPU, 121 paquetes). Único hallazgo: GHSA-rr9w-vmjp-9cg9 en `pillow==13.0.0`, ya descrito arriba y sin versión corregida. `torch` no agrega vulnerabilidades conocidas.
+`uv audit` sobre los lockfiles de las semanas 03 y 04 (sin PyTorch) y 05 a 12 y 17 (con `torch==2.15.0` para CPU, 121 paquetes) y 13 a 16 (con `torchvision==0.29.2`, 123 paquetes). Único hallazgo: GHSA-rr9w-vmjp-9cg9 en `pillow==13.0.0`, ya descrito arriba y sin versión corregida. `torch` y `torchvision` no agregan vulnerabilidades conocidas.
 
 ---
 
@@ -130,8 +130,8 @@ Verificadas contra PyPI el 26/12/2026. Tabla de referencia para instructores al 
 
 | Paquete | Versión pineada | Notas |
 |---|---|---|
-| `torch` | `2.15.0` | Semanas 5-12: variante CPU. Semanas 13-24: imagen `pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime` |
-| `torchvision` | `0.29.2` | Compatible con torch 2.15.0 |
+| `torch` | `2.15.0` | Semanas 5-17: variante CPU. Semanas 18-24 (previsto): imagen `pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime` |
+| `torchvision` | `0.29.2` | Compatible con torch 2.15.0. Semanas 13-16: variante CPU |
 | `tensorboard` | `2.22.0` | |
 
 > ⚠️ Estas versiones deben **re-verificarse contra PyPI/Docker Hub** en el momento de crear el `pyproject.toml`/Dockerfile real de cada semana 5+ — el ecosistema PyTorch libera versiones frecuentemente y este documento puede quedar desactualizado. Ver procedimiento de actualización abajo.

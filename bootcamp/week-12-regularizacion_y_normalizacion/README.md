@@ -129,7 +129,7 @@ Referencia rápida: [glosario](5-glosario/glosario.md) · [cheat sheet](5-glosar
 
 | ⬅️ Anterior | 🏠 Índice | ➡️ Siguiente |
 |:---|:---:|---:|
-| [Week 11](../week-11-redes_neuronales_feedforward/README.md) | [Bootcamp](../README.md) | Week 13 |
+| [Week 11](../week-11-redes_neuronales_feedforward/README.md) | [Bootcamp](../README.md) | [Week 13](../week-13-convolutional_neural_networks/README.md) |
 
 ---
 

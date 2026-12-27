@@ -1,0 +1,63 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="De atrás hacia adelante">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">De atrás hacia adelante</text>
+  <text x="70" y="118" font-family="system-ui, sans-serif" font-size="15" fill="#a0aec0" text-anchor="middle">Sonda</text>
+  <rect x="130" y="90" width="98" height="46" rx="6" fill="#16213e" stroke="#4a5568" stroke-width="2"/>
+  <text x="179" y="118" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">conv1</text>
+  <rect x="235" y="90" width="98" height="46" rx="6" fill="#16213e" stroke="#4a5568" stroke-width="2"/>
+  <text x="284" y="118" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">etapa 1</text>
+  <rect x="340" y="90" width="98" height="46" rx="6" fill="#16213e" stroke="#4a5568" stroke-width="2"/>
+  <text x="389" y="118" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">etapa 2</text>
+  <rect x="445" y="90" width="98" height="46" rx="6" fill="#16213e" stroke="#4a5568" stroke-width="2"/>
+  <text x="494" y="118" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">etapa 3</text>
+  <rect x="550" y="90" width="98" height="46" rx="6" fill="#16213e" stroke="#4a5568" stroke-width="2"/>
+  <text x="599" y="118" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">etapa 4</text>
+  <rect x="655" y="90" width="98" height="46" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="704" y="118" font-family="system-ui, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">cabeza</text>
+  <text x="70" y="180" font-family="system-ui, sans-serif" font-size="15" fill="#a0aec0" text-anchor="middle">1 etapa</text>
+  <rect x="130" y="152" width="98" height="46" rx="6" fill="#16213e" stroke="#4a5568" stroke-width="2"/>
+  <text x="179" y="180" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">conv1</text>
+  <rect x="235" y="152" width="98" height="46" rx="6" fill="#16213e" stroke="#4a5568" stroke-width="2"/>
+  <text x="284" y="180" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">etapa 1</text>
+  <rect x="340" y="152" width="98" height="46" rx="6" fill="#16213e" stroke="#4a5568" stroke-width="2"/>
+  <text x="389" y="180" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">etapa 2</text>
+  <rect x="445" y="152" width="98" height="46" rx="6" fill="#16213e" stroke="#4a5568" stroke-width="2"/>
+  <text x="494" y="180" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">etapa 3</text>
+  <rect x="550" y="152" width="98" height="46" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="599" y="180" font-family="system-ui, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">etapa 4</text>
+  <rect x="655" y="152" width="98" height="46" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="704" y="180" font-family="system-ui, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">cabeza</text>
+  <text x="70" y="242" font-family="system-ui, sans-serif" font-size="15" fill="#a0aec0" text-anchor="middle">2 etapas</text>
+  <rect x="130" y="214" width="98" height="46" rx="6" fill="#16213e" stroke="#4a5568" stroke-width="2"/>
+  <text x="179" y="242" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">conv1</text>
+  <rect x="235" y="214" width="98" height="46" rx="6" fill="#16213e" stroke="#4a5568" stroke-width="2"/>
+  <text x="284" y="242" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">etapa 1</text>
+  <rect x="340" y="214" width="98" height="46" rx="6" fill="#16213e" stroke="#4a5568" stroke-width="2"/>
+  <text x="389" y="242" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">etapa 2</text>
+  <rect x="445" y="214" width="98" height="46" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="494" y="242" font-family="system-ui, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">etapa 3</text>
+  <rect x="550" y="214" width="98" height="46" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="599" y="242" font-family="system-ui, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">etapa 4</text>
+  <rect x="655" y="214" width="98" height="46" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="704" y="242" font-family="system-ui, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">cabeza</text>
+  <text x="70" y="304" font-family="system-ui, sans-serif" font-size="15" fill="#a0aec0" text-anchor="middle">Todo</text>
+  <rect x="130" y="276" width="98" height="46" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="179" y="304" font-family="system-ui, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">conv1</text>
+  <rect x="235" y="276" width="98" height="46" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="284" y="304" font-family="system-ui, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">etapa 1</text>
+  <rect x="340" y="276" width="98" height="46" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="389" y="304" font-family="system-ui, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">etapa 2</text>
+  <rect x="445" y="276" width="98" height="46" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="494" y="304" font-family="system-ui, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">etapa 3</text>
+  <rect x="550" y="276" width="98" height="46" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="599" y="304" font-family="system-ui, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">etapa 4</text>
+  <rect x="655" y="276" width="98" height="46" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="704" y="304" font-family="system-ui, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">cabeza</text>
+  <rect x="255" y="350" width="20" height="20" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="265" y="365" font-family="system-ui, sans-serif" font-size="15" fill="#e2e8f0" text-anchor="middle"></text>
+  <text x="285" y="366" font-family="system-ui, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="start">se entrena</text>
+  <rect x="425" y="350" width="20" height="20" rx="6" fill="#16213e" stroke="#4a5568" stroke-width="2"/>
+  <text x="435" y="365" font-family="system-ui, sans-serif" font-size="15" fill="#e2e8f0" text-anchor="middle"></text>
+  <text x="455" y="366" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="start">congelada</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Calentamiento y coseno">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Calentamiento y coseno</text>
+  <line x1="90" y1="320" x2="740" y2="320" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="90" y1="320" x2="90" y2="80" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <text x="410" y="372" font-family="system-ui, sans-serif" font-size="15" fill="#a0aec0" text-anchor="middle">paso</text>
+  <text x="50" y="200" font-family="system-ui, sans-serif" font-size="15" fill="#a0aec0" text-anchor="middle">tasa</text>
+  <path d="M 95 300 L 160 120 L 179.3 120.6 L 198.6 122.3 L 217.9 125.2 L 237.2 129.2 L 256.5 134.3 L 275.8 140.4 L 295.1 147.4 L 314.4 155.3 L 333.70000000000005 163.9 L 353 173.2 L 372.3 183.0 L 391.6 193.2 L 410.9 203.8 L 430.2 214.6 L 449.5 225.4 L 468.8 236.2 L 488.1 246.8 L 507.40000000000003 257.0 L 526.7 266.8 L 546 276.1 L 565.3 284.7 L 584.6 292.6 L 603.9000000000001 299.6 L 623.2 305.7 L 642.5 310.8 L 661.8 314.8 L 681.1 317.7 L 700.4 319.4 L 719.7 320.0" fill="none" stroke="#48bb78" stroke-width="3"/>
+  <line x1="160" y1="100" x2="160" y2="320" stroke="#FFD43B" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="127" y="345" font-family="system-ui, sans-serif" font-size="14" fill="#FFD43B" text-anchor="middle">sube</text>
+  <text x="440" y="345" font-family="system-ui, sans-serif" font-size="14" fill="#48bb78" text-anchor="middle">baja con coseno</text>
+  <text x="172" y="100" font-family="system-ui, sans-serif" font-size="14" fill="#FFD43B" text-anchor="start">tasa máxima</text>
+</svg>

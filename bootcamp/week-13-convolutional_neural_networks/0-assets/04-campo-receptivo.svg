@@ -1,0 +1,94 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Campo receptivo">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Campo receptivo</text>
+  <rect x="60" y="110" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="90" y="110" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="120" y="110" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="150" y="110" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="180" y="110" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="210" y="110" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="240" y="110" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="60" y="140" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="90" y="140" width="27" height="27" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <rect x="120" y="140" width="27" height="27" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <rect x="150" y="140" width="27" height="27" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <rect x="180" y="140" width="27" height="27" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <rect x="210" y="140" width="27" height="27" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <rect x="240" y="140" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="60" y="170" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="90" y="170" width="27" height="27" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <rect x="120" y="170" width="27" height="27" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <rect x="150" y="170" width="27" height="27" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <rect x="180" y="170" width="27" height="27" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <rect x="210" y="170" width="27" height="27" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <rect x="240" y="170" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="60" y="200" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="90" y="200" width="27" height="27" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <rect x="120" y="200" width="27" height="27" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <rect x="150" y="200" width="27" height="27" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <rect x="180" y="200" width="27" height="27" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <rect x="210" y="200" width="27" height="27" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <rect x="240" y="200" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="60" y="230" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="90" y="230" width="27" height="27" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <rect x="120" y="230" width="27" height="27" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <rect x="150" y="230" width="27" height="27" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <rect x="180" y="230" width="27" height="27" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <rect x="210" y="230" width="27" height="27" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <rect x="240" y="230" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="60" y="260" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="90" y="260" width="27" height="27" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <rect x="120" y="260" width="27" height="27" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <rect x="150" y="260" width="27" height="27" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <rect x="180" y="260" width="27" height="27" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <rect x="210" y="260" width="27" height="27" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <rect x="240" y="260" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="60" y="290" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="90" y="290" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="120" y="290" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="150" y="290" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="180" y="290" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="210" y="290" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="240" y="290" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <text x="164" y="345" font-family="system-ui, sans-serif" font-size="15" fill="#4299e1" text-anchor="middle">imagen: 5x5 píxeles</text>
+  <rect x="360" y="140" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="390" y="140" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="420" y="140" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="450" y="140" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="480" y="140" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="360" y="170" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="390" y="170" width="27" height="27" rx="3" fill="#FFD43B" stroke="#4a5568"/>
+  <rect x="420" y="170" width="27" height="27" rx="3" fill="#FFD43B" stroke="#4a5568"/>
+  <rect x="450" y="170" width="27" height="27" rx="3" fill="#FFD43B" stroke="#4a5568"/>
+  <rect x="480" y="170" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="360" y="200" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="390" y="200" width="27" height="27" rx="3" fill="#FFD43B" stroke="#4a5568"/>
+  <rect x="420" y="200" width="27" height="27" rx="3" fill="#FFD43B" stroke="#4a5568"/>
+  <rect x="450" y="200" width="27" height="27" rx="3" fill="#FFD43B" stroke="#4a5568"/>
+  <rect x="480" y="200" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="360" y="230" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="390" y="230" width="27" height="27" rx="3" fill="#FFD43B" stroke="#4a5568"/>
+  <rect x="420" y="230" width="27" height="27" rx="3" fill="#FFD43B" stroke="#4a5568"/>
+  <rect x="450" y="230" width="27" height="27" rx="3" fill="#FFD43B" stroke="#4a5568"/>
+  <rect x="480" y="230" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="360" y="260" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="390" y="260" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="420" y="260" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="450" y="260" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="480" y="260" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <text x="434" y="345" font-family="system-ui, sans-serif" font-size="15" fill="#FFD43B" text-anchor="middle">capa 1: 3x3 valores</text>
+  <rect x="630" y="170" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="660" y="170" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="690" y="170" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="630" y="200" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="660" y="200" width="27" height="27" rx="3" fill="#48bb78" stroke="#4a5568"/>
+  <rect x="690" y="200" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="630" y="230" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="660" y="230" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <rect x="690" y="230" width="27" height="27" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <text x="673" y="345" font-family="system-ui, sans-serif" font-size="15" fill="#48bb78" text-anchor="middle">capa 2: 1 valor</text>
+  <line x1="615" y1="213" x2="520" y2="213" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="345" y1="213" x2="280" y2="213" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <text x="400" y="380" font-family="system-ui, sans-serif" font-size="15" fill="#a0aec0" text-anchor="middle">Dos capas de 3x3 ven 5x5 píxeles de la imagen</text>
+</svg>

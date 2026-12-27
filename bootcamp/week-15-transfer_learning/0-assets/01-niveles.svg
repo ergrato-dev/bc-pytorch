@@ -1,0 +1,25 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="De lo general a lo específico">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">De lo general a lo específico</text>
+  <rect x="35" y="140" width="165" height="90" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="117.5" y="180" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Primeras capas</text>
+  <text x="117.5" y="200" font-family="system-ui, sans-serif" font-size="15" fill="#a0aec0" text-anchor="middle">bordes, colores</text>
+  <line x1="201" y1="185" x2="219" y2="185" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="222" y="140" width="165" height="90" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="304.5" y="180" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Capas medias</text>
+  <text x="304.5" y="200" font-family="system-ui, sans-serif" font-size="15" fill="#a0aec0" text-anchor="middle">texturas, patrones</text>
+  <line x1="388" y1="185" x2="406" y2="185" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="409" y="140" width="165" height="90" rx="6" fill="#16213e" stroke="#FFD43B" stroke-width="2"/>
+  <text x="491.5" y="180" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Últimas capas</text>
+  <text x="491.5" y="200" font-family="system-ui, sans-serif" font-size="15" fill="#a0aec0" text-anchor="middle">partes de objetos</text>
+  <line x1="575" y1="185" x2="593" y2="185" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="596" y="140" width="165" height="90" rx="6" fill="#16213e" stroke="#EE4C2C" stroke-width="2"/>
+  <text x="678.5" y="180" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Cabeza</text>
+  <text x="678.5" y="200" font-family="system-ui, sans-serif" font-size="15" fill="#a0aec0" text-anchor="middle">1000 clases</text>
+
+  <text x="210" y="280" font-family="system-ui, sans-serif" font-size="15" fill="#48bb78" text-anchor="middle">sirven en casi cualquier imagen</text>
+  <text x="490" y="280" font-family="system-ui, sans-serif" font-size="15" fill="#FFD43B" text-anchor="middle">depende del parecido</text>
+  <text x="678" y="280" font-family="system-ui, sans-serif" font-size="15" fill="#EE4C2C" text-anchor="middle">se reemplaza</text>
+  <text x="400" y="350" font-family="system-ui, sans-serif" font-size="16" fill="#a0aec0" text-anchor="middle">Transfer learning conserva el cuerpo y cambia la cabeza</text>
+</svg>

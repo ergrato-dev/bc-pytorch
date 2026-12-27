@@ -1,0 +1,27 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Los pasos de la imagen">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Los pasos de la imagen</text>
+  <rect x="25" y="150" width="128" height="80" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="89" y="185" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#e2e8f0" text-anchor="middle">640x480</text>
+  <text x="89" y="205" font-family="system-ui, sans-serif" font-size="15" fill="#a0aec0" text-anchor="middle">original</text>
+  <line x1="154" y1="190" x2="177" y2="190" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="180" y="150" width="128" height="80" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="244" y="185" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#e2e8f0" text-anchor="middle">341x256</text>
+  <text x="244" y="205" font-family="system-ui, sans-serif" font-size="15" fill="#a0aec0" text-anchor="middle">lado menor 256</text>
+  <line x1="309" y1="190" x2="332" y2="190" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="335" y="150" width="128" height="80" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="399" y="185" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#e2e8f0" text-anchor="middle">224x224</text>
+  <text x="399" y="205" font-family="system-ui, sans-serif" font-size="15" fill="#a0aec0" text-anchor="middle">recorte central</text>
+  <line x1="464" y1="190" x2="487" y2="190" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="490" y="150" width="128" height="80" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="554" y="185" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#e2e8f0" text-anchor="middle">0 a 1</text>
+  <text x="554" y="205" font-family="system-ui, sans-serif" font-size="15" fill="#a0aec0" text-anchor="middle">escalar</text>
+  <line x1="619" y1="190" x2="642" y2="190" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="645" y="150" width="128" height="80" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="709" y="185" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#e2e8f0" text-anchor="middle">media 0</text>
+  <text x="709" y="205" font-family="system-ui, sans-serif" font-size="15" fill="#a0aec0" text-anchor="middle">normalizar</text>
+
+  <text x="400" y="295" font-family="Courier New, monospace" font-size="14" fill="#FFD43B" text-anchor="middle">media = [0.485, 0.456, 0.406]   desviación = [0.229, 0.224, 0.225]</text>
+  <text x="400" y="345" font-family="system-ui, sans-serif" font-size="15" fill="#a0aec0" text-anchor="middle">Son los valores de ImageNet, no los de tus fotos</text>
+</svg>

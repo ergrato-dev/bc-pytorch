@@ -1,6 +1,6 @@
 # 🗓️ Semanas del bootcamp
 
-12 de 24 semanas publicadas. ✅ publicada · 🚧 pendiente. El temario de las semanas pendientes puede cambiar.
+17 de 24 semanas publicadas. ✅ publicada · 🚧 pendiente. El temario de las semanas pendientes puede cambiar.
 
 | Semana | Tema | Estado |
 |:------:|------|:------:|
@@ -16,11 +16,11 @@
 | [10](week-10-training_loops_y_evaluacion/README.md) | [Training Loops y Evaluación](week-10-training_loops_y_evaluacion/README.md) | ✅ |
 | [11](week-11-redes_neuronales_feedforward/README.md) | [Redes Neuronales Feedforward](week-11-redes_neuronales_feedforward/README.md) | ✅ |
 | [12](week-12-regularizacion_y_normalizacion/README.md) | [Regularización y Normalización](week-12-regularizacion_y_normalizacion/README.md) | ✅ |
-| 13 | Convolutional Neural Networks (CNNs) | 🚧 |
-| 14 | CNNs Avanzadas y Arquitecturas Modernas | 🚧 |
-| 15 | Transfer Learning | 🚧 |
-| 16 | Fine-tuning de Modelos de Visión | 🚧 |
-| 17 | Secuencias con RNN, LSTM y GRU | 🚧 |
+| [13](week-13-convolutional_neural_networks/README.md) | [Convolutional Neural Networks (CNNs)](week-13-convolutional_neural_networks/README.md) | ✅ |
+| [14](week-14-cnns_avanzadas_y_arquitecturas/README.md) | [CNNs Avanzadas y Arquitecturas Modernas](week-14-cnns_avanzadas_y_arquitecturas/README.md) | ✅ |
+| [15](week-15-transfer_learning/README.md) | [Transfer Learning](week-15-transfer_learning/README.md) | ✅ |
+| [16](week-16-fine_tuning_modelos_de_vision/README.md) | [Fine-tuning de Modelos de Visión](week-16-fine_tuning_modelos_de_vision/README.md) | ✅ |
+| [17](week-17-rnn_lstm_y_gru/README.md) | [Secuencias con RNN, LSTM y GRU](week-17-rnn_lstm_y_gru/README.md) | ✅ |
 | 18 | Mecanismo de Atención | 🚧 |
 | 19 | Transformers desde Cero | 🚧 |
 | 20 | Fine-tuning de Transformers con Hugging Face | 🚧 |

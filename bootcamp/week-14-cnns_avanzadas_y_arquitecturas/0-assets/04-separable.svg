@@ -1,0 +1,54 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Convolución separable">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Convolución separable</text>
+  <text x="180" y="90" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#4299e1" text-anchor="middle">1. En profundidad</text>
+  <text x="560" y="90" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#48bb78" text-anchor="middle">2. Puntual (1x1)</text>
+  <rect x="50" y="115" width="80" height="50" rx="6" fill="#16213e" stroke="#EE4C2C" stroke-width="2"/>
+  <text x="90" y="145" font-family="system-ui, sans-serif" font-size="13" fill="#e2e8f0" text-anchor="middle">canal</text>
+  <line x1="132" y1="140" x2="175" y2="140" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="180" y="115" width="60" height="50" rx="6" fill="#16213e" stroke="#EE4C2C" stroke-width="2"/>
+  <text x="210" y="145" font-family="Courier New, monospace" font-size="15" fill="#e2e8f0" text-anchor="middle">3x3</text>
+  <line x1="242" y1="140" x2="285" y2="140" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="290" y="115" width="80" height="50" rx="6" fill="#16213e" stroke="#EE4C2C" stroke-width="2"/>
+  <text x="330" y="145" font-family="system-ui, sans-serif" font-size="13" fill="#e2e8f0" text-anchor="middle">mapa</text>
+  <line x1="372" y1="140" x2="555" y2="130" stroke="#4a5568" stroke-width="1.5"/>
+  <line x1="372" y1="140" x2="555" y2="182" stroke="#4a5568" stroke-width="1.5"/>
+  <line x1="372" y1="140" x2="555" y2="234" stroke="#4a5568" stroke-width="1.5"/>
+  <line x1="372" y1="140" x2="555" y2="286" stroke="#4a5568" stroke-width="1.5"/>
+  <rect x="50" y="185" width="80" height="50" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="90" y="215" font-family="system-ui, sans-serif" font-size="13" fill="#e2e8f0" text-anchor="middle">canal</text>
+  <line x1="132" y1="210" x2="175" y2="210" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="180" y="185" width="60" height="50" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="210" y="215" font-family="Courier New, monospace" font-size="15" fill="#e2e8f0" text-anchor="middle">3x3</text>
+  <line x1="242" y1="210" x2="285" y2="210" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="290" y="185" width="80" height="50" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="330" y="215" font-family="system-ui, sans-serif" font-size="13" fill="#e2e8f0" text-anchor="middle">mapa</text>
+  <line x1="372" y1="210" x2="555" y2="130" stroke="#4a5568" stroke-width="1.5"/>
+  <line x1="372" y1="210" x2="555" y2="182" stroke="#4a5568" stroke-width="1.5"/>
+  <line x1="372" y1="210" x2="555" y2="234" stroke="#4a5568" stroke-width="1.5"/>
+  <line x1="372" y1="210" x2="555" y2="286" stroke="#4a5568" stroke-width="1.5"/>
+  <rect x="50" y="255" width="80" height="50" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="90" y="285" font-family="system-ui, sans-serif" font-size="13" fill="#e2e8f0" text-anchor="middle">canal</text>
+  <line x1="132" y1="280" x2="175" y2="280" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="180" y="255" width="60" height="50" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="210" y="285" font-family="Courier New, monospace" font-size="15" fill="#e2e8f0" text-anchor="middle">3x3</text>
+  <line x1="242" y1="280" x2="285" y2="280" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="290" y="255" width="80" height="50" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="330" y="285" font-family="system-ui, sans-serif" font-size="13" fill="#e2e8f0" text-anchor="middle">mapa</text>
+  <line x1="372" y1="280" x2="555" y2="130" stroke="#4a5568" stroke-width="1.5"/>
+  <line x1="372" y1="280" x2="555" y2="182" stroke="#4a5568" stroke-width="1.5"/>
+  <line x1="372" y1="280" x2="555" y2="234" stroke="#4a5568" stroke-width="1.5"/>
+  <line x1="372" y1="280" x2="555" y2="286" stroke="#4a5568" stroke-width="1.5"/>
+  <rect x="560" y="110" width="110" height="40" rx="6" fill="#16213e" stroke="#FFD43B" stroke-width="2"/>
+  <text x="615" y="135" font-family="system-ui, sans-serif" font-size="13" fill="#e2e8f0" text-anchor="middle">mezcla</text>
+  <rect x="560" y="162" width="110" height="40" rx="6" fill="#16213e" stroke="#FFD43B" stroke-width="2"/>
+  <text x="615" y="187" font-family="system-ui, sans-serif" font-size="13" fill="#e2e8f0" text-anchor="middle">mezcla</text>
+  <rect x="560" y="214" width="110" height="40" rx="6" fill="#16213e" stroke="#FFD43B" stroke-width="2"/>
+  <text x="615" y="239" font-family="system-ui, sans-serif" font-size="13" fill="#e2e8f0" text-anchor="middle">mezcla</text>
+  <rect x="560" y="266" width="110" height="40" rx="6" fill="#16213e" stroke="#FFD43B" stroke-width="2"/>
+  <text x="615" y="291" font-family="system-ui, sans-serif" font-size="13" fill="#e2e8f0" text-anchor="middle">mezcla</text>
+  <text x="210" y="350" font-family="system-ui, sans-serif" font-size="15" fill="#a0aec0" text-anchor="middle">busca patrones</text>
+  <text x="560" y="350" font-family="system-ui, sans-serif" font-size="15" fill="#a0aec0" text-anchor="middle">combina canales</text>
+  <text x="400" y="380" font-family="system-ui, sans-serif" font-size="15" fill="#FFD43B" text-anchor="middle">Casi 9 veces menos parámetros con kernels de 3x3</text>
+</svg>

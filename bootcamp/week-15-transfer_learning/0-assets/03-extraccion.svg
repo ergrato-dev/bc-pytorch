@@ -1,0 +1,23 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Extraer una vez, entrenar muchas">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Extraer una vez, entrenar muchas</text>
+  <rect x="35" y="150" width="110" height="80" rx="6" fill="#16213e" stroke="#a0aec0" stroke-width="2"/>
+  <text x="90" y="185" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Fotos</text>
+  <text x="90" y="205" font-family="system-ui, sans-serif" font-size="15" fill="#a0aec0" text-anchor="middle">N</text>
+  <line x1="147" y1="190" x2="193" y2="190" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="198" y="130" width="170" height="120" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="283" y="185" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Cuerpo</text>
+  <text x="283" y="205" font-family="system-ui, sans-serif" font-size="15" fill="#a0aec0" text-anchor="middle">congelado</text>
+  <line x1="370" y1="190" x2="416" y2="190" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="421" y="150" width="140" height="80" rx="6" fill="#16213e" stroke="#FFD43B" stroke-width="2"/>
+  <text x="491" y="185" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Vectores</text>
+  <text x="491" y="205" font-family="system-ui, sans-serif" font-size="15" fill="#a0aec0" text-anchor="middle">[N, 512]</text>
+  <line x1="563" y1="190" x2="609" y2="190" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="614" y="150" width="150" height="80" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="689" y="185" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Sonda lineal</text>
+  <text x="689" y="205" font-family="system-ui, sans-serif" font-size="15" fill="#a0aec0" text-anchor="middle">se entrena</text>
+  <text x="283" y="285" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#4299e1" text-anchor="middle">1 pasada</text>
+  <text x="689" y="285" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#48bb78" text-anchor="middle">200 pasos</text>
+  <text x="400" y="350" font-family="system-ui, sans-serif" font-size="15" fill="#a0aec0" text-anchor="middle">Los vectores se guardan: no hay que volver a pasar las fotos</text>
+</svg>

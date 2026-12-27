@@ -1,0 +1,37 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Una pieza nueva cada vez">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Una pieza nueva cada vez</text>
+  <line x1="60" y1="215" x2="750" y2="215" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <circle cx="110" cy="215" r="9" fill="#a0aec0"/>
+  <rect x="54" y="115" width="112" height="54" rx="6" fill="#16213e" stroke="#a0aec0" stroke-width="2"/>
+  <text x="110" y="137" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#e2e8f0" text-anchor="middle">LeNet</text>
+  <text x="110" y="157" font-family="system-ui, sans-serif" font-size="13" fill="#a0aec0" text-anchor="middle">conv + pooling</text>
+  <text x="110" y="245" font-family="system-ui, sans-serif" font-size="13" fill="#a0aec0" text-anchor="middle">1998</text>
+  <circle cx="225" cy="215" r="9" fill="#a0aec0"/>
+  <rect x="169" y="270" width="112" height="54" rx="6" fill="#16213e" stroke="#a0aec0" stroke-width="2"/>
+  <text x="225" y="292" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#e2e8f0" text-anchor="middle">AlexNet</text>
+  <text x="225" y="312" font-family="system-ui, sans-serif" font-size="13" fill="#a0aec0" text-anchor="middle">ReLU + GPU</text>
+  <text x="225" y="200" font-family="system-ui, sans-serif" font-size="13" fill="#a0aec0" text-anchor="middle">2012</text>
+  <circle cx="340" cy="215" r="9" fill="#4299e1"/>
+  <rect x="284" y="115" width="112" height="54" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="340" y="137" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#e2e8f0" text-anchor="middle">VGG</text>
+  <text x="340" y="157" font-family="system-ui, sans-serif" font-size="13" fill="#a0aec0" text-anchor="middle">solo 3x3</text>
+  <text x="340" y="245" font-family="system-ui, sans-serif" font-size="13" fill="#a0aec0" text-anchor="middle">2014</text>
+  <circle cx="455" cy="215" r="9" fill="#EE4C2C"/>
+  <rect x="399" y="270" width="112" height="54" rx="6" fill="#16213e" stroke="#EE4C2C" stroke-width="2"/>
+  <text x="455" y="292" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#e2e8f0" text-anchor="middle">ResNet</text>
+  <text x="455" y="312" font-family="system-ui, sans-serif" font-size="13" fill="#a0aec0" text-anchor="middle">atajos</text>
+  <text x="455" y="200" font-family="system-ui, sans-serif" font-size="13" fill="#a0aec0" text-anchor="middle">2015</text>
+  <circle cx="570" cy="215" r="9" fill="#48bb78"/>
+  <rect x="514" y="115" width="112" height="54" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="570" y="137" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#e2e8f0" text-anchor="middle">MobileNet</text>
+  <text x="570" y="157" font-family="system-ui, sans-serif" font-size="13" fill="#a0aec0" text-anchor="middle">separables</text>
+  <text x="570" y="245" font-family="system-ui, sans-serif" font-size="13" fill="#a0aec0" text-anchor="middle">2017</text>
+  <circle cx="685" cy="215" r="9" fill="#FFD43B"/>
+  <rect x="629" y="270" width="112" height="54" rx="6" fill="#16213e" stroke="#FFD43B" stroke-width="2"/>
+  <text x="685" y="292" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#e2e8f0" text-anchor="middle">ConvNeXt</text>
+  <text x="685" y="312" font-family="system-ui, sans-serif" font-size="13" fill="#a0aec0" text-anchor="middle">mezcla de ideas</text>
+  <text x="685" y="200" font-family="system-ui, sans-serif" font-size="13" fill="#a0aec0" text-anchor="middle">2022</text>
+  <text x="400" y="372" font-family="system-ui, sans-serif" font-size="15" fill="#a0aec0" text-anchor="middle">Los modelos actuales combinan casi todas estas piezas</text>
+</svg>

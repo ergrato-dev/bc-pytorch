@@ -15,11 +15,14 @@ y este proyecto adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 - [x] Contenido Week 05-07: tensores, autograd y `nn.Module`
 - [x] Contenido Week 08-10: resto de PyTorch Básico
 - [x] Contenido Week 11-12: redes feedforward, regularización y normalización
-- [ ] Contenido Week 13-16: resto de Redes Neuronales y Visión
-- [ ] Contenido Week 17-24: Secuencias, Transformers y Producción
+- [x] Contenido Week 13-16: redes convolucionales, arquitecturas, transfer learning y fine-tuning
+- [x] Contenido Week 17: secuencias con RNN, LSTM y GRU
+- [ ] Contenido Week 18-24: Atención, Transformers y Producción
 
 ### Completado Recientemente
 
+- ✅ 26/12/2026: semanas 13 a 17 completas: teoría, prácticas verificadas, proyecto por dominio, diagramas y entorno Docker
+- ✅ 26/12/2026: las semanas 13 a 17 también usan PyTorch para CPU; la imagen con CUDA queda prevista desde la 18
 - ✅ 26/12/2026: semanas 08 a 12 completas: teoría, prácticas verificadas, proyecto por dominio, diagramas y entorno Docker
 - ✅ 26/12/2026: las semanas 11 y 12 también usan PyTorch para CPU; la imagen con CUDA empieza en la 13
 - ✅ 26/12/2026: semanas 03 a 07 completas: teoría, prácticas verificadas, proyecto por dominio, diagramas y entorno Docker

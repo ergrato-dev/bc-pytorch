@@ -1,0 +1,106 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Una imagen es un tensor">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Una imagen es un tensor</text>
+  <rect x="110" y="110" width="39" height="39" rx="3" fill="#EE4C2C" stroke="#4a5568"/>
+  <text x="129.5" y="135" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">110</text>
+  <rect x="152" y="110" width="39" height="39" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <text x="171.5" y="135" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">163</text>
+  <rect x="194" y="110" width="39" height="39" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <text x="213.5" y="135" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">216</text>
+  <rect x="236" y="110" width="39" height="39" rx="3" fill="#EE4C2C" stroke="#4a5568"/>
+  <text x="255.5" y="135" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">13</text>
+  <rect x="110" y="152" width="39" height="39" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <text x="129.5" y="177" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">147</text>
+  <rect x="152" y="152" width="39" height="39" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <text x="171.5" y="177" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">200</text>
+  <rect x="194" y="152" width="39" height="39" rx="3" fill="#EE4C2C" stroke="#4a5568"/>
+  <text x="213.5" y="177" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">253</text>
+  <rect x="236" y="152" width="39" height="39" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <text x="255.5" y="177" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">50</text>
+  <rect x="110" y="194" width="39" height="39" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <text x="129.5" y="219" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">184</text>
+  <rect x="152" y="194" width="39" height="39" rx="3" fill="#EE4C2C" stroke="#4a5568"/>
+  <text x="171.5" y="219" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">237</text>
+  <rect x="194" y="194" width="39" height="39" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <text x="213.5" y="219" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">34</text>
+  <rect x="236" y="194" width="39" height="39" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <text x="255.5" y="219" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">87</text>
+  <rect x="110" y="236" width="39" height="39" rx="3" fill="#EE4C2C" stroke="#4a5568"/>
+  <text x="129.5" y="261" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">221</text>
+  <rect x="152" y="236" width="39" height="39" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <text x="171.5" y="261" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">18</text>
+  <rect x="194" y="236" width="39" height="39" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <text x="213.5" y="261" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">71</text>
+  <rect x="236" y="236" width="39" height="39" rx="3" fill="#EE4C2C" stroke="#4a5568"/>
+  <text x="255.5" y="261" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">124</text>
+  <text x="192" y="95" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#EE4C2C" text-anchor="middle">Canal R</text>
+  <rect x="300" y="110" width="39" height="39" rx="3" fill="#48bb78" stroke="#4a5568"/>
+  <text x="319.5" y="135" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">44</text>
+  <rect x="342" y="110" width="39" height="39" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <text x="361.5" y="135" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">97</text>
+  <rect x="384" y="110" width="39" height="39" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <text x="403.5" y="135" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">150</text>
+  <rect x="426" y="110" width="39" height="39" rx="3" fill="#48bb78" stroke="#4a5568"/>
+  <text x="445.5" y="135" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">203</text>
+  <rect x="300" y="152" width="39" height="39" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <text x="319.5" y="177" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">81</text>
+  <rect x="342" y="152" width="39" height="39" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <text x="361.5" y="177" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">134</text>
+  <rect x="384" y="152" width="39" height="39" rx="3" fill="#48bb78" stroke="#4a5568"/>
+  <text x="403.5" y="177" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">187</text>
+  <rect x="426" y="152" width="39" height="39" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <text x="445.5" y="177" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">240</text>
+  <rect x="300" y="194" width="39" height="39" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <text x="319.5" y="219" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">118</text>
+  <rect x="342" y="194" width="39" height="39" rx="3" fill="#48bb78" stroke="#4a5568"/>
+  <text x="361.5" y="219" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">171</text>
+  <rect x="384" y="194" width="39" height="39" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <text x="403.5" y="219" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">224</text>
+  <rect x="426" y="194" width="39" height="39" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <text x="445.5" y="219" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">21</text>
+  <rect x="300" y="236" width="39" height="39" rx="3" fill="#48bb78" stroke="#4a5568"/>
+  <text x="319.5" y="261" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">155</text>
+  <rect x="342" y="236" width="39" height="39" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <text x="361.5" y="261" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">208</text>
+  <rect x="384" y="236" width="39" height="39" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <text x="403.5" y="261" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">5</text>
+  <rect x="426" y="236" width="39" height="39" rx="3" fill="#48bb78" stroke="#4a5568"/>
+  <text x="445.5" y="261" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">58</text>
+  <text x="382" y="95" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#48bb78" text-anchor="middle">Canal G</text>
+  <rect x="490" y="110" width="39" height="39" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <text x="509.5" y="135" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">234</text>
+  <rect x="532" y="110" width="39" height="39" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <text x="551.5" y="135" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">31</text>
+  <rect x="574" y="110" width="39" height="39" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <text x="593.5" y="135" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">84</text>
+  <rect x="616" y="110" width="39" height="39" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <text x="635.5" y="135" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">137</text>
+  <rect x="490" y="152" width="39" height="39" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <text x="509.5" y="177" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">15</text>
+  <rect x="532" y="152" width="39" height="39" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <text x="551.5" y="177" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">68</text>
+  <rect x="574" y="152" width="39" height="39" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <text x="593.5" y="177" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">121</text>
+  <rect x="616" y="152" width="39" height="39" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <text x="635.5" y="177" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">174</text>
+  <rect x="490" y="194" width="39" height="39" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <text x="509.5" y="219" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">52</text>
+  <rect x="532" y="194" width="39" height="39" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <text x="551.5" y="219" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">105</text>
+  <rect x="574" y="194" width="39" height="39" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <text x="593.5" y="219" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">158</text>
+  <rect x="616" y="194" width="39" height="39" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <text x="635.5" y="219" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">211</text>
+  <rect x="490" y="236" width="39" height="39" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <text x="509.5" y="261" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">89</text>
+  <rect x="532" y="236" width="39" height="39" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <text x="551.5" y="261" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">142</text>
+  <rect x="574" y="236" width="39" height="39" rx="3" fill="#16213e" stroke="#4a5568"/>
+  <text x="593.5" y="261" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">195</text>
+  <rect x="616" y="236" width="39" height="39" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <text x="635.5" y="261" font-family="Courier New, monospace" font-size="16" fill="#e2e8f0" text-anchor="middle">248</text>
+  <text x="572" y="95" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#4299e1" text-anchor="middle">Canal B</text>
+  <text x="380" y="320" font-family="Courier New, monospace" font-size="20" fill="#FFD43B" text-anchor="middle">[3, 4, 4]   canales, alto, ancho</text>
+  <text x="400" y="360" font-family="system-ui, sans-serif" font-size="15" fill="#a0aec0" text-anchor="middle">Un lote agrega una dimensión al inicio: [N, 3, 4, 4]</text>
+</svg>

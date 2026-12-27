@@ -1,0 +1,16 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Curva de datos">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Curva de datos</text>
+  <line x1="90" y1="320" x2="740" y2="320" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="90" y1="320" x2="90" y2="80" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <text x="410" y="352" font-family="system-ui, sans-serif" font-size="15" fill="#a0aec0" text-anchor="middle">imágenes por clase</text>
+  <text x="48" y="200" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">calidad</text>
+  <path d="M 110 200 C 200 125, 330 112, 720 105" fill="none" stroke="#48bb78" stroke-width="3"/>
+  <path d="M 110 300 C 300 290, 420 170, 720 120" fill="none" stroke="#EE4C2C" stroke-width="3"/>
+  <text x="290" y="100" font-family="system-ui, sans-serif" font-size="15" fill="#48bb78" text-anchor="middle">con pesos entrenados</text>
+  <text x="400" y="260" font-family="system-ui, sans-serif" font-size="15" fill="#EE4C2C" text-anchor="middle">desde cero</text>
+  <line x1="170" y1="285" x2="170" y2="165" stroke="#FFD43B" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#f)"/>
+  <text x="182" y="232" font-family="system-ui, sans-serif" font-size="14" fill="#FFD43B" text-anchor="start">ventaja</text>
+  <text x="400" y="385" font-family="system-ui, sans-serif" font-size="13" fill="#a0aec0" text-anchor="middle">Esquema: mide la curva con tus propios datos</text>
+</svg>

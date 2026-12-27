@@ -1,0 +1,23 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cuello de botella">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Cuello de botella</text>
+  <rect x="60" y="110" width="70" height="180" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="95" y="310" font-family="Courier New, monospace" font-size="15" fill="#e2e8f0" text-anchor="middle">256</text>
+  <line x1="135" y1="200" x2="235" y2="200" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <text x="185" y="185" font-family="Courier New, monospace" font-size="15" fill="#FFD43B" text-anchor="middle">1x1</text>
+  <text x="185" y="225" font-family="system-ui, sans-serif" font-size="13" fill="#a0aec0" text-anchor="middle">reduce</text>
+  <rect x="240" y="170" width="70" height="60" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="275" y="310" font-family="Courier New, monospace" font-size="15" fill="#e2e8f0" text-anchor="middle">64</text>
+  <line x1="315" y1="200" x2="455" y2="200" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <text x="385" y="185" font-family="Courier New, monospace" font-size="15" fill="#FFD43B" text-anchor="middle">3x3</text>
+  <text x="385" y="225" font-family="system-ui, sans-serif" font-size="13" fill="#a0aec0" text-anchor="middle">procesa</text>
+  <rect x="460" y="170" width="70" height="60" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="495" y="310" font-family="Courier New, monospace" font-size="15" fill="#e2e8f0" text-anchor="middle">64</text>
+  <line x1="535" y1="200" x2="645" y2="200" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <text x="590" y="185" font-family="Courier New, monospace" font-size="15" fill="#FFD43B" text-anchor="middle">1x1</text>
+  <text x="590" y="225" font-family="system-ui, sans-serif" font-size="13" fill="#a0aec0" text-anchor="middle">expande</text>
+  <rect x="650" y="110" width="70" height="180" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="685" y="310" font-family="Courier New, monospace" font-size="15" fill="#e2e8f0" text-anchor="middle">256</text>
+  <text x="400" y="355" font-family="system-ui, sans-serif" font-size="15" fill="#48bb78" text-anchor="middle">La convolución costosa trabaja con 64 canales en vez de 256</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="¿Sigue siendo la misma clase?">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">¿Sigue siendo la misma clase?</text>
+  <rect x="330" y="75" width="140" height="48" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="400" y="104" font-family="system-ui, sans-serif" font-size="15" fill="#e2e8f0" text-anchor="middle">Foto original</text>
+  <text x="200" y="160" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#48bb78" text-anchor="middle">Conservan la clase</text>
+  <text x="600" y="160" font-family="system-ui, sans-serif" font-size="15" font-weight="bold" fill="#EE4C2C" text-anchor="middle">Pueden cambiarla</text>
+  <rect x="80" y="178" width="240" height="50" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="200" y="198" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Otro encuadre</text>
+  <text x="200" y="218" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">sin perder el objeto</text>
+  <rect x="80" y="238" width="240" height="50" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="200" y="258" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Otra luz</text>
+  <text x="200" y="278" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">brillo y contraste</text>
+  <rect x="80" y="298" width="240" height="50" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="200" y="318" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Giro pequeño</text>
+  <text x="200" y="338" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">cámara inclinada</text>
+  <rect x="480" y="178" width="240" height="50" rx="6" fill="#16213e" stroke="#EE4C2C" stroke-width="2"/>
+  <text x="600" y="198" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Recorte extremo</text>
+  <text x="600" y="218" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">el objeto desaparece</text>
+  <rect x="480" y="238" width="240" height="50" rx="6" fill="#16213e" stroke="#EE4C2C" stroke-width="2"/>
+  <text x="600" y="258" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Cambio de color</text>
+  <text x="600" y="278" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">si el color define la clase</text>
+  <rect x="480" y="298" width="240" height="50" rx="6" fill="#16213e" stroke="#EE4C2C" stroke-width="2"/>
+  <text x="600" y="318" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Espejo</text>
+  <text x="600" y="338" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">en textos y señales</text>
+  <text x="400" y="385" font-family="system-ui, sans-serif" font-size="15" fill="#a0aec0" text-anchor="middle">Dibuja 16 variaciones antes de entrenar</text>
+</svg>
