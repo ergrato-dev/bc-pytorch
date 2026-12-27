@@ -1,0 +1,78 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dos máscaras">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Dos máscaras</text>
+  <text x="210" y="85" font-family="system-ui, sans-serif" font-size="18" fill="#e2e8f0" text-anchor="middle">Relleno</text>
+  <text x="590" y="85" font-family="system-ui, sans-serif" font-size="18" fill="#e2e8f0" text-anchor="middle">Causal</text>
+  <rect x="110" y="110" width="50" height="40" rx="3" fill="#48bb78" stroke="#4a5568"/>
+  <text x="135" y="135" font-family="system-ui, sans-serif" font-size="14" fill="#1a1a2e" text-anchor="middle">sí</text>
+  <rect x="160" y="110" width="50" height="40" rx="3" fill="#48bb78" stroke="#4a5568"/>
+  <text x="185" y="135" font-family="system-ui, sans-serif" font-size="14" fill="#1a1a2e" text-anchor="middle">sí</text>
+  <rect x="210" y="110" width="50" height="40" rx="3" fill="#48bb78" stroke="#4a5568"/>
+  <text x="235" y="135" font-family="system-ui, sans-serif" font-size="14" fill="#1a1a2e" text-anchor="middle">sí</text>
+  <rect x="260" y="110" width="50" height="40" rx="3" fill="#4a5568" stroke="#4a5568"/>
+  <text x="285" y="135" font-family="system-ui, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">no</text>
+  <rect x="110" y="150" width="50" height="40" rx="3" fill="#48bb78" stroke="#4a5568"/>
+  <text x="135" y="175" font-family="system-ui, sans-serif" font-size="14" fill="#1a1a2e" text-anchor="middle">sí</text>
+  <rect x="160" y="150" width="50" height="40" rx="3" fill="#48bb78" stroke="#4a5568"/>
+  <text x="185" y="175" font-family="system-ui, sans-serif" font-size="14" fill="#1a1a2e" text-anchor="middle">sí</text>
+  <rect x="210" y="150" width="50" height="40" rx="3" fill="#48bb78" stroke="#4a5568"/>
+  <text x="235" y="175" font-family="system-ui, sans-serif" font-size="14" fill="#1a1a2e" text-anchor="middle">sí</text>
+  <rect x="260" y="150" width="50" height="40" rx="3" fill="#4a5568" stroke="#4a5568"/>
+  <text x="285" y="175" font-family="system-ui, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">no</text>
+  <rect x="110" y="190" width="50" height="40" rx="3" fill="#48bb78" stroke="#4a5568"/>
+  <text x="135" y="215" font-family="system-ui, sans-serif" font-size="14" fill="#1a1a2e" text-anchor="middle">sí</text>
+  <rect x="160" y="190" width="50" height="40" rx="3" fill="#48bb78" stroke="#4a5568"/>
+  <text x="185" y="215" font-family="system-ui, sans-serif" font-size="14" fill="#1a1a2e" text-anchor="middle">sí</text>
+  <rect x="210" y="190" width="50" height="40" rx="3" fill="#48bb78" stroke="#4a5568"/>
+  <text x="235" y="215" font-family="system-ui, sans-serif" font-size="14" fill="#1a1a2e" text-anchor="middle">sí</text>
+  <rect x="260" y="190" width="50" height="40" rx="3" fill="#4a5568" stroke="#4a5568"/>
+  <text x="285" y="215" font-family="system-ui, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">no</text>
+  <rect x="110" y="230" width="50" height="40" rx="3" fill="#48bb78" stroke="#4a5568"/>
+  <text x="135" y="255" font-family="system-ui, sans-serif" font-size="14" fill="#1a1a2e" text-anchor="middle">sí</text>
+  <rect x="160" y="230" width="50" height="40" rx="3" fill="#48bb78" stroke="#4a5568"/>
+  <text x="185" y="255" font-family="system-ui, sans-serif" font-size="14" fill="#1a1a2e" text-anchor="middle">sí</text>
+  <rect x="210" y="230" width="50" height="40" rx="3" fill="#48bb78" stroke="#4a5568"/>
+  <text x="235" y="255" font-family="system-ui, sans-serif" font-size="14" fill="#1a1a2e" text-anchor="middle">sí</text>
+  <rect x="260" y="230" width="50" height="40" rx="3" fill="#4a5568" stroke="#4a5568"/>
+  <text x="285" y="255" font-family="system-ui, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">no</text>
+  <text x="135" y="292" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">la</text>
+  <text x="185" y="292" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">tela</text>
+  <text x="235" y="292" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">mal</text>
+  <text x="285" y="292" font-family="system-ui, sans-serif" font-size="14" fill="#EE4C2C" text-anchor="middle">[0]</text>
+  <rect x="490" y="110" width="50" height="40" rx="3" fill="#48bb78" stroke="#4a5568"/>
+  <text x="515" y="135" font-family="system-ui, sans-serif" font-size="14" fill="#1a1a2e" text-anchor="middle">sí</text>
+  <rect x="540" y="110" width="50" height="40" rx="3" fill="#4a5568" stroke="#4a5568"/>
+  <text x="565" y="135" font-family="system-ui, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">no</text>
+  <rect x="590" y="110" width="50" height="40" rx="3" fill="#4a5568" stroke="#4a5568"/>
+  <text x="615" y="135" font-family="system-ui, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">no</text>
+  <rect x="640" y="110" width="50" height="40" rx="3" fill="#4a5568" stroke="#4a5568"/>
+  <text x="665" y="135" font-family="system-ui, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">no</text>
+  <rect x="490" y="150" width="50" height="40" rx="3" fill="#48bb78" stroke="#4a5568"/>
+  <text x="515" y="175" font-family="system-ui, sans-serif" font-size="14" fill="#1a1a2e" text-anchor="middle">sí</text>
+  <rect x="540" y="150" width="50" height="40" rx="3" fill="#48bb78" stroke="#4a5568"/>
+  <text x="565" y="175" font-family="system-ui, sans-serif" font-size="14" fill="#1a1a2e" text-anchor="middle">sí</text>
+  <rect x="590" y="150" width="50" height="40" rx="3" fill="#4a5568" stroke="#4a5568"/>
+  <text x="615" y="175" font-family="system-ui, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">no</text>
+  <rect x="640" y="150" width="50" height="40" rx="3" fill="#4a5568" stroke="#4a5568"/>
+  <text x="665" y="175" font-family="system-ui, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">no</text>
+  <rect x="490" y="190" width="50" height="40" rx="3" fill="#48bb78" stroke="#4a5568"/>
+  <text x="515" y="215" font-family="system-ui, sans-serif" font-size="14" fill="#1a1a2e" text-anchor="middle">sí</text>
+  <rect x="540" y="190" width="50" height="40" rx="3" fill="#48bb78" stroke="#4a5568"/>
+  <text x="565" y="215" font-family="system-ui, sans-serif" font-size="14" fill="#1a1a2e" text-anchor="middle">sí</text>
+  <rect x="590" y="190" width="50" height="40" rx="3" fill="#48bb78" stroke="#4a5568"/>
+  <text x="615" y="215" font-family="system-ui, sans-serif" font-size="14" fill="#1a1a2e" text-anchor="middle">sí</text>
+  <rect x="640" y="190" width="50" height="40" rx="3" fill="#4a5568" stroke="#4a5568"/>
+  <text x="665" y="215" font-family="system-ui, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">no</text>
+  <rect x="490" y="230" width="50" height="40" rx="3" fill="#48bb78" stroke="#4a5568"/>
+  <text x="515" y="255" font-family="system-ui, sans-serif" font-size="14" fill="#1a1a2e" text-anchor="middle">sí</text>
+  <rect x="540" y="230" width="50" height="40" rx="3" fill="#48bb78" stroke="#4a5568"/>
+  <text x="565" y="255" font-family="system-ui, sans-serif" font-size="14" fill="#1a1a2e" text-anchor="middle">sí</text>
+  <rect x="590" y="230" width="50" height="40" rx="3" fill="#48bb78" stroke="#4a5568"/>
+  <text x="615" y="255" font-family="system-ui, sans-serif" font-size="14" fill="#1a1a2e" text-anchor="middle">sí</text>
+  <rect x="640" y="230" width="50" height="40" rx="3" fill="#48bb78" stroke="#4a5568"/>
+  <text x="665" y="255" font-family="system-ui, sans-serif" font-size="14" fill="#1a1a2e" text-anchor="middle">sí</text>
+  <text x="590" y="292" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">Cada paso ve hasta sí mismo</text>
+  <text x="400" y="340" font-family="system-ui, sans-serif" font-size="16" fill="#a0aec0" text-anchor="middle">Fila: quién mira. Columna: a quién mira.</text>
+  <text x="400" y="370" font-family="system-ui, sans-serif" font-size="16" fill="#FFD43B" text-anchor="middle">Lo prohibido recibe -inf antes de softmax.</text>
+</svg>

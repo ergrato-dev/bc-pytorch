@@ -1,0 +1,41 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Palabra más posición">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Palabra más posición</text>
+  <text x="110" y="135" font-family="system-ui, sans-serif" font-size="16" fill="#a0aec0" text-anchor="end">Palabra</text>
+  <text x="110" y="215" font-family="system-ui, sans-serif" font-size="16" fill="#a0aec0" text-anchor="end">Posición</text>
+  <text x="110" y="315" font-family="system-ui, sans-serif" font-size="16" fill="#a0aec0" text-anchor="end">Entrada</text>
+  <rect x="140" y="105" width="140" height="50" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <text x="210" y="135" font-family="system-ui, sans-serif" font-size="14" fill="#1a1a2e" text-anchor="middle">la</text>
+  <rect x="300" y="105" width="140" height="50" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <text x="370" y="135" font-family="system-ui, sans-serif" font-size="14" fill="#1a1a2e" text-anchor="middle">tela</text>
+  <rect x="460" y="105" width="140" height="50" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <text x="530" y="135" font-family="system-ui, sans-serif" font-size="14" fill="#1a1a2e" text-anchor="middle">muy</text>
+  <rect x="620" y="105" width="140" height="50" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <text x="690" y="135" font-family="system-ui, sans-serif" font-size="14" fill="#1a1a2e" text-anchor="middle">mal</text>
+  <text x="210" y="177" font-family="system-ui, sans-serif" font-size="20" fill="#e2e8f0" text-anchor="middle">+</text>
+  <text x="370" y="177" font-family="system-ui, sans-serif" font-size="20" fill="#e2e8f0" text-anchor="middle">+</text>
+  <text x="530" y="177" font-family="system-ui, sans-serif" font-size="20" fill="#e2e8f0" text-anchor="middle">+</text>
+  <text x="690" y="177" font-family="system-ui, sans-serif" font-size="20" fill="#e2e8f0" text-anchor="middle">+</text>
+  <rect x="140" y="185" width="140" height="50" rx="3" fill="#FFD43B" stroke="#4a5568"/>
+  <text x="210" y="215" font-family="system-ui, sans-serif" font-size="14" fill="#1a1a2e" text-anchor="middle">lugar 0</text>
+  <rect x="300" y="185" width="140" height="50" rx="3" fill="#FFD43B" stroke="#4a5568"/>
+  <text x="370" y="215" font-family="system-ui, sans-serif" font-size="14" fill="#1a1a2e" text-anchor="middle">lugar 1</text>
+  <rect x="460" y="185" width="140" height="50" rx="3" fill="#FFD43B" stroke="#4a5568"/>
+  <text x="530" y="215" font-family="system-ui, sans-serif" font-size="14" fill="#1a1a2e" text-anchor="middle">lugar 2</text>
+  <rect x="620" y="185" width="140" height="50" rx="3" fill="#FFD43B" stroke="#4a5568"/>
+  <text x="690" y="215" font-family="system-ui, sans-serif" font-size="14" fill="#1a1a2e" text-anchor="middle">lugar 3</text>
+  <line x1="210" y1="240" x2="210" y2="280" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="370" y1="240" x2="370" y2="280" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="530" y1="240" x2="530" y2="280" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="690" y1="240" x2="690" y2="280" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="140" y="285" width="140" height="50" rx="3" fill="#48bb78" stroke="#4a5568"/>
+  <text x="210" y="315" font-family="system-ui, sans-serif" font-size="14" fill="#1a1a2e" text-anchor="middle">la en 0</text>
+  <rect x="300" y="285" width="140" height="50" rx="3" fill="#48bb78" stroke="#4a5568"/>
+  <text x="370" y="315" font-family="system-ui, sans-serif" font-size="14" fill="#1a1a2e" text-anchor="middle">tela en 1</text>
+  <rect x="460" y="285" width="140" height="50" rx="3" fill="#48bb78" stroke="#4a5568"/>
+  <text x="530" y="315" font-family="system-ui, sans-serif" font-size="14" fill="#1a1a2e" text-anchor="middle">muy en 2</text>
+  <rect x="620" y="285" width="140" height="50" rx="3" fill="#48bb78" stroke="#4a5568"/>
+  <text x="690" y="315" font-family="system-ui, sans-serif" font-size="14" fill="#1a1a2e" text-anchor="middle">mal en 3</text>
+  <text x="400" y="375" font-family="system-ui, sans-serif" font-size="16" fill="#a0aec0" text-anchor="middle">Sin la fila amarilla, el orden se pierde.</text>
+</svg>

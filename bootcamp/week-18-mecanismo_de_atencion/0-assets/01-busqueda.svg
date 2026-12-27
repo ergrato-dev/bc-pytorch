@@ -1,0 +1,39 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Una búsqueda suave">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Una búsqueda suave</text>
+  <rect x="40" y="170" width="150" height="60" rx="6" fill="#16213e" stroke="#FFD43B" stroke-width="2"/>
+  <text x="115" y="195" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Consulta</text>
+  <text x="115" y="215" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">busco algo formal</text>
+  <rect x="270" y="80" width="170" height="50" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="355" y="100" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Clave: camisa</text>
+  <text x="355" y="120" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">formal</text>
+  <rect x="270" y="175" width="170" height="50" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="355" y="195" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Clave: buzo</text>
+  <text x="355" y="215" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">abrigo</text>
+  <rect x="270" y="270" width="170" height="50" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="355" y="290" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Clave: saco</text>
+  <text x="355" y="310" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">formal y abrigo</text>
+  <line x1="192" y1="190" x2="264" y2="110" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="192" y1="200" x2="264" y2="200" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="192" y1="210" x2="264" y2="292" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <text x="485" y="109" font-family="system-ui, sans-serif" font-size="18" fill="#48bb78" text-anchor="middle">0.49</text>
+  <text x="485" y="204" font-family="system-ui, sans-serif" font-size="18" fill="#EE4C2C" text-anchor="middle">0.02</text>
+  <text x="485" y="299" font-family="system-ui, sans-serif" font-size="18" fill="#48bb78" text-anchor="middle">0.49</text>
+  <rect x="530" y="80" width="100" height="50" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="580" y="100" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Valor</text>
+  <text x="580" y="120" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">60</text>
+  <rect x="530" y="175" width="100" height="50" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="580" y="195" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Valor</text>
+  <text x="580" y="215" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">80</text>
+  <rect x="530" y="270" width="100" height="50" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="580" y="290" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Valor</text>
+  <text x="580" y="310" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">200</text>
+  <line x1="632" y1="105" x2="685" y2="180" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="632" y1="200" x2="681" y2="200" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <line x1="632" y1="295" x2="685" y2="220" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="687" y="170" width="90" height="60" rx="6" fill="#16213e" stroke="#FFD43B" stroke-width="2"/>
+  <text x="732" y="195" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Mezcla</text>
+  <text x="732" y="215" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">128.8</text>
+  <text x="400" y="370" font-family="system-ui, sans-serif" font-size="16" fill="#a0aec0" text-anchor="middle">Los pesos suman 1. Lo que más se parece a la consulta aporta más.</text>
+</svg>

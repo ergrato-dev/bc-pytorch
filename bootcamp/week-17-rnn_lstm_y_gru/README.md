@@ -131,7 +131,7 @@ Referencia rápida: [glosario](5-glosario/glosario.md) · [cheat sheet](5-glosar
 
 | ⬅️ Anterior | 🏠 Índice | ➡️ Siguiente |
 |:---|:---:|---:|
-| [Week 16](../week-16-fine_tuning_modelos_de_vision/README.md) | [Bootcamp](../README.md) | Week 18 |
+| [Week 16](../week-16-fine_tuning_modelos_de_vision/README.md) | [Bootcamp](../README.md) | [Week 18](../week-18-mecanismo_de_atencion/README.md) |
 
 ---
 
