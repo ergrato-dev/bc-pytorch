@@ -134,7 +134,7 @@ Referencia rápida: [glosario](5-glosario/glosario.md) · [cheat sheet](5-glosar
 
 | ⬅️ Anterior | 🏠 Índice | ➡️ Siguiente |
 |:---|:---:|---:|
-| [Week 18](../week-18-mecanismo_de_atencion/README.md) | [Bootcamp](../README.md) | Week 20 |
+| [Week 18](../week-18-mecanismo_de_atencion/README.md) | [Bootcamp](../README.md) | [Week 20](../week-20-fine_tuning_con_hugging_face/README.md) |
 
 ---
 

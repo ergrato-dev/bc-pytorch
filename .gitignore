@@ -90,6 +90,7 @@ data/
 datasets/
 *.csv
 *.tsv
+!bootcamp/**/2-practicas/datos/*.tsv
 *.json
 *.jsonl
 *.parquet
