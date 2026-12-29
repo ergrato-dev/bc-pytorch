@@ -18,7 +18,7 @@
 
 ---
 
-> 🚧 **Under construction: 20 of 24 weeks published.** Weeks 01 to 20 are available today: Python, NumPy, PyTorch, computer vision and recurrent networks. See the [status by week](bootcamp/README.md).
+> 🚧 **Under construction: 21 of 24 weeks published.** Weeks 01 to 21 are available today: Python, NumPy, PyTorch, computer vision and recurrent networks. See the [status by week](bootcamp/README.md).
 
 ## 📋 Description
 

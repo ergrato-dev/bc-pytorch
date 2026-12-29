@@ -1,0 +1,20 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="La tasa de aprendizaje">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">La tasa de aprendizaje</text>
+  <path d="M 110 320 L 740 320" fill="none" stroke="#4a5568" stroke-width="2"/>
+  <path d="M 110 320 L 110 80" fill="none" stroke="#4a5568" stroke-width="2"/>
+  <rect x="362" y="85" width="126" height="234" fill="#1f3b34"/>
+  <path d="M 125 295 L 183 288 L 241 247 L 299 163 L 357 114 L 415 105 L 473 105 L 531 112 L 589 176 L 647 298 L 705 298" fill="none" stroke="#4299e1" stroke-width="4"/>
+  <text x="425" y="78" font-family="system-ui, sans-serif" font-size="14" fill="#48bb78" text-anchor="middle">zona buena</text>
+  <text x="125" y="345" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">1e-5</text>
+  <text x="241" y="345" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">1e-4</text>
+  <text x="357" y="345" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">1e-3</text>
+  <text x="473" y="345" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">1e-2</text>
+  <text x="589" y="345" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">1e-1</text>
+  <text x="705" y="345" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">1</text>
+  <text x="180" y="225" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">no alcanza</text>
+  <text x="690" y="225" font-family="system-ui, sans-serif" font-size="14" fill="#EE4C2C" text-anchor="middle">diverge</text>
+  <text x="60" y="200" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">Exactitud</text>
+  <text x="400" y="380" font-family="system-ui, sans-serif" font-size="16" fill="#a0aec0" text-anchor="middle">Escala logarítmica: cada marca multiplica por 10.</text>
+</svg>

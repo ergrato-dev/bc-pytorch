@@ -1,0 +1,43 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Nueve intentos">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Nueve intentos</text>
+  <text x="220" y="85" font-family="system-ui, sans-serif" font-size="18" fill="#e2e8f0" text-anchor="middle">Rejilla</text>
+  <text x="580" y="85" font-family="system-ui, sans-serif" font-size="18" fill="#e2e8f0" text-anchor="middle">Al azar</text>
+  <path d="M 110 100 L 110 300 L 330 300" fill="none" stroke="#4a5568" stroke-width="2"/>
+  <path d="M 470 100 L 470 300 L 690 300" fill="none" stroke="#4a5568" stroke-width="2"/>
+  <path d="M 150 300 L 150 312" fill="none" stroke="#EE4C2C" stroke-width="4"/>
+  <rect x="143" y="133" width="14" height="14" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <rect x="143" y="193" width="14" height="14" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <rect x="143" y="253" width="14" height="14" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <path d="M 220 300 L 220 312" fill="none" stroke="#EE4C2C" stroke-width="4"/>
+  <rect x="213" y="133" width="14" height="14" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <rect x="213" y="193" width="14" height="14" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <rect x="213" y="253" width="14" height="14" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <path d="M 290 300 L 290 312" fill="none" stroke="#EE4C2C" stroke-width="4"/>
+  <rect x="283" y="133" width="14" height="14" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <rect x="283" y="193" width="14" height="14" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <rect x="283" y="253" width="14" height="14" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <path d="M 490 300 L 490 312" fill="none" stroke="#48bb78" stroke-width="4"/>
+  <rect x="483" y="203" width="14" height="14" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <path d="M 512 300 L 512 312" fill="none" stroke="#48bb78" stroke-width="4"/>
+  <rect x="505" y="123" width="14" height="14" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <path d="M 535 300 L 535 312" fill="none" stroke="#48bb78" stroke-width="4"/>
+  <rect x="528" y="258" width="14" height="14" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <path d="M 556 300 L 556 312" fill="none" stroke="#48bb78" stroke-width="4"/>
+  <rect x="549" y="158" width="14" height="14" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <path d="M 580 300 L 580 312" fill="none" stroke="#48bb78" stroke-width="4"/>
+  <rect x="573" y="228" width="14" height="14" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <path d="M 603 300 L 603 312" fill="none" stroke="#48bb78" stroke-width="4"/>
+  <rect x="596" y="113" width="14" height="14" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <path d="M 626 300 L 626 312" fill="none" stroke="#48bb78" stroke-width="4"/>
+  <rect x="619" y="183" width="14" height="14" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <path d="M 650 300 L 650 312" fill="none" stroke="#48bb78" stroke-width="4"/>
+  <rect x="643" y="268" width="14" height="14" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <path d="M 672 300 L 672 312" fill="none" stroke="#48bb78" stroke-width="4"/>
+  <rect x="665" y="143" width="14" height="14" rx="3" fill="#4299e1" stroke="#4a5568"/>
+  <text x="220" y="335" font-family="system-ui, sans-serif" font-size="14" fill="#EE4C2C" text-anchor="middle">3 tasas distintas</text>
+  <text x="580" y="335" font-family="system-ui, sans-serif" font-size="14" fill="#48bb78" text-anchor="middle">9 tasas distintas</text>
+  <text x="60" y="200" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">Dropout</text>
+  <text x="400" y="375" font-family="system-ui, sans-serif" font-size="16" fill="#a0aec0" text-anchor="middle">Si solo importa la tasa, la rejilla desperdicia 6 intentos.</text>
+</svg>

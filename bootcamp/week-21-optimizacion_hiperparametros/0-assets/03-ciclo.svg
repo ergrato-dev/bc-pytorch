@@ -1,0 +1,20 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cómo busca Optuna">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Cómo busca Optuna</text>
+  <rect x="60" y="130" width="170" height="70" rx="6" fill="#16213e" stroke="#FFD43B" stroke-width="2"/>
+  <text x="145" y="160" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Método TPE</text>
+  <text x="145" y="180" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">propone valores</text>
+  <line x1="232" y1="165" x2="305" y2="165" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="310" y="130" width="170" height="70" rx="6" fill="#16213e" stroke="#4299e1" stroke-width="2"/>
+  <text x="395" y="160" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Tu objetivo</text>
+  <text x="395" y="180" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">entrena y mide</text>
+  <line x1="482" y1="165" x2="555" y2="165" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="560" y="130" width="170" height="70" rx="6" fill="#16213e" stroke="#48bb78" stroke-width="2"/>
+  <text x="645" y="160" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Historial</text>
+  <text x="645" y="180" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">config y resultado</text>
+  <path d="M 645 202 L 645 270 L 145 270 L 145 205" fill="none" stroke="#48bb78" stroke-width="2"/>
+  <text x="395" y="262" font-family="system-ui, sans-serif" font-size="14" fill="#48bb78" text-anchor="middle">lo aprendido guía el siguiente intento</text>
+  <text x="400" y="330" font-family="system-ui, sans-serif" font-size="16" fill="#a0aec0" text-anchor="middle">Optuna no ve tu red: solo ve configuraciones y números.</text>
+  <text x="400" y="360" font-family="system-ui, sans-serif" font-size="16" fill="#FFD43B" text-anchor="middle">Los primeros 10 intentos son al azar.</text>
+</svg>
