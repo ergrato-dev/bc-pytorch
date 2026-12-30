@@ -1,0 +1,29 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cuánto ahorra la red frente a la línea base">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect x="0" y="0" width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Cuánto ahorra la red frente a la línea base</text>
+  <path d="M 110 290 L 690 290" stroke="#4a5568" stroke-width="2"/>
+  <path d="M 150 285 L 150 295" stroke="#a0aec0" stroke-width="2"/>
+  <text x="150" y="317" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">0.00</text>
+  <path d="M 250 285 L 250 295" stroke="#a0aec0" stroke-width="2"/>
+  <text x="250" y="317" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">0.05</text>
+  <path d="M 350 285 L 350 295" stroke="#a0aec0" stroke-width="2"/>
+  <text x="350" y="317" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">0.10</text>
+  <path d="M 450 285 L 450 295" stroke="#a0aec0" stroke-width="2"/>
+  <text x="450" y="317" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">0.15</text>
+  <path d="M 550 285 L 550 295" stroke="#a0aec0" stroke-width="2"/>
+  <text x="550" y="317" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">0.20</text>
+  <path d="M 650 285 L 650 295" stroke="#a0aec0" stroke-width="2"/>
+  <text x="650" y="317" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">0.25</text>
+  <text x="400" y="345" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">miles de pesos por pedido</text>
+  <path d="M 150 110 L 150 285" stroke="#f56565" stroke-width="2"/>
+  <text x="150" y="98" font-family="system-ui, sans-serif" font-size="14" fill="#f56565" text-anchor="middle">sin ahorro</text>
+  <path d="M 250 140 L 250 285" stroke="#ed8936" stroke-width="2" stroke-dasharray="6 6"/>
+  <text x="258" y="136" font-family="system-ui, sans-serif" font-size="14" fill="#ed8936" text-anchor="middle">mínimo del plan</text>
+  <rect x="190" y="208" width="420" height="14" rx="4" fill="#48bb78"/>
+  <circle cx="390" cy="215" r="13" fill="#e2e8f0"/>
+  <text x="390" y="190" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#e2e8f0" text-anchor="middle">0.12</text>
+  <text x="194" y="250" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#48bb78" text-anchor="start">0.02</text>
+  <text x="610" y="250" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#48bb78" text-anchor="middle">0.23</text>
+  <text x="400" y="388" font-family="system-ui, sans-serif" font-size="16" fill="#a0aec0" text-anchor="middle">El intervalo no incluye el cero, pero sí ahorros menores que el mínimo del plan.</text>
+</svg>

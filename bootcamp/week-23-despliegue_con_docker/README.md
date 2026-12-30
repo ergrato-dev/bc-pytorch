@@ -145,7 +145,7 @@ Referencia rápida: [glosario](5-glosario/glosario.md) · [cheat sheet](5-glosar
 
 | ⬅️ Anterior | 🏠 Índice | ➡️ Siguiente |
 |:---|:---:|---:|
-| [Week 22](../week-22-interpretabilidad_y_visualizacion/README.md) | [Bootcamp](../README.md) | Week 24 |
+| [Week 22](../week-22-interpretabilidad_y_visualizacion/README.md) | [Bootcamp](../README.md) | [Week 24](../week-24-proyecto_final_integrador/README.md) |
 
 ---
 

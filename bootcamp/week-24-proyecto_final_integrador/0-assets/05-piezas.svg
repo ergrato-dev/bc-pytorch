@@ -1,0 +1,33 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Las piezas del proyecto">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect x="0" y="0" width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Las piezas del proyecto</text>
+  <rect x="30" y="90" width="165" height="100" rx="8" fill="#2d3748" stroke="#ed8936" stroke-width="2"/>
+  <text x="112.5" y="135" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Plan</text>
+  <text x="112.5" y="157" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">semana 24</text>
+  <rect x="222" y="90" width="165" height="100" rx="8" fill="#2d3748" stroke="#4299e1" stroke-width="2"/>
+  <text x="304.5" y="135" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Datos</text>
+  <text x="304.5" y="157" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">semana 09</text>
+  <rect x="414" y="90" width="165" height="100" rx="8" fill="#2d3748" stroke="#4299e1" stroke-width="2"/>
+  <text x="496.5" y="135" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Experimentos</text>
+  <text x="496.5" y="157" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">semanas 10 a 21</text>
+  <rect x="606" y="90" width="165" height="100" rx="8" fill="#2d3748" stroke="#4299e1" stroke-width="2"/>
+  <text x="688.5" y="135" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Examen final</text>
+  <text x="688.5" y="157" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">semana 24</text>
+  <path d="M 198 140 L 216 140" fill="none" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <path d="M 390 140 L 408 140" fill="none" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <path d="M 582 140 L 600 140" fill="none" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <path d="M 688 195 L 688 250" fill="none" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="606" y="258" width="165" height="90" rx="8" fill="#2d3748" stroke="#48bb78" stroke-width="2"/>
+  <text x="688.5" y="298" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Servicio</text>
+  <text x="688.5" y="320" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">semana 23</text>
+  <path d="M 601 303 L 585 303" fill="none" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="414" y="258" width="165" height="90" rx="8" fill="#2d3748" stroke="#48bb78" stroke-width="2"/>
+  <text x="496.5" y="298" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Ficha</text>
+  <text x="496.5" y="320" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">semana 24</text>
+  <path d="M 409 303 L 393 303" fill="none" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="222" y="258" width="165" height="90" rx="8" fill="#2d3748" stroke="#48bb78" stroke-width="2"/>
+  <text x="304.5" y="298" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Sustentación</text>
+  <text x="304.5" y="320" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">tú</text>
+  <text x="400" y="388" font-family="system-ui, sans-serif" font-size="16" fill="#a0aec0" text-anchor="middle">Casi todo ya lo hiciste: esta semana lo unes.</text>
+</svg>

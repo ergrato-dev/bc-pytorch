@@ -1,6 +1,6 @@
 # 🗓️ Semanas del bootcamp
 
-22 de 24 semanas publicadas. ✅ publicada · 🚧 pendiente. El temario de las semanas pendientes puede cambiar.
+Las 24 semanas están publicadas. ✅ publicada.
 
 | Semana | Tema | Estado |
 |:------:|------|:------:|
@@ -27,6 +27,6 @@
 | [21](week-21-optimizacion_hiperparametros/README.md) | [Optimización de Hiperparámetros](week-21-optimizacion_hiperparametros/README.md) | ✅ |
 | [22](week-22-interpretabilidad_y_visualizacion/README.md) | [Interpretabilidad y Visualización](week-22-interpretabilidad_y_visualizacion/README.md) | ✅ |
 | [23](week-23-despliegue_con_docker/README.md) | [Despliegue con Docker](week-23-despliegue_con_docker/README.md) | ✅ |
-| 24 | Proyecto Final Integrador | 🚧 |
+| [24](week-24-proyecto_final_integrador/README.md) | [Proyecto Final Integrador](week-24-proyecto_final_integrador/README.md) | ✅ |
 
 ← [Volver al README principal](../README.md)

@@ -1,0 +1,21 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Costo por pedido según cómo decides">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect x="0" y="0" width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Costo por pedido según cómo decides</text>
+  <text x="255" y="110" font-family="system-ui, sans-serif" font-size="16" fill="#e2e8f0" text-anchor="end">No llamar a nadie</text>
+  <rect x="270" y="85" width="408" height="36" rx="4" fill="#f56565"/>
+  <text x="690" y="110" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="start">3.89</text>
+  <text x="255" y="164" font-family="system-ui, sans-serif" font-size="16" fill="#e2e8f0" text-anchor="end">Llamar a todos</text>
+  <rect x="270" y="139" width="210" height="36" rx="4" fill="#ed8936"/>
+  <text x="492" y="164" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="start">2.00</text>
+  <text x="255" y="218" font-family="system-ui, sans-serif" font-size="16" fill="#e2e8f0" text-anchor="end">Regla: 5 días o más</text>
+  <rect x="270" y="193" width="185" height="36" rx="4" fill="#ed8936"/>
+  <text x="467" y="218" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="start">1.76</text>
+  <text x="255" y="272" font-family="system-ui, sans-serif" font-size="16" fill="#e2e8f0" text-anchor="end">Regresión logística</text>
+  <rect x="270" y="247" width="151" height="36" rx="4" fill="#4299e1"/>
+  <text x="433" y="272" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="start">1.44</text>
+  <text x="255" y="326" font-family="system-ui, sans-serif" font-size="16" fill="#e2e8f0" text-anchor="end">Red de 8 neuronas</text>
+  <rect x="270" y="301" width="148" height="36" rx="4" fill="#48bb78"/>
+  <text x="430" y="326" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="start">1.41</text>
+  <text x="400" y="388" font-family="system-ui, sans-serif" font-size="16" fill="#a0aec0" text-anchor="middle">Miles de pesos por pedido, en validación. Menos es mejor.</text>
+</svg>

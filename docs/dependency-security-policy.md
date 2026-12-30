@@ -130,7 +130,7 @@ Verificadas contra PyPI el 26/12/2026. Tabla de referencia para instructores al 
 
 | Paquete | Versión pineada | Notas |
 |---|---|---|
-| `torch` | `2.15.0` | Semanas 5-23: variante CPU. Semana 24 (previsto): imagen `pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime` |
+| `torch` | `2.15.0` | Semanas 5-24: variante CPU |
 | `torchvision` | `0.29.2` | Compatible con torch 2.15.0. Semanas 13-16: variante CPU |
 | `tensorboard` | `2.22.0` | |
 | `onnx` / `onnxscript` | `1.24.0` / `0.7.2` | Semana 23: exportar |
