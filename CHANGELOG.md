@@ -17,10 +17,13 @@ y este proyecto adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 - [x] Contenido Week 11-12: redes feedforward, regularización y normalización
 - [x] Contenido Week 13-16: redes convolucionales, arquitecturas, transfer learning y fine-tuning
 - [x] Contenido Week 17: secuencias con RNN, LSTM y GRU
-- [ ] Contenido Week 18-24: Atención, Transformers y Producción
+- [x] Contenido Week 18-22: atención, Transformers, Hugging Face, hiperparámetros e interpretabilidad
+- [ ] Contenido Week 23-24: despliegue con Docker y proyecto final
 
 ### Completado Recientemente
 
+- ✅ 30/12/2026: semanas 18 a 22 completas: teoría, prácticas verificadas, proyecto por dominio, diagramas y entorno Docker
+- ✅ 30/12/2026: las semanas 18 a 22 también usan PyTorch para CPU; la imagen con CUDA queda prevista para la 23 y la 24
 - ✅ 26/12/2026: semanas 13 a 17 completas: teoría, prácticas verificadas, proyecto por dominio, diagramas y entorno Docker
 - ✅ 26/12/2026: las semanas 13 a 17 también usan PyTorch para CPU; la imagen con CUDA queda prevista desde la 18
 - ✅ 26/12/2026: semanas 08 a 12 completas: teoría, prácticas verificadas, proyecto por dominio, diagramas y entorno Docker

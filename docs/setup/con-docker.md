@@ -88,8 +88,8 @@ bootcamp/week-XX-tema/
 | Semanas | Imagen base | GPU |
 |---------|-------------|-----|
 | 1–4 (Fundamentos) | `python:3.13.18-slim` | No |
-| 5–10 (PyTorch básico) | `python:3.13.18-slim` con PyTorch para CPU | No |
-| 11–24 (Redes y Transformers) | `pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime` | Opcional (recomendada) |
+| 5–22 (PyTorch, visión, secuencias y Transformers) | `python:3.13.18-slim` con PyTorch para CPU | No |
+| 23–24 (Despliegue y proyecto final, previsto) | `pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime` | Opcional (recomendada) |
 
 Ver [stack-versions.md](../stack-versions.md) para el detalle completo de versiones.
 

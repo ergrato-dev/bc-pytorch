@@ -1,0 +1,22 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dónde mira la red">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect x="0" y="0" width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Dónde mira la red</text>
+  <text x="240" y="85" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#EE4C2C" text-anchor="middle">Con atajo</text>
+  <rect x="130" y="100" width="220" height="220" fill="#2d3748"/>
+  <rect x="130" y="100" width="80" height="80" fill="#742a2a"/>
+  <rect x="138" y="108" width="58" height="58" fill="#EE4C2C"/>
+  <rect x="148" y="118" width="34" height="34" fill="#e2e8f0"/>
+  <rect x="225" y="185" width="85" height="85" fill="none" stroke="#a0aec0" stroke-width="3"/>
+  <text x="240" y="343" font-family="system-ui, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">51% del calor en la esquina</text>
+  <text x="240" y="361" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">sin etiqueta: 48% de acierto</text>
+  <text x="560" y="85" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#48bb78" text-anchor="middle">Corregida</text>
+  <rect x="450" y="100" width="220" height="220" fill="#2d3748"/>
+  <rect x="528" y="168" width="120" height="120" fill="#276749"/>
+  <rect x="546" y="186" width="83" height="83" fill="#48bb78"/>
+  <rect x="468" y="118" width="34" height="34" fill="#e2e8f0"/>
+  <rect x="545" y="185" width="85" height="85" fill="none" stroke="#a0aec0" stroke-width="3"/>
+  <text x="560" y="343" font-family="system-ui, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">1% del calor en la esquina</text>
+  <text x="560" y="361" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">sin etiqueta: 100% de acierto</text>
+  <text x="400" y="388" font-family="system-ui, sans-serif" font-size="16" fill="#a0aec0" text-anchor="middle">El mapa da la sospecha; quitar la etiqueta da la prueba.</text>
+</svg>

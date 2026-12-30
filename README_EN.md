@@ -18,7 +18,7 @@
 
 ---
 
-> 🚧 **Under construction: 21 of 24 weeks published.** Weeks 01 to 21 are available today: Python, NumPy, PyTorch, computer vision and recurrent networks. See the [status by week](bootcamp/README.md).
+> 🚧 **Under construction: 22 of 24 weeks published.** Weeks 01 to 22 are available today: Python, NumPy, PyTorch, computer vision, recurrent networks, Transformers, hyperparameter search and interpretability. See the [status by week](bootcamp/README.md).
 
 ## 📋 Description
 
@@ -139,7 +139,7 @@ bootcamp/week-XX/
 | CUDA | 13.2 | GPU acceleration (optional) |
 | Git | 2.30+ | Version control |
 
-**Docker base image**: `python:3.13.18-slim` (weeks 1-17, with CPU-only PyTorch from week 5) and `pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime` (planned for weeks 18-24)
+**Docker base image**: `python:3.13.18-slim` (weeks 1-22, with CPU-only PyTorch from week 5) and `pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime` (planned for weeks 23-24)
 
 ---
 

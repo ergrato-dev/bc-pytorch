@@ -1,0 +1,29 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tres preguntas sobre un modelo">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect x="0" y="0" width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Tres preguntas sobre un modelo</text>
+  <rect x="60" y="80" width="160" height="60" fill="#2d3748" stroke="#4a5568" stroke-width="2" rx="8"/>
+  <text x="140" y="116" font-family="system-ui, sans-serif" font-size="16" fill="#e2e8f0" text-anchor="middle">Datos</text>
+  <path d="M 225 110 L 310 110" fill="none" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="320" y="80" width="160" height="60" fill="#2d3748" stroke="#EE4C2C" stroke-width="2" rx="8"/>
+  <text x="400" y="116" font-family="system-ui, sans-serif" font-size="16" fill="#e2e8f0" text-anchor="middle">Modelo</text>
+  <path d="M 485 110 L 570 110" fill="none" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="580" y="80" width="160" height="60" fill="#2d3748" stroke="#4a5568" stroke-width="2" rx="8"/>
+  <text x="660" y="116" font-family="system-ui, sans-serif" font-size="16" fill="#e2e8f0" text-anchor="middle">Respuesta</text>
+  <rect x="40" y="190" width="220" height="150" fill="#16213e" stroke="#4299e1" stroke-width="2" rx="8"/>
+  <text x="150" y="220" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#4299e1" text-anchor="middle">Global</text>
+  <text x="150" y="252" font-family="system-ui, sans-serif" font-size="16" fill="#e2e8f0" text-anchor="middle">¿Qué usa</text>
+  <text x="150" y="274" font-family="system-ui, sans-serif" font-size="16" fill="#e2e8f0" text-anchor="middle">en general?</text>
+  <text x="150" y="318" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">Permutación</text>
+  <rect x="290" y="190" width="220" height="150" fill="#16213e" stroke="#ecc94b" stroke-width="2" rx="8"/>
+  <text x="400" y="220" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#ecc94b" text-anchor="middle">Interna</text>
+  <text x="400" y="252" font-family="system-ui, sans-serif" font-size="16" fill="#e2e8f0" text-anchor="middle">¿Qué guarda</text>
+  <text x="400" y="274" font-family="system-ui, sans-serif" font-size="16" fill="#e2e8f0" text-anchor="middle">por dentro?</text>
+  <text x="400" y="318" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">Hooks y PCA</text>
+  <rect x="540" y="190" width="220" height="150" fill="#16213e" stroke="#48bb78" stroke-width="2" rx="8"/>
+  <text x="650" y="220" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#48bb78" text-anchor="middle">Local</text>
+  <text x="650" y="252" font-family="system-ui, sans-serif" font-size="16" fill="#e2e8f0" text-anchor="middle">¿Por qué respondió</text>
+  <text x="650" y="274" font-family="system-ui, sans-serif" font-size="16" fill="#e2e8f0" text-anchor="middle">esto aquí?</text>
+  <text x="650" y="318" font-family="system-ui, sans-serif" font-size="13" fill="#a0aec0" text-anchor="middle">Gradientes, Grad-CAM, borrado</text>
+  <text x="400" y="380" font-family="system-ui, sans-serif" font-size="16" fill="#a0aec0" text-anchor="middle">Escribe la pregunta antes de elegir la herramienta.</text>
+</svg>

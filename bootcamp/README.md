@@ -1,6 +1,6 @@
 # 🗓️ Semanas del bootcamp
 
-21 de 24 semanas publicadas. ✅ publicada · 🚧 pendiente. El temario de las semanas pendientes puede cambiar.
+22 de 24 semanas publicadas. ✅ publicada · 🚧 pendiente. El temario de las semanas pendientes puede cambiar.
 
 | Semana | Tema | Estado |
 |:------:|------|:------:|
@@ -25,7 +25,7 @@
 | [19](week-19-transformers_desde_cero/README.md) | [Transformers desde Cero](week-19-transformers_desde_cero/README.md) | ✅ |
 | [20](week-20-fine_tuning_con_hugging_face/README.md) | [Fine-tuning de Transformers con Hugging Face](week-20-fine_tuning_con_hugging_face/README.md) | ✅ |
 | [21](week-21-optimizacion_hiperparametros/README.md) | [Optimización de Hiperparámetros](week-21-optimizacion_hiperparametros/README.md) | ✅ |
-| 22 | Interpretabilidad y Visualización | 🚧 |
+| [22](week-22-interpretabilidad_y_visualizacion/README.md) | [Interpretabilidad y Visualización](week-22-interpretabilidad_y_visualizacion/README.md) | ✅ |
 | 23 | Despliegue con Docker | 🚧 |
 | 24 | Proyecto Final Integrador | 🚧 |
 

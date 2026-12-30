@@ -1,0 +1,24 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ocultar palabras en tres órdenes">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect x="0" y="0" width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Ocultar palabras en tres órdenes</text>
+  <path d="M 110 320 L 740 320" fill="none" stroke="#4a5568" stroke-width="2"/>
+  <path d="M 110 320 L 110 80" fill="none" stroke="#4a5568" stroke-width="2"/>
+  <path d="M 130 90 L 230 136 L 330 161 L 430 223 L 530 237 L 630 249" fill="none" stroke="#48bb78" stroke-width="4"/>
+  <text x="640" y="254" font-family="system-ui, sans-serif" font-size="14" fill="#48bb78" text-anchor="start">ocultar una a una</text>
+  <path d="M 130 90 L 230 104 L 330 145 L 430 145 L 530 159 L 630 173" fill="none" stroke="#4299e1" stroke-width="4"/>
+  <text x="640" y="178" font-family="system-ui, sans-serif" font-size="14" fill="#4299e1" text-anchor="start">atención</text>
+  <path d="M 130 90 L 230 95 L 330 99 L 430 106 L 530 125 L 630 141" fill="none" stroke="#a0aec0" stroke-width="4" stroke-dasharray="8 6"/>
+  <text x="640" y="146" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="start">al azar</text>
+  <text x="130" y="342" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">0</text>
+  <text x="230" y="342" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">1</text>
+  <text x="330" y="342" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">2</text>
+  <text x="430" y="342" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">3</text>
+  <text x="530" y="342" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">4</text>
+  <text x="630" y="342" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">5</text>
+  <text x="400" y="360" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">Palabras ocultas</text>
+  <text x="95" y="95" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="end">1</text>
+  <text x="95" y="325" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="end">0</text>
+  <text x="60" y="205" font-family="system-ui, sans-serif" font-size="14" fill="#a0aec0" text-anchor="middle">Probab.</text>
+  <text x="400" y="388" font-family="system-ui, sans-serif" font-size="16" fill="#a0aec0" text-anchor="middle">Una explicación que no baja más rápido que el azar no explica nada.</text>
+</svg>
