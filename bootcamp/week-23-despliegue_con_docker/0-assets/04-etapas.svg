@@ -1,0 +1,25 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Una etapa instala, la otra se publica">
+  <defs><marker id="f" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#a0aec0"/></marker></defs>
+  <rect x="0" y="0" width="800" height="400" fill="#1a1a2e"/>
+  <text x="400" y="42" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" fill="#e2e8f0" text-anchor="middle">Una etapa instala, la otra se publica</text>
+  <rect x="40" y="75" width="320" height="270" rx="8" fill="none" stroke="#ed8936" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="200" y="102" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#ed8936" text-anchor="middle">Etapa 1: se descarta</text>
+  <rect x="65" y="120" width="270" height="56" rx="8" fill="#2d3748" stroke="#4a5568" stroke-width="2"/>
+  <text x="200" y="153" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">uv</text>
+  <rect x="65" y="190" width="270" height="56" rx="8" fill="#2d3748" stroke="#4a5568" stroke-width="2"/>
+  <text x="200" y="223" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">pyproject.toml y uv.lock</text>
+  <rect x="65" y="265" width="270" height="56" rx="8" fill="#2d3748" stroke="#4299e1" stroke-width="2"/>
+  <text x="200" y="298" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">.venv</text>
+  <path d="M 340 293 L 455 205" fill="none" stroke="#a0aec0" stroke-width="2" marker-end="url(#f)"/>
+  <rect x="440" y="75" width="320" height="270" rx="8" fill="none" stroke="#48bb78" stroke-width="2"/>
+  <text x="600" y="102" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#48bb78" text-anchor="middle">Etapa 2: se publica</text>
+  <rect x="465" y="120" width="270" height="42" rx="8" fill="#2d3748" stroke="#4a5568" stroke-width="2"/>
+  <text x="600" y="146" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">python:3.13.18-slim</text>
+  <rect x="465" y="176" width="270" height="42" rx="8" fill="#2d3748" stroke="#4299e1" stroke-width="2"/>
+  <text x="600" y="202" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">.venv</text>
+  <rect x="465" y="232" width="270" height="42" rx="8" fill="#2d3748" stroke="#4299e1" stroke-width="2"/>
+  <text x="600" y="258" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">app.py y modelo.onnx</text>
+  <rect x="465" y="288" width="270" height="42" rx="8" fill="#2d3748" stroke="#4a5568" stroke-width="2"/>
+  <text x="600" y="314" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#e2e8f0" text-anchor="middle">usuario sin privilegios</text>
+  <text x="400" y="388" font-family="system-ui, sans-serif" font-size="16" fill="#a0aec0" text-anchor="middle">Solo lo copiado a la segunda etapa llega al servidor.</text>
+</svg>

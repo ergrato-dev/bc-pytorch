@@ -1,0 +1,6 @@
+# Entra solo lo que el servicio necesita
+*
+!pyproject.toml
+!uv.lock
+!app.py
+!modelo.onnx

@@ -1,0 +1,16 @@
+# Dependencias de la imagen del servicio. No incluye torch: el modelo ya está en ONNX.
+[project]
+name = "servicio-devoluciones"
+version = "1.0.0"
+requires-python = "==3.13.*"
+
+dependencies = [
+    "fastapi==0.168.4",
+    "uvicorn==0.58.0",
+    "onnxruntime==1.32.0",
+    "numpy==2.5.5",
+]
+
+# Ninguna versión con menos de 7 días (riesgo de cadena de suministro)
+[tool.uv]
+exclude-newer = "7 days"

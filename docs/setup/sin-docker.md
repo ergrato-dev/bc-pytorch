@@ -121,9 +121,10 @@ uv audit                        # auditar CVEs contra OSV
 |---------|-----------------|-------|
 | 1–4 | No | Solo Python/NumPy/pandas, sin GPU |
 | 5–22 | No | PyTorch para CPU: `uv sync` lo instala desde el índice oficial |
-| 23–24 (previsto) | **Recomendado** | PyTorch con GPU necesita CUDA + NVIDIA Container Toolkit, mucho más simple vía Docker que instalando drivers/CUDA toolkit localmente |
+| 23 | **Sí**, para la práctica 4 y el proyecto | La semana construye y prueba una imagen. El resto funciona con `uv sync` |
+| 24 (previsto) | **Recomendado** | PyTorch con GPU necesita CUDA + NVIDIA Container Toolkit, mucho más simple vía Docker que instalando drivers/CUDA toolkit localmente |
 
-El `pyproject.toml` de las semanas 5 a 22 ya declara la variante de PyTorch para CPU. Basta con `uv sync --locked`.
+El `pyproject.toml` de las semanas 5 a 23 ya declara la variante de PyTorch para CPU. Basta con `uv sync --locked`.
 
 ---
 

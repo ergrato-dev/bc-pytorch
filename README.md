@@ -139,7 +139,7 @@ bootcamp/week-XX/
 | CUDA | 13.2 | Aceleración GPU (opcional) |
 | Git | 2.30+ | Control de versiones |
 
-**Imagen base Docker**: `python:3.13.18-slim` (semanas 1-22, con PyTorch para CPU desde la 5) y `pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime` (previsto para las semanas 23-24)
+**Imagen base Docker**: `python:3.13.18-slim` (semanas 1-23, con PyTorch para CPU desde la 5) y `pytorch/pytorch:2.15.0-cuda13.2-cudnn9-runtime` (previsto para la semana 24)
 
 ---
 

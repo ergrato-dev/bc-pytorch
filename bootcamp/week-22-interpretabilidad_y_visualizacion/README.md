@@ -139,7 +139,7 @@ Referencia rápida: [glosario](5-glosario/glosario.md) · [cheat sheet](5-glosar
 
 | ⬅️ Anterior | 🏠 Índice | ➡️ Siguiente |
 |:---|:---:|---:|
-| [Week 21](../week-21-optimizacion_hiperparametros/README.md) | [Bootcamp](../README.md) | Week 23 |
+| [Week 21](../week-21-optimizacion_hiperparametros/README.md) | [Bootcamp](../README.md) | [Week 23](../week-23-despliegue_con_docker/README.md) |
 
 ---
 

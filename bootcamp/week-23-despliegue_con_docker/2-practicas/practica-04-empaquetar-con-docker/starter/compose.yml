@@ -1,0 +1,20 @@
+services:
+  api:
+    build: .
+    image: devoluciones:1.0.0
+    ports:
+      - "127.0.0.1:8000:8000"
+    read_only: true
+
+  # Solo corre cuando lo pides: docker compose run --rm probar
+  probar:
+    image: python:3.13.18-slim
+    profiles: ["prueba"]
+    environment:
+      URL: http://api:8000
+    volumes:
+      - ./probar.py:/probar.py:ro
+    command: ["python", "/probar.py"]
+    depends_on:
+      api:
+        condition: service_healthy

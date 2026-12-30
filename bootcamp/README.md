@@ -26,7 +26,7 @@
 | [20](week-20-fine_tuning_con_hugging_face/README.md) | [Fine-tuning de Transformers con Hugging Face](week-20-fine_tuning_con_hugging_face/README.md) | ✅ |
 | [21](week-21-optimizacion_hiperparametros/README.md) | [Optimización de Hiperparámetros](week-21-optimizacion_hiperparametros/README.md) | ✅ |
 | [22](week-22-interpretabilidad_y_visualizacion/README.md) | [Interpretabilidad y Visualización](week-22-interpretabilidad_y_visualizacion/README.md) | ✅ |
-| 23 | Despliegue con Docker | 🚧 |
+| [23](week-23-despliegue_con_docker/README.md) | [Despliegue con Docker](week-23-despliegue_con_docker/README.md) | ✅ |
 | 24 | Proyecto Final Integrador | 🚧 |
 
 ← [Volver al README principal](../README.md)
